@@ -1,5 +1,5 @@
 # Maintainer summary
 
-Lode Working currently provides one reusable instruction file for non-coding projects. The December 2026 review found that its guidance for maintaining memory is clearer than its guidance for starting a project. [Repository review](repository-review.md)
+Lode Working has one canonical set of [shared instructions](../lode-working.md). The [setup guide](../setup.md) shows a person or agent how to initialise a project using the core alone or add a software or research profile. Each target project names its local instructions and current-state file in its own `AGENTS.md`.
 
-The proposed next step is to sketch the setup of one software project and one research project, then use those examples to decide which instructions belong in the shared core. The redesign is at the planning stage. [Project setup and profiles plan](plans/project-setup-and-profiles.md)
+The setup and profiles are ready for maintainer review on `docs/project-memory-and-plan`. Checks on temporary Git repositories recovered the expected files, objectives, and next actions for all three setup routes and the purchasing example. The remaining field check is to try the guide in an independent assistant session. [Plan and verification results](plans/project-setup-and-profiles.md) · [Original review](repository-review.md)

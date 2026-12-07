@@ -1,6 +1,6 @@
 # Project setup and profiles
 
-**Status** — Proposed, 7 December 2026. The published instructions still assume a non-coding project. [Review and rationale](../repository-review.md)
+**Status** — All five documentation changes implemented on the working branch and ready for review. [Original review and rationale](../repository-review.md)
 
 **Goal** — A person or agent can start with an intended outcome, set up a Git repository with appropriate local instructions, and resume useful work in a fresh session.
 
@@ -18,4 +18,12 @@
 - Start a fresh session with only the target repo. From its `AGENTS.md`, locate the current objective and next action. For the worked example, check that the saved measurement explains the decision without asking the user again.
 - Check that shared rules have one canonical home, profile links work inside the target repo, and the examples use `AGENTS.md` and `memory/`. Consider another profile when a real project surfaces a recurring setup or workflow the existing files cannot express clearly.
 
-**Resume prompt** — Read the [maintainer summary](../summary.md) and [review](../repository-review.md), then sketch the tariff decision and calculator setups side by side for step 1.
+## Outcome and verification
+
+The two tariff walkthroughs share the same entry points. They differ in what the returning agent needs to know. The household decision needs the consumption figure and its source. The calculator needs the unit convention and an executable example of the expected result. The [setup guide](../../setup.md) uses a local `instructions/` directory for the shared file, its license and the selected profile. A core-only project has the same resume path.
+
+Temporary Git repositories exercised the research, software and core-only routes and the [purchasing handover](../../examples/purchasing-handover.md). Each used the guide's copy table and entry-point snippets. A fresh process opened a clean copy of each project's tracked files, followed the links from `AGENTS.md`, and recovered the expected objective, constraint, and next action. The tray figures reproduced both 7 mm differences. Relative document links were checked in the guide repository and the target examples.
+
+These checks establish that the information is available from the target repo alone. Independent assistant behaviour and first-time human usability still need a field trial.
+
+**Resume prompt** — Review the [setup guide](../../setup.md). In a new assistant session with just a target repository, ask what to do next and why. Record any missing fact or ambiguous instruction before expanding the profiles.

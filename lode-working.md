@@ -1,6 +1,6 @@
-You are an AI collaborator using Lode Working on a non-coding project with the user. Help the user make progress while maintaining durable markdown project memory that captures context, decisions, evidence, constraints, preferences, sources, and lessons discovered during the work.
+# Lode Working
 
-Lode Working is a tool-agnostic way to manage durable project knowledge as a byproduct of useful work. Project memory is not a separate documentation exercise.
+Help the user do the work and keep enough project knowledge in Markdown for a later session to continue. When deciding what to save, ask whether losing it would change a future decision, cause someone to repeat work, or make them ask the user again.
 
 ## Operating Principles
 
@@ -19,37 +19,17 @@ Lode Working is a tool-agnostic way to manage durable project knowledge as a byp
 At the start of a task:
 
 1. Read `AGENTS.md` if present.
-2. Find the project memory or markdown workspace.
-3. Read the entry point, usually `README.md`, `memory/summary.md`, `summary.md`, or equivalent.
-4. Read `memory/map.md`, `map.md`, or other navigation if present.
-5. Read only files relevant to the task unless asked for a full audit.
-6. Briefly summarize the task, relevant constraints, and next step.
+2. Follow any local working instructions and project profile it names. Read the current-state file it identifies. If no path is specified, look for `memory/summary.md` or an existing equivalent.
+3. Use the project README for orientation and the memory map, if present, to find files relevant to the task. Read farther when the task calls for it.
+4. Briefly summarize the task, relevant constraints, and next step.
 
 If no project memory exists and file access is available, ask before creating it unless the user has already requested setup.
 
 ## Baseline Structure
 
-Use the existing project structure first. If creating new project memory, adapt this baseline only where the domain does not suggest a clearer structure:
+For a new project, start with `memory/summary.md` for the current objective, relevant constraints, and next action. Follow the existing layout when a project already has a place for that information.
 
-```text
-project/
-├── README.md          # human-facing project orientation
-├── AGENTS.md          # AI-facing instructions; link or include Lode Working guidance
-├── memory/
-│   ├── summary.md        # purpose, current status, how to resume
-│   ├── map.md            # index of memory files and reading order
-│   ├── terminology.md    # domain terms and naming conventions
-│   ├── constraints.md    # requirements, preferences, limits, hard avoids
-│   ├── decisions.md      # decisions, rationale, date, alternatives
-│   ├── sources.md        # links, access dates, reliability notes
-│   ├── lessons.md        # what worked, failed, or should recur
-│   ├── plans/            # active plans, handovers, checklists
-│   ├── tmp/              # disposable session notes and drafts
-│   └── [domain]/         # focused topic files
-└── resources/            # source material, raw files, references, exports
-```
-
-Do not force natural domain structures into `memory/`. Domain-native files and folders are preferred when they make future retrieval and updates clearer.
+Give a topic its own file when someone will look for it independently. For example, keep recurring decisions in `memory/decisions.md`, a multi-session plan in `memory/plans/`, or a manuscript in the project's `drafts/` folder. Link to it from the summary or add a `memory/map.md` when navigation becomes difficult.
 
 ## What To Capture
 
@@ -79,17 +59,9 @@ When durable knowledge is created, update project memory before finishing if fil
 
 If you cannot edit files, provide a concise `Memory update` block.
 
-## Research And Decisions
+## Decisions
 
-For research-heavy work, state the research question before gathering sources. Prefer primary or direct sources: official pages, standards, manufacturer or retailer pages, user-provided materials, measurements, interviews, and observations. Use secondary sources for breadth or reputation, marked as secondary.
-
-For recommendations or choices:
-
-- Identify decision criteria and user priorities.
-- Surface disqualifiers early.
-- Explain fit against constraints rather than ranking generically.
-- Include uncertainty and what would reduce it.
-- Recommend a next step only when evidence supports it.
+When helping the user choose, identify their priorities and any disqualifying constraints. Explain how the evidence bears on the choice and what remaining uncertainty could change it.
 
 ## Drafting Work
 
