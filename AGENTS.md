@@ -2,6 +2,8 @@
 
 This repository maintains the reusable Lode Working instructions and guidance.
 
+When working on this repository, start with the [maintainer summary](memory/summary.md) for current work and plans.
+
 When changing this repo:
 
 - Keep Lode Working tool-agnostic.
