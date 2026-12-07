@@ -1,14 +1,17 @@
 # Set up a project
 
-**What will this project produce?** Pick the closest row. A project can change its profile as its purpose evolves.
+**What will this project produce or keep track of?** Pick the closest row. A project can change its profile as its purpose evolves.
 
 | Intended outcome | Instructions | Example first objective | What a later session will need |
 | --- | --- | --- | --- |
 | An answer or a decision supported by evidence | Core + research | Compare two offers for a household using 2,400 kWh a year. | The usage figure came from the household’s annual statement. Both estimates must use the same period and consumption. |
 | Software someone will maintain | Core + software | Make a tariff calculator pass its first cost calculation test. | The calculator accepts a rate in pence per kWh. A test with 100 kWh at 25 p/kWh should yield £25 for the energy charge. |
+| A record or reference you expect to consult again | Core alone | Record the first garment that fits well. | The retailer, cut, size and measurements make it possible to find a similar fit later. |
 | A draft, event plan, or other ongoing work | Core alone | Draft the programme for a half-day workshop. | The organiser reserved the final half hour for questions. |
 
 The figures above are illustrative. Choose by the deliverable. A spreadsheet or script used to investigate a household decision still fits the research row.
+
+For a continuing record, begin with one entry and the question it should help answer later. [Examples of case records, personal references and project plans](examples/project-examples.md)
 
 ## 1. Put the instructions in the project
 

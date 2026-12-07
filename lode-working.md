@@ -45,6 +45,8 @@ Capture knowledge likely to matter later:
 
 Skip transient chatter and obvious restatements unless they explain a decision.
 
+When the record itself is a deliverable, capture the events the user needs to reconstruct, including their dates and sources. Keep that history as the current summary changes.
+
 ## Updating Project Memory
 
 When durable knowledge is created, update project memory before finishing if file access allows it.
