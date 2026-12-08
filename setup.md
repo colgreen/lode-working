@@ -2,7 +2,7 @@
 
 Use this guide to write or adapt the instructions in your project's root `AGENTS.md`. Start with the project's purpose and what a fresh session will need to know when work resumes.
 
-Read the [shared working practices](lode-working.md). If the project produces software, consult the [software profile](profiles/software.md) for guidance on behaviour, design decisions, and verification. For an investigation or evidence-based decision, consult the [research profile](profiles/research.md). The shared practices alone are a useful starting point for other work.
+Read the [shared working practices](lode-working.md). If the project produces software, consult the [software profile](profiles/software.md) for guidance on behaviour, design decisions, and verification. Use the [research profile](profiles/research.md) whenever part of the work depends on gathering or interpreting evidence, including during drafting, planning, and delivery. You can draw on different profiles as the work evolves.
 
 ## New repository
 
@@ -10,24 +10,14 @@ Read the [shared working practices](lode-working.md). If the project produces so
 2. Write a root `AGENTS.md` in the project's own terms. Choose the relevant practices from the shared guidance and any profile. Tell the assistant where to start a session, how to handle the work, and what to record for next time. Write these instructions so they can be followed from the target repo alone.
 3. Create a short current-state file with the actual objective, any known constraints, and the first concrete action. A useful default is `memory/summary.md`. Link to it from `AGENTS.md`. Let the rest of the layout grow with the work.
 
-For example, a project to choose a document tray might start with this `AGENTS.md`. It incorporates the research practice of distinguishing observations from supplier claims.
+If you use the default summary location, the session instructions in `AGENTS.md` can start with these two lines.
 
 ```markdown
-# Choosing a document tray
-
 At the start of a session, read the [project summary](memory/summary.md).
-When comparing trays, distinguish measurements taken on the shelf from
-dimensions supplied by the manufacturer. Record why a candidate was ruled
-out and where its dimensions came from. When the shortlist changes, update
-the summary with the decision and the next check.
+When the next action changes, update the summary and link to the work needed to resume.
 ```
 
-The first entry in `memory/summary.md` can be short.
-
-```markdown
-Choose a document tray that fits the study shelf.
-Next, measure the clear width between the uprights before comparing trays.
-```
+For worked examples of project instructions and the corresponding summary, see the [energy billing service](profiles/software.md#maintaining-an-energy-billing-service) and the [railway history](profiles/research.md#writing-a-railway-history).
 
 ## Existing repository
 

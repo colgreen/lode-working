@@ -1,8 +1,8 @@
 # Lode Working
 
-Lode Working is a set of reusable instructions for people who work with an AI assistant on projects that span multiple sessions. It builds on the [Lode Coding](https://fjzeit.github.io/lode) method for software development and extends it to non-coding projects such as research, writing, and planning.
+Lode Working is a set of reusable instructions for people who work with an AI assistant on long-running projects. It builds on the [Lode Coding](https://fjzeit.github.io/lode) method for software development. As software evolves, a maintainer may need to know why an interface still accepts an old format and which clients depend on it. Lode Coding keeps that reasoning in Markdown alongside the code.
 
-In Lode Coding, the assistant keeps Markdown notes alongside the code as the project develops. Those notes preserve knowledge that can be hard to recover from the code alone, such as why a design was chosen. Lode Working uses the same approach for other kinds of work. A research project, for instance, can keep the evidence behind a conclusion alongside the report. When you return to the project, the reasoning is there for you and your assistant to use.
+Lode Working extends that practice to other projects where earlier work shapes later decisions. When revising a research paper, a long-form article, or a book, an author can trace a disputed claim back to its source and find the passages that depend on it. On a building project, someone checking a doorway on site months later can find the drawing that moved it and the record of who approved the change.
 
 ## Start a project
 
@@ -13,8 +13,8 @@ For an existing repository, start with its instructions and current layout. You 
 | If you're working on… | Guidance to consult during setup |
 | --- | --- |
 | Software that someone will maintain | [lode-working.md](lode-working.md) and [profiles/software.md](profiles/software.md) |
-| An investigation, shortlist, or evidence-based decision | [lode-working.md](lode-working.md) and [profiles/research.md](profiles/research.md) |
-| Writing, planning, keeping records, or maintaining a personal reference | [lode-working.md](lode-working.md) |
+| Investigating a subject or using evidence in writing, planning, or progress records | [lode-working.md](lode-working.md) and [profiles/research.md](profiles/research.md) |
+| Keeping track of decisions, progress, and next steps in any project | [lode-working.md](lode-working.md) |
 
 To have an agent do the setup, give it `setup.md`, the target directory, and the outcome or record you want.
 

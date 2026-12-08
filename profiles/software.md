@@ -9,6 +9,33 @@ Keep source and tests in the layout used by the project's language or framework.
 - After changing behaviour, run the relevant check and update any memory that describes the old behaviour. Point to the owning code and test by name or relative path. If the check cannot run, record what remains unverified.
 - If a memory entry disagrees with the implementation, use the code and tests to establish what happens today. Check the intended behaviour with the user or the agreed requirement before treating either the implementation or the note as mistaken.
 
-For example, an offer sheet supplies rates in pence while a bill displays pounds. Once implemented and verified, a brief note might say “The public input is pence per kWh so the operator can enter rates directly from the offer. For 100 kWh at 25 p/kWh the energy charge is £25. The unit-conversion test covers this boundary.” Until the test passes, keep that example in the plan as an acceptance criterion.
-
 The emphasis on present behaviour, contracts, and engineering rationale comes from fjzeit’s Lode Coding method. [Lode Coding](https://fjzeit.github.io/lode)
+
+## Maintaining an energy billing service
+
+A housing cooperative maintains a service that issues energy bills to residents. Its maintainers might put these standing instructions in `AGENTS.md`.
+
+```markdown
+# Energy billing service
+
+Start with the [project summary](memory/summary.md).
+When changing a billing rule, run the billing tests listed in `CONTRIBUTING.md`.
+Once the tests pass, update `docs/billing-rules.md` with the reason for
+the rule and the name of the test that covers it.
+```
+
+While the team is working on invoice reprints, `memory/summary.md` might read as follows.
+
+```markdown
+Staff need to reprint an issued invoice after a tariff change. The reprint
+currently looks up the latest rate, so it can show a different energy charge.
+
+Operators enter rates in pence per kWh to match the supplier's offer sheet.
+The calculation test in `tests/test_billing.py` confirms that 100 kWh
+at 25 p/kWh gives an energy charge of £25.
+
+We agreed to save the rate on each new invoice line when the invoice is
+issued. Next, add a regression test in `tests/test_invoices.py` that bills
+100 kWh at 25 p/kWh, changes the tariff to 30 p/kWh after issue, and
+checks that the reprinted invoice still shows a £25 energy charge.
+```

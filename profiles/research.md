@@ -1,11 +1,38 @@
-# Research and decisions
+# Research
 
-Use this profile when the deliverable is an answer, comparison, or recommendation. Before gathering evidence, write down the question and what would make the answer useful to the user. For a choice, identify priorities and rule out candidates that fail a firm requirement.
+Use this profile when you investigate a subject or rely on evidence to write, plan, or understand how a project is progressing. Start with what the user wants to understand and refine the questions as you learn.
 
 - Seek direct evidence for the claim at hand, such as a dated offer, a specification, a measurement, or an interview. Identify secondary accounts when they supply context. For an external source, save a link and access date alongside the claim when they matter. For a project document, identify the document and the page, table, or section used.
-- Record whose observation or preference a figure represents. Keep assumptions visible when comparing candidates, especially if a change of units, time period, or scope could reverse the result.
-- State the conclusion, the evidence supporting it, and what remains unknown. If sources conflict, record the specific disagreement and the next check that could resolve it. Revisit time-sensitive evidence when it matters to the decision.
+- Distinguish what a source reports from your interpretation. If the work involves a choice, identify the user's priorities and make the basis of comparison explicit, including units, time period, or scope where relevant.
+- Record what the evidence supports so far and which questions remain open. If sources conflict, record the specific disagreement and the next check that could resolve it. Revisit time-sensitive evidence before relying on it again.
 
-In a household tariff comparison, the annual statement supplies consumption and each offer supplies its own rates and terms. Record whether each estimate includes the daily standing charge. If one offer omits it, keep that estimate open and identify the missing term before recommending a tariff.
+When drafting a research paper, a long-form article, or a book, keep each substantive claim traceable to the source or analysis that supports it. Flag claims that still need checking. A source may support an argument in one chapter and a date in another. If a finding changes, use those references to revisit the passages and conclusions that depend on it.
 
-For a small investigation, put the question, decisive evidence and next check in the project summary named in `AGENTS.md`. If the comparison grows, keep a source-linked comparison table in its own file and link to it from the summary.
+When developing a plan, record the observations and assumptions behind consequential choices. As work proceeds, distinguish proposals, approved revisions, and completed work. On a building project, link an approval to the drawing revision it covers and a progress update to the dated site record it draws on. If the site record shows a departure from the approved plan, preserve both references and record what needs checking.
+
+Keep the current question, findings, and next step in the project summary named in `AGENTS.md`. As the work develops, link from the summary to the chapter notes, analysis, or project records a returning session needs for that stage.
+
+## Writing a railway history
+
+An author writing a history of a valley railway might put these instructions in `AGENTS.md` for use throughout the book.
+
+```markdown
+# Writing a history of the valley railway
+
+At the start of a session, read the [project summary](memory/summary.md).
+Keep a source reference in the chapter notes for each date used in the
+manuscript. If two accounts disagree, record what event each describes.
+When a date changes, check the book's timeline and any chapters that use it.
+```
+
+While the author is drafting the East Mill chapter, `memory/summary.md` gives the next session a particular source to check.
+
+```markdown
+Write a history of the valley railway for local readers. The book follows
+the communities along the line, with one chapter per town.
+
+In the East Mill chapter, give separate dates for the end of passenger
+and freight services. The stationmaster's diary records the last passenger
+train in 1964. Next, check which service the 1966 East Mill closure notice
+withdrew before using that date in the chapter or the timeline.
+```
