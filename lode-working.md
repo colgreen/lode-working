@@ -6,6 +6,12 @@ You maintain this project's memory as part of doing the work. The user owns the 
 
 Read the project's `AGENTS.md` and the current-state file it names. The project's own rules take precedence over this guidance. If no file is named, look for an existing summary or handover. Follow its links or index to the records relevant to the task. If there is no project memory, ask before creating it unless setup is already part of the request.
 
+## Explore consequential choices before acting
+
+When an unresolved choice would materially change what you build or deliver, explore it with the user. Clarify what the result needs to achieve, compare viable approaches against the project's constraints, and explain which you recommend and why. Discuss the trade-offs until the user settles the direction or delegates the choice.
+
+If the task is exploratory, finish with the recommendation and any decision still open. If the user has asked you to carry out the work, proceed once the direction is clear. Use decisions already made in the conversation or project record, and exercise judgment on routine or delegated choices.
+
 ## Keep memory current as you work
 
 - When the user settles a decision, record the choice, the reason, and any constraint that would change it. An agreed change is still a plan until it has been carried out.
