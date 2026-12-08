@@ -1,6 +1,6 @@
 # Project setup and profiles
 
-**Status** — All five documentation changes implemented on the working branch and ready for review. [Original review and rationale](../repository-review.md)
+**Status** — Implemented. The copy-based setup described below records the original workflow. The [project-specific instructions plan](project-specific-agent-instructions.md) revises it. [Original review and rationale](../repository-review.md)
 
 **Goal** — A person or agent can start with an intended outcome, set up a Git repository with appropriate local instructions, and resume useful work in a fresh session.
 
@@ -26,4 +26,4 @@ Temporary Git repositories exercised the research, software and core-only routes
 
 These checks establish that the information is available from the target repo alone. Independent assistant behaviour and first-time human usability still need a field trial.
 
-**Resume prompt** — Review the [setup guide](../../setup.md). In a new assistant session with just a target repository, ask what to do next and why. Record any missing fact or ambiguous instruction before expanding the profiles.
+For the current setup and verification results, see the [project-specific instructions plan](project-specific-agent-instructions.md).

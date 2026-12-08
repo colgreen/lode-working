@@ -1,6 +1,6 @@
 # Initialise project-specific agent instructions
 
-**Status** — Agreed 8 December 2026. Implementation is pending. This revises the adoption workflow in the [earlier setup and profiles plan](project-setup-and-profiles.md).
+**Status** — Implemented on the working branch, 8 December 2026. This revises the adoption workflow in the [earlier setup and profiles plan](project-setup-and-profiles.md).
 
 ## Agreed design
 
@@ -24,4 +24,8 @@
 - In an existing repo with its own instructions and status file, gradual adoption preserves both. The link to any local copy resolves and the agent can tell which rule governs a conflict.
 - Both paths leave room for the project's own folder choices. Neither walkthrough requires creating empty directories for future work.
 
-**Resume prompt** — Start with the setup guide. Walk through one new repo and one existing repo before updating the README to describe the resulting workflow.
+## Verification
+
+Used the setup guide's Markdown snippets in three temporary Git repositories. A new project had only its README, project-specific `AGENTS.md`, and `memory/summary.md`. A fresh process followed the entry point in a clean copy of the tracked files and found both the objective and the first measurement to take.
+
+Two existing-project walkthroughs started with a local rule and an existing handover. One placed the shared file beside `AGENTS.md` and the other used an established guidance folder. Both preserved the original instructions and handover, linked to the local copy, and stated which rule takes precedence. These checks exercise file contents and navigation. A field trial would test how an independent assistant interprets them.

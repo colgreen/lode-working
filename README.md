@@ -6,11 +6,11 @@ In Lode Coding, the assistant keeps Markdown notes alongside the code as the pro
 
 ## Start a project
 
-Use the setup guide to add Lode Working to a new or existing Git repository. It shows where to copy the instructions and how to write the first memory entry. [Setup guide (setup.md)](setup.md)
+For a new repository, use the shared practices in `lode-working.md` and any relevant profile to write the project's own `AGENTS.md`. Give it enough detail that an assistant can resume work using the project files alone. [Setup guide](setup.md)
 
-Copy `lode-working.md` into a `lode-working/` folder at the root of your project. If you choose a profile, copy it into the same folder.
+For an existing repository, start with its instructions and current layout. You can incorporate useful practices directly or link to a local copy of `lode-working.md` while adopting them gradually. In either case, the project's own rules take precedence.
 
-| If you're working on… | Instruction files to copy |
+| If you're working on… | Guidance to consult during setup |
 | --- | --- |
 | Software that someone will maintain | [lode-working.md](lode-working.md) and [profiles/software.md](profiles/software.md) |
 | An investigation, shortlist, or evidence-based decision | [lode-working.md](lode-working.md) and [profiles/research.md](profiles/research.md) |
@@ -20,7 +20,7 @@ To have an agent do the setup, give it `setup.md`, the target directory, and the
 
 ## How it works in practice
 
-The target project’s `README.md` explains its purpose. Its `AGENTS.md` tells an assistant which local instructions to follow and where to find the current state, usually `memory/summary.md`. Update that summary as decisions change. Add topic files when there is enough material to return to them independently.
+At the start of a session, the assistant reads the project's `AGENTS.md` and the handover it names. For a new project, `memory/summary.md` is a useful place for the current objective and next action. As the work progresses, update the handover and give material a separate home when it becomes useful to find or maintain independently.
 
 [See how a fresh session uses a decision recorded in the project summary.](examples/purchasing-handover.md)
 

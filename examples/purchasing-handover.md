@@ -1,6 +1,6 @@
 # Choosing a tray for a shelf
 
-This fictional purchasing project uses the research profile. Its `README.md` gives the goal of choosing a document tray for a particular shelf. Its `AGENTS.md` points to the local instructions and `memory/summary.md`.
+This fictional project uses the tray comparison from the [setup guide](../setup.md). Its `AGENTS.md` tells the assistant to distinguish shelf measurements from supplier dimensions and to keep decisions in `memory/summary.md`. The summary changes as the comparison progresses.
 
 ## Session one
 

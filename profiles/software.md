@@ -2,7 +2,7 @@
 
 Use this profile when the deliverable is software that someone will maintain. At the start of a change, identify the behaviour the user needs, the part of the system that owns it, and how to tell whether it works.
 
-Keep source and tests in the layout used by the project's language or framework. Start with the current objective in `memory/summary.md`. When a design choice affects several parts of the code, give its rationale a stable home, such as `memory/decisions.md` or the project's existing architecture records.
+Keep source and tests in the layout used by the project's language or framework. Use the handover named in the project's `AGENTS.md` to find the current objective. Record the rationale for design choices affecting several components where maintainers already look for architectural decisions.
 
 - Read the relevant implementation, tests, and local build instructions. Keep useful verification commands in the project's existing developer guide or `AGENTS.md`.
 - Capture knowledge a maintainer could miss by reading the code alone. Examples include why an interface accepts a particular unit, which caller relies on an edge case, and why a simpler-looking design was rejected.

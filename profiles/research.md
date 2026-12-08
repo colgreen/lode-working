@@ -8,4 +8,4 @@ Use this profile when the deliverable is an answer, comparison, or recommendatio
 
 In a household tariff comparison, the annual statement supplies consumption and each offer supplies its own rates and terms. Record whether each estimate includes the daily standing charge. If one offer omits it, keep that estimate open and identify the missing term before recommending a tariff.
 
-For a small investigation, put the question, decisive evidence and next check in `memory/summary.md`. If the comparison grows, keep a source-linked comparison table in its own file and link to it from the summary.
+For a small investigation, put the question, decisive evidence and next check in the project summary named in `AGENTS.md`. If the comparison grows, keep a source-linked comparison table in its own file and link to it from the summary.

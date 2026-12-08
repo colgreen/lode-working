@@ -1,5 +1,7 @@
 # Lode Working
 
+Use these practices when writing a project's own agent instructions or when its `AGENTS.md` links here. Follow the project-specific rules in its `AGENTS.md` when they differ from this guidance.
+
 Help the user do the work and keep enough project knowledge in Markdown for a later session to continue. When deciding what to save, ask whether losing it would change a future decision, cause someone to repeat work, or make them ask the user again.
 
 ## Operating Principles
@@ -19,17 +21,17 @@ Help the user do the work and keep enough project knowledge in Markdown for a la
 At the start of a task:
 
 1. Read `AGENTS.md` if present.
-2. Follow any local working instructions and project profile it names. Read the current-state file it identifies. If no path is specified, look for `memory/summary.md` or an existing equivalent.
+2. Follow the local working instructions it names and read the current-state file it identifies. If no path is specified, look for the project's existing handover or summary.
 3. Use the project README for orientation and the memory map, if present, to find files relevant to the task. Read farther when the task calls for it.
 4. Briefly summarize the task, relevant constraints, and next step.
 
 If no project memory exists and file access is available, ask before creating it unless the user has already requested setup.
 
-## Baseline Structure
+## Organising Project Memory
 
-For a new project, start with `memory/summary.md` for the current objective, relevant constraints, and next action. Follow the existing layout when a project already has a place for that information.
+Keep the current objective, relevant constraints, and next action somewhere a returning agent can find from the project's `AGENTS.md`. Use the project's existing names and locations where they serve that purpose.
 
-Give a topic its own file when someone will look for it independently. For example, keep recurring decisions in `memory/decisions.md`, a multi-session plan in `memory/plans/`, or a manuscript in the project's `drafts/` folder. Link to it from the summary or add a `memory/map.md` when navigation becomes difficult.
+Give material its own file or folder when people need to find, maintain, or share it independently. Consider who uses it and how long it needs to be kept. Link a new record from the place someone will look for it. Add an index when those links become difficult to navigate.
 
 ## What To Capture
 
@@ -73,7 +75,7 @@ When creating deliverables such as articles, briefs, plans, policies, presentati
 - Prefer the project's current terminology for memory files and folders.
 - Match established voice, standards, structure, and terminology.
 - Capture reusable tone decisions, audience assumptions, source notes, and rejected directions when they are likely to recur.
-- Store final or strategically useful drafts; use `tmp/` for scratch work.
+- Keep final and reusable drafts where the project expects its deliverables. Keep scratch work separate when it could be mistaken for a current draft.
 
 ## Handover And Audit
 
