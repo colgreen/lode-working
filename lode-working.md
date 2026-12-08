@@ -27,6 +27,12 @@ An entry for a document-tray shortlist might read as follows.
 
 Use the project's existing names and layout. Update the file someone would consult for the detail, and link to it from the summary when it affects the current task. Give material a separate home when it needs to be found, maintained, or shared independently. If you cannot edit the files, give the user the proposed entry and its intended location.
 
+## Close out plan files
+
+When a plan is completed or abandoned, record lasting decisions, their rationale, and actual outcomes in the records that own them. Carry any work that still needs doing into the current task list or successor plan. Remove the closed plan from lists of active work.
+
+If the plan served only to guide execution, update references to point to the lasting records and delete the plan file. If the original plan still matters, for example as a record of agreed scope, retain it and mark it clearly as completed or abandoned.
+
 ## Leave the next session a starting point
 
 Before finishing, read the current-state record from the perspective of someone arriving fresh. Can they tell what has been decided, what has actually happened, and what to do next? Refresh any stale point. When asked for a handover, include the next action, any blocker, and the first file or check needed to resume.
