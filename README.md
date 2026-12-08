@@ -8,7 +8,7 @@ In Lode Coding, the assistant keeps Markdown notes alongside the code as the pro
 
 Use the setup guide to add Lode Working to a new or existing Git repository. It shows where to copy the instructions and how to write the first memory entry. [Setup guide (setup.md)](setup.md)
 
-Every project uses `lode-working.md` for ongoing work across sessions. Depending on what the project will produce or track, you can also include a profile.
+Copy `lode-working.md` into a `lode-working/` folder at the root of your project. If you choose a profile, copy it into the same folder.
 
 | If you're working on… | Instruction files to copy |
 | --- | --- |

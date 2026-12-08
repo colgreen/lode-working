@@ -14,14 +14,14 @@ For a continuing record, start with one entry. In an equipment log, the date, fa
 
 Work in the directory that will hold the project. For a new Git repository, create the directory and run `git init` inside it. For an existing project, use its repository root.
 
-Copy the following files **from this guide repository into the target project**. Create the target's `instructions/` directory as you copy. Keep these local copies with the project so they are available in a fresh checkout.
+Create a `lode-working/` directory at the root of the target project. Copy the files below into it from this repository and keep them in version control so they are available in a fresh checkout.
 
 | Source | Target path | When to copy |
 | --- | --- | --- |
-| [Shared instructions](lode-working.md) | `instructions/lode-working.md` | Always |
-| [Lode Working license and attribution](LICENSE) | `instructions/LICENSE` | With the shared instructions |
-| [Software profile](profiles/software.md) | `instructions/software.md` | For software |
-| [Research profile](profiles/research.md) | `instructions/research.md` | For research |
+| [Shared instructions](lode-working.md) | `lode-working/lode-working.md` | Always |
+| [Lode Working license and attribution](LICENSE) | `lode-working/LICENSE` | With the shared instructions |
+| [Software profile](profiles/software.md) | `lode-working/software.md` | For software |
+| [Research profile](profiles/research.md) | `lode-working/research.md` | For research |
 
 ## 2. Give the project its own entry points
 
@@ -30,20 +30,20 @@ Write the intended outcome in the target's `README.md`. For the tariff decision,
 Create `AGENTS.md` in the project root with the following text, or add it to the project's existing instructions.
 
 ```markdown
-Follow the [shared working instructions](instructions/lode-working.md).
+Follow the [shared working instructions](lode-working/lode-working.md).
 On starting or resuming work, read the [current project state](memory/summary.md).
 ```
 
 For a software project, append the software profile instruction to `AGENTS.md`.
 
 ```markdown
-Apply the [software profile](instructions/software.md) when working on the code.
+Apply the [software profile](lode-working/software.md) when working on the code.
 ```
 
 For a research project, append the research profile instruction.
 
 ```markdown
-Apply the [research profile](instructions/research.md) when gathering evidence or making a recommendation.
+Apply the [research profile](lode-working/research.md) when gathering evidence or making a recommendation.
 ```
 
 The core-only route needs just the shared instructions and current-state lines. If the project already keeps its instructions or current state elsewhere, reuse those files and adjust the links in `AGENTS.md` to match. Keep project-specific conventions there too.

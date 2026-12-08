@@ -20,7 +20,7 @@
 
 ## Outcome and verification
 
-The two tariff walkthroughs share the same entry points. They differ in what the returning agent needs to know. The household decision needs the consumption figure and its source. The calculator needs the unit convention and an executable example of the expected result. The [setup guide](../../setup.md) uses a local `instructions/` directory for the shared file, its license and the selected profile. A core-only project has the same resume path.
+The two tariff walkthroughs share the same entry points. They differ in what the returning agent needs to know. The household decision needs the consumption figure and its source. The calculator needs the unit convention and an executable example of the expected result. The [setup guide](../../setup.md) uses a local `lode-working/` directory for the shared file, its license and the selected profile. The folder name identifies the source of the guidance and avoids claiming a generic directory in the target project. A core-only project has the same resume path.
 
 Temporary Git repositories exercised the research, software and core-only routes and the [purchasing handover](../../examples/purchasing-handover.md). Each used the guide's copy table and entry-point snippets. A fresh process opened a clean copy of each project's tracked files, followed the links from `AGENTS.md`, and recovered the expected objective, constraint, and next action. The tray figures reproduced both 7 mm differences. Relative document links were checked in the guide repository and the target examples.
 
