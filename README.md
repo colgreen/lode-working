@@ -22,8 +22,6 @@ To have an agent do the setup, give it `setup.md`, the target directory, and the
 
 At the start of a session, the assistant reads the project's `AGENTS.md` and the handover it names. For a new project, `memory/summary.md` is a useful place for the current objective and next action. As the work progresses, update the handover and give material a separate home when it becomes useful to find or maintain independently.
 
-[See how a fresh session uses a decision recorded in the project summary.](examples/purchasing-handover.md)
-
 ## License
 
 The instructions in this repository are available under the [MIT license](LICENSE).

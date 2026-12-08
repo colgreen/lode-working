@@ -19,9 +19,9 @@ If the task is exploratory, finish with the recommendation and any decision stil
 - When memory and the work disagree, check the implementation, original source, or observation. Correct what you can verify. If the evidence leaves the user's intent unclear, explain the discrepancy and ask. Distinguish evidence, preferences, and your own inferences.
 - When the sequence of events matters, preserve dated entries and their sources. If new evidence changes a conclusion, update the current summary and link back to what was known at the time.
 
-An entry for a document-tray shortlist might read as follows.
+**Example memory entry**
 
-> The user measured 295 mm between the shelf uprights. Tray A is ruled out because its drawing gives a width of 302 mm. Tray B's drawing gives 288 mm including the rim, so it passes the width check. Next, measure the shelf depth and compare it with Tray B's depth.
+> The monthly report measures incoming demand. Count each support request once, in the month it was first opened. If a request is reopened, it stays in its original reporting month.
 
 ## Put each update where it belongs
 

@@ -8,4 +8,4 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 The core prompt draws on the original prompt's direct assignment of responsibility and its timing for updates. The non-coding extension preserves dated events when the history is part of the deliverable. [Original Lode Coding prompt](https://github.com/fjzeit/lode/blob/main/prompts/SystemPrompt.txt) · [Repository review and design rationale](repository-review.md)
 
-Keep examples sparse, fictional and broadly applicable. One worked handover shows how the method works across sessions. A brief setup example covers projects where the record is itself the deliverable.
+Keep examples sparse, fictional and broadly applicable. The setup snippets show what belongs in `AGENTS.md` and in the current-state file. The core prompt includes one short entry showing how to record a decision and its rationale. Use the field trial to identify where readers need further guidance.
