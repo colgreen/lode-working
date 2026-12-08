@@ -2,7 +2,7 @@
 
 Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The [shared practices](../lode-working.md) and optional profiles are the basis for writing project-specific instructions. A returning assistant starts with the target project's `AGENTS.md` and follows it to the current-state file.
 
-**Next step — field trial.** Ask a first-time user to set up a project using only the [setup guide](../setup.md). Give an independent assistant a clean checkout and ask it to identify the project's objective and next action. Record where either participant needs help.
+**Next step — field trial.** Ask a first-time user to set up a project using only the [setup guide](../setup.md). Give an independent assistant a clean checkout and ask it to resume work. Use the [repository review plan](repository-review-plan.md#field-trial) to check what the assistant finds unaided and record where either participant needs help.
 
 **Verification so far.** In three temporary Git repositories, a fresh process followed the links from `AGENTS.md`. In the new project it recovered the objective and next action from the summary. Both existing projects preserved their local instructions and handover, identified which rules took precedence, and linked successfully to the shared guidance, once at the root and once in an established guidance folder. These checks verified file contents and navigation. The field trial will test whether people and assistants can use them unaided.
 
