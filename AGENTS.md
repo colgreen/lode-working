@@ -1,14 +1,8 @@
-# Agent Instructions
+# Maintaining the Lode Working repository
 
-This repository maintains the reusable Lode Working instructions and guidance.
+These instructions apply to agents editing this repository. Start with the [maintainer summary](memory/summary.md) for current work and plans.
 
-When working on this repository, start with the [maintainer summary](memory/summary.md) for current work and plans.
-
-When changing this repo:
-
-- Keep Lode Working tool-agnostic.
-- Treat `lode-working.md` as the canonical reusable instruction file.
-- Use `memory/` as the default project-memory folder in examples.
-- Use `AGENTS.md` as the canonical agent-facing entry point in examples.
-- Do not add launcher scripts or agent-specific startup wrappers.
-- Keep references to Lode Coding as inspiration, not as the default folder vocabulary.
+- Maintain [lode-working.md](lode-working.md) as the canonical source of shared instructions for agents in projects using Lode Working.
+- Edit [setup.md](setup.md) for adoption steps and the sample project `AGENTS.md`. Keep examples consistent with the setup guide.
+- Keep the published instructions tool-agnostic. Do not add launcher scripts or agent-specific startup wrappers.
+- Credit Lode Coding when describing the method’s origins. Use Lode Working’s folder names in the guidance.

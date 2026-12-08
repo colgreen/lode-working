@@ -50,7 +50,7 @@ The core-only route needs just the shared instructions and current-state lines. 
 
 ## 3. Write the first memory entry
 
-Create `memory/summary.md` with the real objective, the starting information you have, and one concrete next action. Here is a first entry for the illustrative household decision.
+Write the real objective, the starting information you have, and one concrete next action in the current-state file named in the target project's `AGENTS.md`. For a new project, create `memory/summary.md`. Here is a first entry for the illustrative household decision.
 
 ```markdown
 # Household tariff comparison

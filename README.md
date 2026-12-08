@@ -1,25 +1,29 @@
 # Lode Working
 
-Lode Working helps people and AI assistants carry a project across sessions. As you write, investigate, or build something together, keep the decisions, evidence, and constraints a future session will need in Markdown alongside the work. Someone opening the repository later should be able to explain the current objective, why earlier choices were made, and what to do next.
+Lode Working is a set of reusable instructions for people who work with an AI assistant on projects that span multiple sessions. It builds on the [Lode Coding](https://fjzeit.github.io/lode) method for software development and extends it to non-coding projects such as research, writing, and planning.
+
+In Lode Coding, the assistant keeps Markdown notes alongside the code as the project develops. Those notes preserve knowledge that can be hard to recover from the code alone, such as why a design was chosen. Lode Working uses the same approach for other kinds of work. A research project, for instance, can keep the evidence behind a conclusion alongside the report. When you return to the project, the reasoning is there for you and your assistant to use.
 
 ## Start a project
 
-Start with **What will this project produce or keep track of?** The setup guide works for a person or an agent. It shows which files to copy into a new or existing Git repository and gives you a first memory entry you can adapt. [Set up a project](setup.md)
+Use the setup guide to add Lode Working to a new or existing Git repository. It shows where to copy the instructions and how to write the first memory entry. [Setup guide (setup.md)](setup.md)
 
-| If you're working on… | Start with |
+Every project uses `lode-working.md` for ongoing work across sessions. Depending on what the project will produce or track, you can also include a profile.
+
+| If you're working on… | Instruction files to copy |
 | --- | --- |
-| Software that someone will maintain | Shared instructions and the [software profile](profiles/software.md) |
-| An investigation, shortlist, or evidence-based decision | Shared instructions and the [research profile](profiles/research.md) |
-| Writing, planning, keeping records, or maintaining a personal reference | [Shared instructions](lode-working.md) alone |
+| Software that someone will maintain | [lode-working.md](lode-working.md) and [profiles/software.md](profiles/software.md) |
+| An investigation, shortlist, or evidence-based decision | [lode-working.md](lode-working.md) and [profiles/research.md](profiles/research.md) |
+| Writing, planning, keeping records, or maintaining a personal reference | [lode-working.md](lode-working.md) |
 
-To have an agent do the setup, give it the guide, the target directory, and the outcome or record you want.
+To have an agent do the setup, give it `setup.md`, the target directory, and the outcome or record you want.
 
 ## How it works in practice
 
 The target project’s `README.md` explains its purpose. Its `AGENTS.md` tells an assistant which local instructions to follow and where to find the current state, usually `memory/summary.md`. Update that summary as decisions change. Add topic files when there is enough material to return to them independently.
 
-A shelf measurement takes one line to save. In the next session it can settle whether a new candidate fits and explain why an earlier one was ruled out. [Worked example across two sessions](examples/purchasing-handover.md)
+[See how a fresh session uses a decision recorded in the project summary.](examples/purchasing-handover.md)
 
-## Origins
+## License
 
-Lode Working draws on fjzeit’s Lode Coding method of capturing project knowledge as a byproduct of doing the work. These instructions use plain Markdown and can travel with the project across tools. [Lode Coding](https://github.com/fjzeit/lode) · [License and attribution](LICENSE)
+The instructions in this repository are available under the [MIT license](LICENSE).
