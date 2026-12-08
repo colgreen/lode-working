@@ -14,9 +14,9 @@ Ask a first-time user to set up a target project using the setup guide. Give an 
 
 ## Ideas to test
 
-- Use a practical test for durable memory. Would losing the information change a later decision, cause someone to repeat work, or make them ask the user again? Try that wording against routine implementation details and decisions with lasting consequences. [Current recording rule](../lode-working.md#core-principles-you-never-break) · [Earlier review](repository-review.md#findings)
+- Use a practical test for durable memory. Would losing the information change a later decision, cause someone to repeat work, or make them ask the user again? Try that wording against routine implementation details and decisions with lasting consequences. [Current recording rule](../lode-working.md#core-principles-you-never-break)
 - Extend the railway example by one session. Show how the assistant updates the chapter notes, timeline, and handover after it establishes which service the closure notice withdrew. Use the field trial to see whether a second example entry would help readers. [Railway history example](../profiles/research.md#writing-a-railway-history)
 
 ## Review checks
 
-All 23 local Markdown links in the reviewed checkout resolved, and `git diff --check` passed against `origin/main`. The historical GitHub links in the earlier review could not be independently verified. The unaided field trial remains pending.
+All 23 local Markdown links in the reviewed checkout resolved, and `git diff --check` passed against `origin/main`. The unaided field trial remains pending.
