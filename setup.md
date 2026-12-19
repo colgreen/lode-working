@@ -67,11 +67,13 @@ The goal of setup is a Lode that people and agents can already use to understand
 
 1. **Explore the project.** Survey the main areas of work. Read the available documentation and examine representative examples of the work itself. For software, trace a feature through its implementation and any tests. For research, trace a conclusion back to its sources.
 2. **Explain how it fits together.** Summarise the project’s purpose and current state. For each main area, explain its role, how it relates to the others and where to find the details. Define important terms. Link to good existing explanations. Add focused entries where understanding a subject requires piecing together several sources.
-3. **Record what you learn.** Capture key findings, constraints and decisions with their supporting evidence. Distinguish established reasons from inferences. Ask the user about important gaps in the record and [discuss conflicting accounts](lode-working.md#discuss-discrepancies-before-acting) before resolving them. Include work in progress and agreed next steps where they exist.
+3. **Record what you learn.** Capture key findings, constraints and decisions with their supporting evidence. Distinguish established reasons from inferences. Identify important gaps and [record conflicting accounts](lode-working.md#discuss-discrepancies-before-acting) alongside the subject. Include work in progress and agreed next steps where they exist.
 
-Use judgement about depth. On a large project, give readers a reliable overview, then concentrate on the areas where mistakes or rediscovery would be costly. Tell the user what you covered and where your understanding is still limited.
+Use judgement about depth. On a large project, give readers a reliable overview, then concentrate on the areas where mistakes or rediscovery would be costly. Ask the user about gaps that affect setup.
 
-For example, someone investigating the [monthly report](lode-working.md#explain-the-subject) might connect the report’s stated purpose to a query and a test. This small project’s `memory/summary.md` can stand on its own.
+Flag urgent findings as soon as you discover them and explain the consequences. Continue with the parts of setup that need no decision. For example, conflicting instructions about where to keep the summary may require clarification before you move it. Disagreements about the project’s behaviour can remain open.
+
+For the [monthly report](lode-working.md#explain-the-subject), a short `memory/summary.md` can connect the report’s purpose to a query and a test.
 
 ```markdown
 The monthly report measures incoming demand for support. Each request
@@ -89,6 +91,8 @@ Incoming demand counts new requests. Workload also includes work on
 requests from earlier months.
 ```
 
+Suppose an older handbook says reopened requests count again. In the summary, attribute the counting rule above to the current query. Link to the handbook and explain that its rule would also count the request in April. You can finish setup with the intended rule still open.
+
 ## Scratch space
 
 Follow the project’s existing convention. Otherwise, use `tmp/` at the project root, choosing another name if that one is taken. Create the directory only when needed. For `tmp/`, add `/tmp/` to the root `.gitignore` so Git still sees directories named `tmp/` elsewhere in the project.
@@ -99,14 +103,20 @@ Check that someone with a clean checkout can resume the work and find the eviden
 
 Each project chooses when to update. Compare the local core with the proposed revision and explain changes that affect how you work together. If the copy contains local edits, agree where those rules belong before replacing it. Keep them in the project's own instructions. Replace the core and its accompanying licence together, then repeat the checks below.
 
+## Finish setup
+
+When first adopting Lode Working in an existing project, consider whether the findings warrant one or more [proposed plans](lode-working.md#let-plans-evolve). A single serious issue or several related findings may justify a draft. Mark each **Proposed**, link it from the summary and explain the basis for any suggested priorities. Check that someone who skips every proposal can still find and understand the findings in the Lode.
+
+Keep `AGENTS.md`, the local core, its licence, the Lode and any plans under version control. Compare the copied files with their sources. Using only the target project, follow the links from `AGENTS.md` to the core and summary, then to the findings and any plans.
+
+Close with a brief report. Say what you covered and verified, what remains uncertain and why the main findings matter. Link to the evidence and any proposed plans. Stop there, even if a finding is urgent. Don’t ask the user to review or approve proposals as part of setup. The user can initiate discussion, further investigation or fixes separately, often in a fresh session.
+
 ## Check the handover
 
-Keep `AGENTS.md`, the local core, its licence, the summary and any plans needed to resume under version control. Compare the copied files with their sources. Follow the links from `AGENTS.md` to the core and summary, then to the relevant plan if there is one. Use only the target project.
-
-For an existing project, start a fresh session and ask, “What is this project for, how do its main parts fit together, and where can I check an important decision or finding?” Follow the references and check that the evidence supports the answer.
+After setup, you can check the result in a fresh session using only the project. For an existing project, ask, “What is this project for, how do its main parts fit together, and where can I check an important decision or finding?” Follow the references and check that the evidence supports the answer.
 
 If work is underway, ask, “From `AGENTS.md`, where do I find the current objective, and what should I do next?” If a plan mixes proposals with agreed work, check that the assistant can tell which steps it may take and which still need discussion.
 
-Ask what the assistant would do if two records disagreed. It should be able to explain the shared default and any relevant local exception.
+Ask how the assistant would handle conflicting records during a review and when making a change that depends on choosing between them. Check that it can explain when to continue, when to pause and any relevant local exception.
 
 Once the focus has moved on, start at the README or contents page and look up an earlier decision by subject. Check that a returning assistant can reach the same explanation from the project summary, including any definitions needed to understand it.

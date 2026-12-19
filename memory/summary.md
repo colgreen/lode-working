@@ -2,7 +2,7 @@
 
 Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The Lode is a body of knowledge that people can consult independently. It also serves as the assistant’s persistent project memory. The assistant maintains it as the work proceeds.
 
-**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [initial setup guidance](../setup.md#build-the-initial-lode) has changed since `4a06c18`. The [Redzen field trial](plans/redzen-field-trial.md#current-position) will use the revised guidance. Work in Redzen has yet to begin.
+**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [Redzen field trial](plans/redzen-field-trial.md#current-position) continues with `cc90ec1`. The first setup prompted us to clarify [when setup ends](../setup.md#finish-setup) and [when to pause](../lode-working.md#discuss-discrepancies-before-acting). A fresh session has yet to test the initial Redzen Lode.
 
 ## Map
 
@@ -38,11 +38,13 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 **Why protect uncommitted work?** Reviewing a deletion in Git can reveal the last committed version of a file while giving no hint that a newly added paragraph was lost. [The safeguard](../lode-working.md#protect-uncommitted-work) covers edits as well as whole files. An agent can still undo its own changes during a task when it can isolate them safely.
 
-**Why discuss discrepancies?** Even an obvious correction may prompt a better decision. [Raise concerns](../lode-working.md#explore-consequential-choices-before-acting) and [discuss discrepancies](../lode-working.md#discuss-discrepancies-before-acting) before resolving them. Respect explicit delegation and keep changes visible.
+**When does a discrepancy require a pause?** We can describe a disagreement accurately while its resolution remains open. Tell the user what differs and why it matters, drawing attention to urgent findings promptly. [Pause work that depends on a choice](../lode-working.md#discuss-discrepancies-before-acting) so the user can reconsider the underlying decision. Respect explicit delegation and keep changes visible.
 
 **Why suggest periodic reviews?** Routine upkeep can leave whole subjects untouched. An assistant that encounters outdated or duplicated guidance can explain what prompted a [wider review](../lode-working.md#review-the-lode-periodically) and suggest where to start. An old entry may still be the only record of why a decision was made.
 
-**Why suggest a plan?** The need often emerges mid-conversation. A draft gives both collaborators something to refine and a way to resume later. The assistant [offers to write one](../lode-working.md#let-plans-evolve) when that benefit becomes apparent, so the user can decide whether it would help.
+**Why suggest a plan?** The need often emerges mid-conversation. A draft gives both collaborators something to refine and a way to resume later. The assistant normally [offers to write one](../lode-working.md#let-plans-evolve) when that benefit becomes apparent.
+
+**Why stop after setup?** The [Redzen findings](plans/redzen-field-trial.md#first-setup) showed how adopting the method could turn into a series of decisions about existing problems. A user should be able to adopt it without taking on any of that work. Initial setup may leave proposals for later consideration. Even if the user discards them all, the Lode should still explain every significant finding.
 
 **Why keep handover details with the work?** A session can cover several workstreams, and each can span many sessions. During this review the summary pointed to a discussion while the plan already pointed to the field trial. Keeping the detailed next step in the plan gives us one place to update it. The summary points there or holds the details itself for work without a plan. A [handover](../lode-working.md#leave-the-next-session-a-starting-point) checks that this is enough for the next person or agent.
 
@@ -54,7 +56,7 @@ The core prompt draws on the original prompt's direct assignment of responsibili
 
 Six temporary Git repositories exercised the setup examples. The [monthly report](../setup.md#build-the-initial-lode) summary explained the counting rule and linked to the query and test without a plan or next task. The basic and railway summaries gave the next step directly. The billing summary linked to the plan and the plan to the regression test file. Two existing projects kept their own rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`.
 
-In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. We checked that the [five setup files](plans/redzen-field-trial.md#what-the-assistant-sees) in the separate trial folder matched the revised working files and that their local links worked in isolation. The field trial will test unaided use.
+In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. The [five setup files](plans/redzen-field-trial.md#what-the-assistant-sees) matched `cc90ec1` and their local links worked in isolation. See the [first Redzen setup](plans/redzen-field-trial.md#first-setup) for evidence from a real project.
 
 ## Example selection
 

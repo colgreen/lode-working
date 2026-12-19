@@ -6,7 +6,7 @@ Review started 17 December 2026 at `b763fea`
 
 ## Current position
 
-**19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point). Since then we’ve revised [existing project setup](../setup.md#build-the-initial-lode). The first [field trial](#field-trial) will use Redzen.
+**19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point). The [first Redzen setup](plans/redzen-field-trial.md#first-setup) used the revised [existing project guidance](../setup.md#build-the-initial-lode) at `cc90ec1`.
 
 Resume from the [Redzen trial plan](plans/redzen-field-trial.md#current-position). Bring findings back here before deciding what to revise or test next.
 
@@ -58,11 +58,11 @@ This repository provided a useful test. I followed the links a returning assista
 
 **Revised and implemented.** We rejected the [earlier proposal](repository-review-plan.md#proposed-changes) to correct discrepancies independently whenever the evidence looks conclusive. Knowing what happens today leaves open what should happen next. A discrepancy can prompt a fresh look at the entire decision. This is part of [cognitive ownership](../README.md#how-it-works-in-practice).
 
-**Default.** [Pause the affected work](../lode-working.md#discuss-discrepancies-before-acting), show the evidence, recommend a response and wait for the user’s direction. A brief confirmation is sufficient. The user can explicitly delegate particular decisions for a project. Explain changes to the work and the Lode in either case.
+**Default.** Record the disagreement and explain its consequences. Setup and reviews can continue with questions open. [Pause work that depends on choosing between accounts](../lode-working.md#discuss-discrepancies-before-acting), discuss the evidence, recommend a response and wait for the user’s direction. Respect explicit delegation and explain any changes.
 
 | Situation | Check against the agreed rule |
 | --- | --- |
-| Two entries give different rules for counting reopened requests. | Show both rules and ask what the report should measure before editing either entry. |
+| The handbook and query count reopened requests differently. | During setup, record both rules and explain how the totals differ. Before changing the query, discuss what the report should measure. |
 | A [reprint](../profiles/software.md#maintaining-an-energy-billing-service) shows £30 where the record says £25. | Show the test and discuss the requirement. A third option could be to reproduce the original invoice from an archived copy and offer a separate current estimate. |
 | A [chapter](../profiles/research.md#writing-a-railway-history) and the timeline give different closure dates. | Discuss the sources before changing either. The user may want to distinguish passenger and freight services throughout the book. |
 | The user has chosen the solution and asked the assistant to proceed. | Carry out the decision, verify the result and explain the changes. Keep the records current as part of that work. |
@@ -87,7 +87,7 @@ This repository provided a useful test. I followed the links a returning assista
 
 ## 6. Does the method survive setup?
 
-**Initial knowledge.** Setup alone should leave an existing project with a useful Lode. The assistant investigates the project, links its existing knowledge and explains important connections. A new development task is optional. The [first stage of the Redzen trial](plans/redzen-field-trial.md#initial-setup) tests this before any design discussion.
+**Initial knowledge.** The [first Redzen setup](plans/redzen-field-trial.md#first-setup) produced useful knowledge with no development task. We agreed that [setup ends with a report](../setup.md#finish-setup). The assistant may leave proposed plans when warranted. The user initiates any follow-up separately. Check on a future adoption that the findings remain clear even if readers skip every proposal.
 
 **Revised and implemented in the draft.** A short paraphrase can lose a rule without anyone noticing. The earlier starter covered changing the next action but missed discoveries that leave it unchanged. The [setup guide](../setup.md#what-to-copy) now gives new and existing projects the complete core. Both profile examples use the same opening lines as the [new project example](../setup.md#new-repository).
 
@@ -97,7 +97,7 @@ This repository provided a useful test. I followed the links a returning assista
 
 ## Field trial
 
-Start with [Redzen](plans/redzen-field-trial.md). Colin is genuinely considering reorganising the library. That gives us an opportunity to observe collaboration, planning and continuity across real sessions. The evaluation criteria stay in this repository so the assistant encounters the ordinary project instructions.
+[Redzen](plans/redzen-field-trial.md) gives us an opportunity to observe collaboration, planning and continuity across real sessions. Setup alone produced explanations we could check against code and tests. We still need to see how well a fresh assistant can use them before introducing Colin’s question about reorganising the library. The evaluation criteria stay here.
 
 ### Later checks
 

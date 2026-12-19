@@ -19,7 +19,7 @@ This keeps the method consistent across projects and lets each project choose wh
 
 To have an assistant do the setup, give it a checkout or a link to the revision of this repository you want to use. Name the target directory and ask it to follow `setup.md`. It will need the files linked from the guide.
 
-You can adopt Lode Working in an existing project even if you have no further work planned. The assistant [builds the initial Lode](setup.md#build-the-initial-lode) by exploring the project, explaining how its parts fit together and connecting important decisions and findings to their evidence.
+You can adopt Lode Working in an existing project even if you have no further work planned. The assistant [builds the initial Lode](setup.md#build-the-initial-lode) by exploring the project, explaining how its parts fit together and connecting important decisions and findings to their evidence. [Setup ends](setup.md#finish-setup) with a brief report. Significant findings may also warrant a draft plan for your consideration. You decide whether and when to take anything further.
 
 ## How it works in practice
 
@@ -29,7 +29,7 @@ A small project can keep all three and its plan in `memory/summary.md`. As the p
 
 You and the assistant work as collaborators. A central aim of [Lode Coding](https://fjzeit.github.io/lode) is **cognitive ownership**. You stay closely involved so you can explain the work, question its assumptions and take responsibility for the result. The assistant should challenge your direction when it has grounds for concern. You have the final say.
 
-If two records disagree, or the work differs from what the Lode describes, the assistant [pauses to discuss it with you](lode-working.md#discuss-discrepancies-before-acting). You might agree with a suggested correction straight away. You might also reconsider the original decision together. You can explicitly delegate more decisions for a particular project and still expect to know what the assistant changes and why.
+If two records disagree, or the work differs from what the Lode describes, the assistant records the discrepancy and explains why it matters. It can continue gathering knowledge while the question stays open. If a change depends on choosing between accounts, the assistant [pauses to discuss it with you](lode-working.md#discuss-discrepancies-before-acting). You might agree with a suggested correction straight away or reconsider the original decision together. You can explicitly delegate more decisions for a particular project and still expect to know what the assistant changes and why.
 
 A [plan](lode-working.md#let-plans-evolve) gives you a place to explore possibilities together and track progress. You can agree to carry out one part while still discussing another. The assistant records what you’ve agreed, what’s done and what remains open. Lasting findings go into the wider Lode as you work, so a short-lived plan can go when its job is done. A high-level plan can still explain how the parts of a major project fit together.
 

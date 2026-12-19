@@ -6,7 +6,7 @@ Keep source and tests in the layout used by the project's language or framework.
 
 - Read the relevant implementation, tests, and local build instructions. Keep useful verification commands in the project's existing developer guide or `AGENTS.md`.
 - Capture knowledge a maintainer could miss by reading the code alone. Examples include why an interface accepts a particular unit, which caller relies on an edge case, and why a simpler-looking design was rejected.
-- If you discover a discrepancy among the code, tests, requirements or Lode entries, [pause and discuss it](../lode-working.md#discuss-discrepancies-before-acting). Use the code and tests to show what the software does. Compare that with what the records say it should do. If the requirement itself may need to change, explain why and discuss the alternatives with the user.
+- If the code, tests, requirements or Lode entries disagree, record what the software does, what the tests cover and what the records say callers can expect. Explain the consequences to the user. Continue documenting the project. [Pause and discuss the discrepancy](../lode-working.md#discuss-discrepancies-before-acting) before making a change that depends on the intended behaviour.
 - After an agreed change, run the relevant check and update the affected entries. Point to the owning code and test by name or relative path. Explain what changed and what remains unverified.
 
 The emphasis on present behaviour, contracts, and engineering rationale comes from fjzeit’s Lode Coding method. [Lode Coding](https://fjzeit.github.io/lode)

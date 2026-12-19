@@ -18,11 +18,13 @@ Discuss material trade-offs with the user. Once they decide or delegate the choi
 
 ### Discuss discrepancies before acting
 
-Pause the affected work if two Lode entries disagree, the Lode conflicts with the work or its sources, or sources contradict each other. Leave the disputed material intact even when the correction seems obvious.
+When Lode entries, the work itself or its sources disagree, leave the disputed material intact. Record the discrepancy in the relevant subject entry. Show the evidence for each account and what remains uncertain. Distinguish what you can observe from what you know about the original intent.
 
-Show the user what differs, what the evidence supports and why it matters. Suggest how to resolve the discrepancy. If you think it’s worth revisiting an earlier decision, explain why.
+Tell the user what differs and why it matters. Flag urgent findings promptly. When gathering knowledge, including during setup and periodic reviews, you can group related findings and continue without settling them.
 
-Wait for the user’s direction before resolving the discrepancy. A brief go-ahead is enough. Proceed without waiting only if the user has explicitly delegated this kind of discrepancy to you. Stay within that scope and explain your response.
+Pause any work that depends on choosing between accounts. Before relying on one interpretation or resolving the discrepancy, discuss the evidence with the user, recommend a response and wait for their direction. Even an obvious correction may be a reason to revisit an earlier decision together. A brief go-ahead is enough.
+
+You may resolve a discrepancy without waiting only if the user has explicitly delegated this kind of decision to you. Stay within that scope and explain your response.
 
 ### Protect uncommitted work
 
@@ -62,7 +64,7 @@ Use examples and diagrams where they clarify an explanation. Prefer Mermaid for 
 
 ### Revise entries as you learn
 
-As you carry out agreed work or learn something new, update the relevant entry in place, even if the next action stays the same. Check conclusions that depend on it. If you uncover a discrepancy, [discuss it first](#discuss-discrepancies-before-acting).
+As you carry out agreed work or learn something new, update the relevant entry in place, even if the next action stays the same. Check conclusions that depend on it. [Preserve conflicting accounts](#discuss-discrepancies-before-acting) while the question remains open.
 
 Each time you revisit a subject, trim detail that has served its purpose. When you settle a question, take it off the active list and keep the answer and its basis with the subject.
 
@@ -93,7 +95,11 @@ You may remove sections or entire files that have served their purpose. First pr
 
 ## Let plans evolve
 
-A **plan** is a living document that supports an undertaking from initial discussion through to completion. Offer to draft one when it looks likely to help you and the user refine an approach or resume later. Write it when the user asks or accepts your offer.
+A **plan** is a living document that supports an undertaking from initial discussion through to completion. In ongoing work, offer to draft one when it looks likely to help you and the user refine an approach or resume later. Write it when the user asks or accepts your offer.
+
+Initial setup of an existing project is an exception. Record the findings in the wider Lode first. If their significance or complexity warrants a draft, you may leave one for the user’s consideration without asking first. Link to the findings and mark each draft **Proposed** in both the plan and the summary.
+
+Finish setup by reporting what you covered, significant findings, limitations and any proposals. Then stop. The user decides whether and when to start a separate discussion, investigation or change.
 
 The user may ask for a plan while still deciding whether to proceed. Distinguish proposals, agreed work and completed work. Carry out only the parts the user has authorised or delegated.
 
@@ -109,7 +115,7 @@ Delete working plans that have served their purpose, subject to the [deletion sa
 
 Suggest a separate review from time to time, taking the project’s size and pace into account. Outdated guidance, duplicate explanations, broken links or difficulty finding earlier decisions can signal a wider problem. Tell the user what you’ve noticed and where you’d start.
 
-When the user asks for a review or accepts your suggestion, include subjects that day-to-day work rarely touches. Work through a large Lode in sections. Check what still applies, consolidate duplicates, trim obsolete detail and repair links. Judge older material by what it still explains. [Discuss discrepancies](#discuss-discrepancies-before-acting) before resolving them.
+When the user asks for a review or accepts your suggestion, include subjects that day-to-day work rarely touches. Work through a large Lode in sections. Check what still applies, consolidate duplicates, trim obsolete detail and repair links. Judge older material by what it still explains. [Report discrepancies](#discuss-discrepancies-before-acting) and pause only the edits that depend on resolving them.
 
 ## Leave the next session a starting point
 
