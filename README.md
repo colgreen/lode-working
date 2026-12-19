@@ -36,7 +36,7 @@ From time to time, either of you can suggest a separate [review of the Lode](lod
 
 ## Start a project
 
-To have an assistant do the setup, give it a checkout or a link to the revision of this repository you want to use. Name the target directory and ask it to follow the [setup guide](setup.md). It will need the files linked from the guide.
+To have an assistant do the setup, give it a checkout or a link to the revision of this repository you want to use. Name the target directory and ask it to follow the [setup guide](setup.md). It needs access to the guide, the two shared files and any relevant profiles.
 
 If your project spans several repositories or draws on knowledge maintained elsewhere, tell the assistant where to find those resources and which it may consult or modify.
 
@@ -46,7 +46,9 @@ For a new project, start with a short summary. For an existing project, the assi
 
 The assistant [leaves changes uncommitted for review](lode-working.md#protect-uncommitted-work), including during setup, unless you ask it to commit or explicitly delegate that responsibility.
 
-Each project keeps an unchanged copy of [the core instructions](lode-working.md) and their [licence](LICENSE). The project’s own `AGENTS.md` links to the local core and the summary. Put project-specific rules and any explicit delegation there. Local rules take precedence, and each project chooses when to adopt updates.
+Each project keeps an unchanged copy of [the core instructions](lode-working.md) and their [licence](LICENSE). The project’s own `AGENTS.md` links to the local core and the summary. Put project-specific rules and any explicit delegation there. Local rules take precedence.
+
+The revision number at the top of `lode-working.md` identifies the pair you have. Use the [changelog](CHANGELOG.md) to decide whether and when to [update your project](setup.md#updating-the-core).
 
 | If you're working on… | Optional guidance for writing local rules |
 | --- | --- |
@@ -55,7 +57,7 @@ Each project keeps an unchanged copy of [the core instructions](lode-working.md)
 
 ## Maintaining Lode Working
 
-The [maintainer map](memory/summary.md#map) points to the reasoning behind the method and the work still under discussion.
+The [maintainer map](memory/summary.md#map) points to the reasoning behind the method, [how to publish a revision](memory/summary.md#publishing-a-revision) and the work still under discussion.
 
 ## License
 

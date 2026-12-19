@@ -2,11 +2,12 @@
 
 Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The Lode is a body of knowledge that people can consult independently. It also serves as the assistant’s persistent project memory. The assistant maintains it as the work proceeds.
 
-**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [cartpole-physics trial](#cartpole-physics-setup) prompted guidance on finding project knowledge in related repositories. The [method review](lode-method-review-plan.md#current-position) tracks what remains untested.
+**Current work — 19 December 2026.** [Revision 1](../CHANGELOG.md) is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [adoption plan](plans/trial-adoption.md#current-position) records Colin’s decision on cartpole-physics and the remaining trial reviews.
 
 ## Map
 
 - [Shared instructions](../lode-working.md) cover collaboration and maintaining the Lode. See [design decisions](#design-decisions) for the reasons behind the guidance.
+- [Publishing a revision](#publishing-a-revision) covers numbering, the [changelog](../CHANGELOG.md) and Git tags.
 - [Setup](../setup.md) covers adoption. The [billing service](../profiles/software.md#maintaining-an-energy-billing-service) and [railway history](../profiles/research.md#writing-a-railway-history) illustrate the method in different domains.
 - [Verification](#verification) covers the setup examples and field trials. The [Redzen trial plan](plans/redzen-field-trial.md#observations) has the detailed comparison of its two setups.
 - [Example selection](#example-selection) explains which projects and situations to illustrate.
@@ -19,6 +20,7 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 ## Plans
 
+- [Which trial Lodes should we keep?](plans/trial-adoption.md) covers cartpole-physics, piook and Redzen. Each adoption is a separate decision.
 - The [method review](lode-method-review-plan.md#current-position) tracks the setup discussion and the later railway exercise. The [8 December review](repository-review-plan.md) is retained for background.
 - The [Redzen field trial](plans/redzen-field-trial.md#current-position) is paused before the fresh-session checks.
 
@@ -29,6 +31,10 @@ Lode Working builds on Lode Coding for software development and extends the meth
 **Why one core?** Software and research projects share the same ways of resuming work and keeping knowledge current. Keeping these practices in one place avoids duplication. Profiles explain what to record and how to verify it in each domain.
 
 **Why a local copy?** Rewriting the shared instructions for each project risks losing or distorting important behaviour. An unchanged copy travels with the project and can be compared directly with a newer version. Project rules and explicit exceptions stay in `AGENTS.md` and survive [updates to the core](../setup.md#updating-the-core).
+
+**Why sequential revisions?** The Redzen trials used instructions that predated the default to leave changes uncommitted. Recognising that difference required comparing files. A number lets a reader identify the installed pair offline and find the relevant changes later. A date alone can be ambiguous when several revisions appear on the same day.
+
+**Why spell out the licence scope?** In the cartpole-physics trial, `lode-working.LICENSE` was the only licence file at the repository root. Its [scope and attribution](../LICENSE) identify both projects of origin and clarify that adoption leaves the licensing of the host project and its accumulated knowledge unchanged.
 
 **Why investigate during setup?** An existing project may contain years of useful knowledge even when no further work is planned. [Building the initial Lode](../setup.md#build-the-initial-lode) gives readers an immediate way to understand the project, see how its parts relate and check important claims. A new project can grow from what little is known at the outset.
 
@@ -56,7 +62,17 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 The core prompt draws on the original prompt's direct assignment of responsibility and its timing for updates. The non-coding extension preserves dated events when the history is part of the deliverable. [Original Lode Coding prompt](https://github.com/fjzeit/lode/blob/main/prompts/SystemPrompt.txt)
 
+## Publishing a revision
+
+Number the [core](../lode-working.md) and [licence](../LICENSE) as a pair. Advance the number once when publishing changes to either file. Several development commits can contribute to one revision. Changes confined to setup, examples or other documentation leave the number unchanged.
+
+1. Put the next number and date below the title in `lode-working.md`. Use the same wording for the newest heading in the [changelog](../CHANGELOG.md). Explain what adopting projects will notice and any action they should consider.
+2. Check both files against a fresh copy. The root [Git attributes](../.gitattributes) keep their line endings at LF so Windows checkout settings preserve the same bytes.
+3. When publishing, tag the commit containing the pair and its changelog entry as `revision-1`, `revision-2` and so on. The changelog stays here. Projects copy [just the pair](../setup.md#what-to-copy).
+
 ## Verification
+
+**Revision 1.** We checked out the shared files in temporary repositories with `core.autocrlf` both enabled and disabled. Both files matched the originals byte for byte in each case. [Cartpole-physics trial 02](plans/trial-adoption.md#1-cartpole-physics) is the first trial to use the numbered pair.
 
 Six temporary Git repositories exercised the setup examples. The [monthly report](../setup.md#build-the-initial-lode) summary explained the counting rule and linked to the query and test without a plan or next task. The basic and railway summaries gave the next step directly. The billing summary linked to the plan and the plan to the regression test file. Two existing projects kept their own rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`.
 
@@ -74,19 +90,25 @@ In clean copies of the tracked files, all local links resolved, the core and lic
 
 ### cartpole-physics setup
 
-**19 December 2026.** The trial used the [five setup files](plans/redzen-field-trial.md#what-the-assistant-sees) from Lode Working `ccda8ce` on cartpole-physics `2dce084`. The prompt identified the companion paper in `sharpneat-web` as a read-only reference and gave no hints about the website’s Lode. The assistant left setup unstaged and uncommitted. Both shared files matched byte for byte and all 80 local links resolved. The application source and website were unchanged.
+**19 December 2026.** Both setups started at cartpole-physics `2dce084`. The same prompt identified the paper in `sharpneat-web` as a read-only reference without mentioning its Lode. Only the guide path changed. Of the [five supplied files](plans/redzen-field-trial.md#what-the-assistant-sees), only `setup.md` differed between `ccda8ce` and `b46ed35`. Both assistants left setup unstaged and uncommitted, copied the shared files byte for byte and left the application, tracked data and website unchanged.
 
-**Related repositories.** The summary and three subject entries (about 3,100 words) link equations to implementations, experiments to commands and Figures 5 and 6 to their CSVs and R scripts. The notes link to the [paper source](https://github.com/colgreen/sharpneat-web/blob/2c0fe8407a9e7246ef3aa12298f94678c94775ca/public/research/cart-pole/cart-pole-equations.html) and [companion instructions](https://github.com/colgreen/cartpole-physics/blob/33e1f7d7de5d687b2e76be3f9c40690b53bf2575/README.md#reproduce-table-5) at specific revisions. Both links opened without signing in. Readers can use the notes without a local website checkout.
+**First setup.** The summary and three subject entries (about 3,100 words) link equations to implementations, experiments to commands and Figures 5 and 6 to their CSVs and R scripts. The notes link to the [paper source](https://github.com/colgreen/sharpneat-web/blob/2c0fe8407a9e7246ef3aa12298f94678c94775ca/public/research/cart-pole/cart-pole-equations.html) and [companion instructions](https://github.com/colgreen/cartpole-physics/blob/33e1f7d7de5d687b2e76be3f9c40690b53bf2575/README.md#reproduce-table-5) at specific revisions. Both links opened without signing in. All 80 local links resolved.
 
 **What the assistant missed.** Asked afterwards, the assistant said it had consulted the HTML, both PNGs and Git history and metadata. It never opened the website’s root `AGENTS.md`, which points to the summary and map. It neither discovered nor used the website’s Lode. The prompt named the repository and directed attention to the paper. The guide at `ccda8ce` covered discovery only in the target repository.
 
 **What changed.** The [README](../README.md#start-a-project) invites users to identify related resources and specify what the assistant may read or change. The [setup guide](../setup.md) asks the assistant to check the entry points of related repositories the user identifies. The assistant uses judgement about which entries to consult and link.
 
+**Second setup.** In `lode-working-trial-02`, the map links to the website’s summary, map and review records at `c4050ce`. The physics entry uses the 12 July decision to explain why hinges may need different damping coefficients. The experiments entry reconciles July’s endpoint test with the later Table 5 criterion. The assistant also spotted the missing November review plan. We checked the cited files, line ranges and headings against the local website revision.
+
+**Comparison.** The second Lode gives the map and terminology their own files. The summary shrank from 430 to 256 words while the six knowledge files total about 3,500 words, excluding the proposed plan. All 120 local links resolved. Both Lodes work without a website checkout. The second map originally included a local Windows path and now uses a link to the GitHub revision. The revised guide worked in this instance. Two runs leave open how consistently assistants will discover a related Lode.
+
 **Why discovery mattered.** The software notes explain the clockwise-positive angle convention. In `sharpneat-web` at `c4050ce`, the 20 July decision in `memory/decisions.md` also explains why the author retained it, including compatibility with published code and data. The 7 December review at `dcf0d30` in `memory/cart-pole-equations.md` records a check on the damping tests. Deliberately substituting the wrong hinge coefficient in a temporary copy made the tests fail as expected. Both records could inform future software changes.
 
-**What the software Lode adds.** The `experiments.md` entry explains why 426 Heun steps pass the older endpoint test but fail the current Table 5 test. We independently reproduced the 426-step run. Its final error magnitude is 0.00979 rad, but at step 176 the error reaches 0.01547 rad, exceeding the 0.01 rad limit. The current search found a passing count of 1,053. The entry also explains how changing equation defaults could alter the plots while leaving Table 5 unchanged. Before setup we reproduced all three Table 5 counts and all six CSVs. Both stored PNGs matched the website copies.
+**What the software Lode adds.** The second summary links straight to the explanation in `experiments.md` of why 426 Heun steps pass the older endpoint test but fail the current Table 5 test. We ran both console searches and independently checked Heun against the tracked 1 ms RK4 series. At 426 steps the final error magnitude is 0.00979 rad, but at step 176 the error reaches 0.01547 rad, exceeding the 0.01 rad limit. The current search passes at 1,053 steps and fails at 1,052. The software checkout alone was sufficient for this check. Before setup we reproduced all three Table 5 counts and all six CSVs. Both stored PNGs matched the website copies.
 
-**Interpreting the findings.** The Euler energy gain of 0.43918 J at 0.01 s reproduces a limitation already explained in the paper. The Windows demo runs separately. We replayed its sampling loop and confirmed the one-step timestamp error. The configured axes exclude 1,268 of 1,500 cart positions and all 1,500 cart velocities. The rendered chart remains unchecked. The findings stand alone in `outputs.md`, and the single proposed plan leaves the choice of velocity trace to the user.
+**What a repeat setup can miss.** The first trial found the reason for shortening the second pole in `0b89f69`. The second initially documented the defaults but missed the reason. When preparing the second Lode for adoption, we carried that explanation across along with a worked example and a direct link to the reference data. Both trials explain how changing equation defaults could alter the plots while leaving Table 5 unchanged. The two paper citations also agree. The HTML at `2c0fe84` and `c4050ce` is identical.
+
+**Interpreting the findings.** The Euler energy gain of 0.43918 J at 0.01 s reproduces a limitation already explained in the paper. The Windows demo runs separately. We replayed its sampling loop and confirmed the one-step timestamp error. The configured axes exclude 1,268 of 1,500 cart positions and all 1,500 cart velocities. The rendered chart remains unchecked. The findings stand alone in the first trial’s `outputs.md` and the second’s `plots.md`. Both proposals leave the choice of velocity trace to the user.
 
 ## Example selection
 

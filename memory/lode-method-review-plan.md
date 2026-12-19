@@ -8,7 +8,7 @@ Review started 17 December 2026 at `b763fea`
 
 **19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point).
 
-After the [cartpole-physics trial](summary.md#cartpole-physics-setup), we updated the [README](../README.md#start-a-project) and [setup guide](../setup.md) to cover related repositories. Whether a fresh assistant now finds a related Lode unaided remains untested. [Redzen](plans/redzen-field-trial.md#current-position) remains paused.
+In the [second cartpole-physics setup](summary.md#cartpole-physics-setup), a fresh assistant following the [revised guide](../setup.md) found and used the related Lode. The prompt named the website repository and paper only. The [Redzen checks](plans/redzen-field-trial.md#current-position) remain paused.
 
 ## Decisions
 
@@ -102,6 +102,8 @@ This repository provided a useful test. I followed the links a returning assista
 **Checked.** [Setup checks in six projects](summary.md#verification) covered the files and links, including an existing project with no planned work. The [README](../README.md#start-a-project) now supplies the repository context. The [licence](../LICENSE) includes the [upstream notice](https://github.com/fjzeit/lode/blob/main/LICENSE) verified on 17 December 2026. Its local name, `lode-working.LICENSE`, keeps it separate from the target project's licence.
 
 ## Field trial
+
+The [adoption plan](plans/trial-adoption.md#current-position) covers which trial Lodes to keep and what we can learn from maintaining them during ordinary work.
 
 [Redzen](plans/redzen-field-trial.md) gives us an opportunity to observe collaboration, planning and continuity across real sessions. Setup alone produced explanations we could check against code and tests. We still need to see how well a fresh assistant can use them before introducing Colin’s question about reorganising the library. The evaluation criteria stay here.
 

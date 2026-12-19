@@ -6,7 +6,7 @@ When the user identifies a related repository, check its usual entry points, suc
 
 ## What to copy
 
-Use the two files from the same revision of this repository. Copy them together into the target project, normally beside its root `AGENTS.md`.
+Use the two files from the same revision of this repository. The number and date at the top of `lode-working.md` identify the pair. Copy both files unchanged into the target project, normally beside its root `AGENTS.md`.
 
 | Source in Lode Working | Copy to the target project as |
 | --- | --- |
@@ -103,7 +103,11 @@ Check that someone with a clean checkout can resume the work and find the eviden
 
 ## Updating the core
 
-Each project chooses when to update. Compare the local core with the proposed revision and explain changes that affect how you work together. If the copy contains local edits, agree where those rules belong before replacing it. Keep them in the project's own instructions. Replace the core and its accompanying licence together, then repeat the checks below.
+Each project chooses when to update. Check the revision at the top of the local `lode-working.md`. The [changelog](CHANGELOG.md) summarises what changed between revisions. Earlier copies may be unnumbered.
+
+Compare both local files with the proposed pair, even if the revision numbers match. Explain changes that affect how you work together. If the core contains local edits, agree which rules to keep in the project’s own instructions before replacing it.
+
+Once agreed, replace the [two files](#what-to-copy) together and repeat the [file and link checks](#finish-setup). Keep the existing Lode and plans in place.
 
 ## Finish setup
 
