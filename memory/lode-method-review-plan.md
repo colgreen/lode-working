@@ -8,7 +8,7 @@ Review started 17 December 2026 at `b763fea`
 
 **19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point).
 
-In the [second cartpole-physics setup](summary.md#cartpole-physics-setup), a fresh assistant following the [revised guide](../setup.md) found and used the related Lode. The prompt named the website repository and paper only. The [Redzen checks](plans/redzen-field-trial.md#current-position) remain paused.
+In the [second cartpole-physics setup](summary.md#cartpole-physics-setup), a fresh assistant following the [revised guide](../setup.md) found and used the related Lode. The prompt named the website repository and paper only. The [Redzen comparison](plans/redzen-field-trial.md#fresh-session-comparison) tested retrieval from two existing Lodes.
 
 ## Decisions
 
@@ -103,9 +103,9 @@ This repository provided a useful test. I followed the links a returning assista
 
 ## Field trial
 
-The [adoption plan](plans/trial-adoption.md#current-position) covers which trial Lodes to keep and what we can learn from maintaining them during ordinary work.
+The [completed adoption plan](plans/trial-adoption.md#current-position) records why we kept the Lodes for cartpole-physics, piook and Redzen. Ordinary work can now show what the assistant keeps current unaided and how much effort upkeep takes.
 
-[Redzen](plans/redzen-field-trial.md) gives us an opportunity to observe collaboration, planning and continuity across real sessions. Setup alone produced explanations we could check against code and tests. We still need to see how well a fresh assistant can use them before introducing Colin’s question about reorganising the library. The evaluation criteria stay here.
+Both [fresh Redzen sessions](summary.md#redzen-retrieval) connected an explanation to its supporting code without help. The second also distinguished a proposed remedy from an agreed change. Keep the existing handover question. Redzen [adopted trial 02](plans/trial-adoption.md#3-redzen). The next tests concern collaboration and continuity through actual work if Colin decides to explore reorganising the library.
 
 ### Later checks
 

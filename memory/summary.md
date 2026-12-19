@@ -2,7 +2,7 @@
 
 Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The Lode is a body of knowledge that people can consult independently. It also serves as the assistant’s persistent project memory. The assistant maintains it as the work proceeds.
 
-**Current work — 19 December 2026.** [Revision 1](../CHANGELOG.md) is on `main`. The `revision-1` tag identifies the shared instructions and licence. The [adoption plan](plans/trial-adoption.md#current-position) records Colin’s decision on cartpole-physics and the remaining trial reviews.
+**Current work — 19 December 2026.** [Revision 1](../CHANGELOG.md) is on `main`. The [published tag](https://github.com/colgreen/lode-working/tree/revision-1) matches the local tag at `00daecb`. Cartpole-physics, piook and Redzen have all [adopted the pair locally](plans/trial-adoption.md#current-position). The [method review](lode-method-review-plan.md#field-trial) still has to assess upkeep during ordinary work.
 
 ## Map
 
@@ -20,9 +20,8 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 ## Plans
 
-- [Which trial Lodes should we keep?](plans/trial-adoption.md) covers cartpole-physics, piook and Redzen. Each adoption is a separate decision.
 - The [method review](lode-method-review-plan.md#current-position) tracks the setup discussion and the later railway exercise. The [8 December review](repository-review-plan.md) is retained for background.
-- The [Redzen field trial](plans/redzen-field-trial.md#current-position) is paused before the fresh-session checks.
+- The [Redzen field trial](plans/redzen-field-trial.md#current-position) records both first answers. The design and continuity exercises remain open.
 
 ## Design decisions
 
@@ -78,13 +77,17 @@ Six temporary Git repositories exercised the setup examples. The [monthly report
 
 In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. The [first Redzen setup](plans/redzen-field-trial.md#first-setup) used `cc90ec1`. The [second](plans/redzen-field-trial.md#second-setup) used `b5329e1` and kept its findings accessible independently of two proposed plans.
 
+### Redzen retrieval
+
+The [two fresh sessions](plans/redzen-field-trial.md#first-answers) illustrate different uses of a Lode. A small worked example helped the first assistant explain why a stream can accept more data after a flush and where test coverage ends. The second assistant followed a warning in the summary to the exact failing input, the cause in the code and an unresolved decision in a proposed plan. We reproduced both behaviours independently. One exchange per setup gives us examples of useful retrieval, with no measure yet of long-term upkeep or time saved.
+
 ### piook setup
 
 **19 December 2026.** The setup-only trial used Lode Working `a362466` on piook `2b64f00` in the `lode-working-trial` worktree. The assistant left all changes unstaged and uncommitted. Git could see the new files. The shared instructions and licence matched byte for byte, all 70 internal links resolved and the C sources were unchanged.
 
 **What the Lode added.** The summary kept the map and terminology together in about 410 words. Two subject entries brought the total to about 2,000 words. The receiver entry relates the original installation notes to the current GPIO code. The decoder entry explains how four bits of the search pattern also enter the checksum. We used its instructions to reproduce all eight synthetic cases with a fresh GCC harness on Windows. The decoder accepted the `0xF4` example and rejected the README’s `0xF8` example, each with a valid checksum. The transmitted pattern, live hardware and full Linux build remain unverified.
 
-**Proposals and warnings.** The two proposed plans (about 380 words together) separate a wiring check from a message format check that could use existing recordings. Both findings stand on their own in the subject entries. The summary and README point to the GPIO warning. The final report listed possible hardware damage as the first of two findings, after the setup changes.
+**Proposals and warnings.** The two proposed plans (about 380 words together) separate a wiring check from a message format check that could use existing recordings. Both findings stand on their own in the subject entries. The summary and README introduction point to the GPIO warning. The [adoption review](plans/trial-adoption.md#2-piook) found that readers going directly to the wiring section could miss it. The final report listed possible hardware damage as the first of two findings, after the setup changes.
 
 **Why lead with serious risks?** Colin read only the final report. We don’t know whether the assistant raised the risk earlier. The [setup guide](../setup.md#finish-setup) now asks the assistant to make the danger clear at the start of the report, even if the user skips every update and link. A proposed plan should highlight the risk and remedy, or explain what evidence is needed to recommend one. Changing the disputed wiring instructions remains a separate decision.
 
