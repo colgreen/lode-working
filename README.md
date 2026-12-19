@@ -38,6 +38,8 @@ From time to time, either of you can suggest a separate [review of the Lode](lod
 
 To have an assistant do the setup, give it a checkout or a link to the revision of this repository you want to use. Name the target directory and ask it to follow the [setup guide](setup.md). It will need the files linked from the guide.
 
+If your project spans several repositories or draws on knowledge maintained elsewhere, tell the assistant where to find those resources and which it may consult or modify.
+
 For a new project, start with a short summary. For an existing project, the assistant [builds the initial Lode](setup.md#build-the-initial-lode) by exploring the work, explaining how its parts fit together and connecting findings to evidence. You can do this even if you have no further work planned.
 
 [Setup ends](setup.md#finish-setup) with a brief report highlighting any serious risks. Significant findings may also warrant a proposed plan. You decide whether and when to take anything further.

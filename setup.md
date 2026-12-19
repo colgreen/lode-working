@@ -2,6 +2,8 @@
 
 Each project keeps an unchanged copy of [`lode-working.md`](lode-working.md). Its own root `AGENTS.md` tells the assistant to read that copy and points to the project summary. For an [existing repository](#existing-repository), setup includes [building the initial Lode](#build-the-initial-lode), even when no further work is planned.
 
+When the user identifies a related repository, check its usual entry points, such as `AGENTS.md` and the README, for an existing Lode or other project knowledge. Consult relevant entries and link to useful sources. Respect the limits the user sets on what you may read or change.
+
 ## What to copy
 
 Use the two files from the same revision of this repository. Copy them together into the target project, normally beside its root `AGENTS.md`.

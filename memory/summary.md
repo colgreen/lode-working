@@ -2,7 +2,7 @@
 
 Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The Lode is a body of knowledge that people can consult independently. It also serves as the assistant’s persistent project memory. The assistant maintains it as the work proceeds.
 
-**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. After the [Redzen](plans/redzen-field-trial.md#current-position) and [piook](#piook-setup) setup trials, we’re reviewing how the [README](../README.md#would-lode-working-help-your-project) helps people decide whether to adopt the method.
+**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [cartpole-physics trial](#cartpole-physics-setup) prompted guidance on finding project knowledge in related repositories. The [method review](lode-method-review-plan.md#current-position) tracks what remains untested.
 
 ## Map
 
@@ -71,6 +71,22 @@ In clean copies of the tracked files, all local links resolved, the core and lic
 **Proposals and warnings.** The two proposed plans (about 380 words together) separate a wiring check from a message format check that could use existing recordings. Both findings stand on their own in the subject entries. The summary and README point to the GPIO warning. The final report listed possible hardware damage as the first of two findings, after the setup changes.
 
 **Why lead with serious risks?** Colin read only the final report. We don’t know whether the assistant raised the risk earlier. The [setup guide](../setup.md#finish-setup) now asks the assistant to make the danger clear at the start of the report, even if the user skips every update and link. A proposed plan should highlight the risk and remedy, or explain what evidence is needed to recommend one. Changing the disputed wiring instructions remains a separate decision.
+
+### cartpole-physics setup
+
+**19 December 2026.** The trial used the [five setup files](plans/redzen-field-trial.md#what-the-assistant-sees) from Lode Working `ccda8ce` on cartpole-physics `2dce084`. The prompt identified the companion paper in `sharpneat-web` as a read-only reference and gave no hints about the website’s Lode. The assistant left setup unstaged and uncommitted. Both shared files matched byte for byte and all 80 local links resolved. The application source and website were unchanged.
+
+**Related repositories.** The summary and three subject entries (about 3,100 words) link equations to implementations, experiments to commands and Figures 5 and 6 to their CSVs and R scripts. The notes link to the [paper source](https://github.com/colgreen/sharpneat-web/blob/2c0fe8407a9e7246ef3aa12298f94678c94775ca/public/research/cart-pole/cart-pole-equations.html) and [companion instructions](https://github.com/colgreen/cartpole-physics/blob/33e1f7d7de5d687b2e76be3f9c40690b53bf2575/README.md#reproduce-table-5) at specific revisions. Both links opened without signing in. Readers can use the notes without a local website checkout.
+
+**What the assistant missed.** Asked afterwards, the assistant said it had consulted the HTML, both PNGs and Git history and metadata. It never opened the website’s root `AGENTS.md`, which points to the summary and map. It neither discovered nor used the website’s Lode. The prompt named the repository and directed attention to the paper. The guide at `ccda8ce` covered discovery only in the target repository.
+
+**What changed.** The [README](../README.md#start-a-project) invites users to identify related resources and specify what the assistant may read or change. The [setup guide](../setup.md) asks the assistant to check the entry points of related repositories the user identifies. The assistant uses judgement about which entries to consult and link.
+
+**Why discovery mattered.** The software notes explain the clockwise-positive angle convention. In `sharpneat-web` at `c4050ce`, the 20 July decision in `memory/decisions.md` also explains why the author retained it, including compatibility with published code and data. The 7 December review at `dcf0d30` in `memory/cart-pole-equations.md` records a check on the damping tests. Deliberately substituting the wrong hinge coefficient in a temporary copy made the tests fail as expected. Both records could inform future software changes.
+
+**What the software Lode adds.** The `experiments.md` entry explains why 426 Heun steps pass the older endpoint test but fail the current Table 5 test. We independently reproduced the 426-step run. Its final error magnitude is 0.00979 rad, but at step 176 the error reaches 0.01547 rad, exceeding the 0.01 rad limit. The current search found a passing count of 1,053. The entry also explains how changing equation defaults could alter the plots while leaving Table 5 unchanged. Before setup we reproduced all three Table 5 counts and all six CSVs. Both stored PNGs matched the website copies.
+
+**Interpreting the findings.** The Euler energy gain of 0.43918 J at 0.01 s reproduces a limitation already explained in the paper. The Windows demo runs separately. We replayed its sampling loop and confirmed the one-step timestamp error. The configured axes exclude 1,268 of 1,500 cart positions and all 1,500 cart velocities. The rendered chart remains unchecked. The findings stand alone in `outputs.md`, and the single proposed plan leaves the choice of velocity trace to the user.
 
 ## Example selection
 

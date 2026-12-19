@@ -8,7 +8,7 @@ Review started 17 December 2026 at `b763fea`
 
 **19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point).
 
-After [three setup trials](summary.md#verification), review the [README](../README.md#would-lode-working-help-your-project) from a prospective user’s perspective. Can they judge what the method would add to their existing practices? The [Redzen checks](plans/redzen-field-trial.md#current-position) remain paused.
+After the [cartpole-physics trial](summary.md#cartpole-physics-setup), we updated the [README](../README.md#start-a-project) and [setup guide](../setup.md) to cover related repositories. Whether a fresh assistant now finds a related Lode unaided remains untested. [Redzen](plans/redzen-field-trial.md#current-position) remains paused.
 
 ## Decisions
 
