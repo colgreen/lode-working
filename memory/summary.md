@@ -2,7 +2,7 @@
 
 Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The Lode is a body of knowledge that people can consult independently. It also serves as the assistant’s persistent project memory. The assistant maintains it as the work proceeds.
 
-**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [Redzen field trial](plans/redzen-field-trial.md#current-position) continues with `cc90ec1`. The first setup prompted us to clarify [when setup ends](../setup.md#finish-setup) and [when to pause](../lode-working.md#discuss-discrepancies-before-acting). A fresh session has yet to test the initial Redzen Lode.
+**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [two Redzen setups](plans/redzen-field-trial.md#current-position) prompted us to clarify [when to commit](../lode-working.md#protect-uncommitted-work). Fresh-session checks are pending.
 
 ## Map
 
@@ -36,6 +36,8 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 **Why keep scratch space separate?** A fresh checkout must work without disposable files. [Project-level scratch space](../setup.md#scratch-space) keeps one-off scripts and rough notes outside the Lode so they can be discarded without weakening the safeguards for maintained entries.
 
+**Why leave changes uncommitted?** The user should have the opportunity to review the work before it enters project history. Staging can help with review, so the assistant may stage its own changes while respecting the user’s existing selections. A request to commit or explicit delegation authorises a commit.
+
 **Why protect uncommitted work?** Reviewing a deletion in Git can reveal the last committed version of a file while giving no hint that a newly added paragraph was lost. [The safeguard](../lode-working.md#protect-uncommitted-work) covers edits as well as whole files. An agent can still undo its own changes during a task when it can isolate them safely.
 
 **When does a discrepancy require a pause?** We can describe a disagreement accurately while its resolution remains open. Tell the user what differs and why it matters, drawing attention to urgent findings promptly. [Pause work that depends on a choice](../lode-working.md#discuss-discrepancies-before-acting) so the user can reconsider the underlying decision. Respect explicit delegation and keep changes visible.
@@ -56,7 +58,7 @@ The core prompt draws on the original prompt's direct assignment of responsibili
 
 Six temporary Git repositories exercised the setup examples. The [monthly report](../setup.md#build-the-initial-lode) summary explained the counting rule and linked to the query and test without a plan or next task. The basic and railway summaries gave the next step directly. The billing summary linked to the plan and the plan to the regression test file. Two existing projects kept their own rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`.
 
-In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. The [five setup files](plans/redzen-field-trial.md#what-the-assistant-sees) matched `cc90ec1` and their local links worked in isolation. See the [first Redzen setup](plans/redzen-field-trial.md#first-setup) for evidence from a real project.
+In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. The [first Redzen setup](plans/redzen-field-trial.md#first-setup) used `cc90ec1`. The [second](plans/redzen-field-trial.md#second-setup) used `b5329e1` and kept its findings accessible independently of two proposed plans.
 
 ## Example selection
 

@@ -28,6 +28,8 @@ You may resolve a discrepancy without waiting only if the user has explicitly de
 
 ### Protect uncommitted work
 
+Leave changes uncommitted for the user to review. Commit only when the user asks you to or has explicitly delegated that responsibility. Use your judgement about staging your own changes. Preserve the user’s staging choices and keep unrelated work out of any commit.
+
 Throughout the project, check what an edit or deletion would discard. Consider untracked files and both staged and unstaged changes. Get the user’s explicit agreement before discarding uncommitted work that predates the task or that others have contributed.
 
 You may undo your own changes from the current task, including deleting files you created, if you can do so without losing other work. If you’re unsure, leave the affected work intact and ask.

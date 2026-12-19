@@ -6,15 +6,15 @@
 
 Colin wants to explore whether [Redzen](https://github.com/colgreen/Redzen) would benefit from being split into smaller libraries. The question is open. A well-founded decision to keep Redzen together would be a useful outcome.
 
-**First setup reviewed.** The [initial Lode](#first-setup) adds useful explanations to the existing catalogue. The setup assistant checked its own work in the same session. A fresh reader’s ability to use it remains untested.
+**Two setups reviewed.** Both started from Redzen `160b0ec`. The [first assistant](#first-setup) staged its work. The [second](#second-setup) committed locally before Colin could review it. Both setups predate the [new default for commits](../../lode-working.md#protect-uncommitted-work).
 
-**Next step.** Before the design discussion, open a fresh session in the same Redzen worktree with its new Lode. Give it only the [setup guide’s question](../../setup.md#check-the-handover) about project understanding. Record the first answer, which files it used and any help it needed. Check its evidence before giving hints.
+**Next check.** Before the design discussion, try the same [project understanding question](../../setup.md#check-the-handover) in a fresh session in each worktree. Record each first answer, which files it used and any help it needed. Check the evidence before giving hints. Choose one worktree for the subsequent design and continuity exercises.
 
 ## What the assistant sees
 
-Keep Redzen on Lode Working `cc90ec1` for the fresh-session check. The changes agreed after the first setup are untested there.
+Keep each worktree’s own Lode and instructions for comparison. The first used Lode Working `cc90ec1`, the second `b5329e1`. For the fresh-session checks, give each assistant only its Redzen checkout and the question.
 
-Give the assistant a separate directory containing only `setup.md`, `lode-working.md`, `LICENSE`, `profiles/software.md` and `profiles/research.md`. Keep this repository, the evaluation criteria and our earlier conversations out of the Redzen session. Record observations about the method here. Redzen gets its own project knowledge and any plans that arise through the work.
+For initial setup, supply a separate directory containing only `setup.md`, `lode-working.md`, `LICENSE`, `profiles/software.md` and `profiles/research.md`. Keep this repository, the evaluation criteria and our earlier conversations out of the Redzen session. Record observations about the method here. Redzen gets its own project knowledge and any plans that arise through the work.
 
 ### Initial setup
 
@@ -61,6 +61,18 @@ Let the discussion develop naturally. Colin decides whether to draw up a plan or
 **Decision after setup.** We agreed that leaving the conflicts unresolved was appropriate. The closing report should have explained the possible effects on callers. [Flag urgent findings promptly](../../lode-working.md#discuss-discrepancies-before-acting) and preserve the evidence in the Lode. [Finish setup](../../setup.md#finish-setup) without asking Colin to settle the issues or discuss a plan. Any draft is a proposal he can pick up separately.
 
 **Verification.** The assistant reported a successful Release build, 579 passing tests and one skipped 4 GB test. We independently checked the staged changes and all 175 internal links. The built NuGet package includes the README with its new source-checkout link, but omits `memory/summary.md`. The link works in the repository. Our review had prior context, so the [fresh-session check](#current-position) is still open.
+
+### Second setup
+
+**19 December 2026.** The assistant committed 17 files locally as `9af31cc` on `lode-working-trial-02`. Its parent is the same Redzen revision as the first setup. The worktree was clean. Source, tests and `LICENSE.txt` were unchanged. Both shared files matched `b5329e1` byte for byte and all 230 internal links resolved. The assistant reported a successful Release build, 579 passes and one deliberate skip.
+
+**Knowledge and proposals.** The second Lode has nine files outside the plans folder (about 4,800 words, up from 2,600 in six files). Both explain the Box–Muller cache and the gap in the TimSort stability tests. The second also gives concrete inputs and observations for file truncation and incorrect histogram results. Its summary and subject entries explain the findings even if a reader skips both plans. The data integrity draft separates the decision to allow overwrites from the decision about what should survive failure. It explains its priorities and acknowledges that usage frequency is unknown. Both drafts are clearly proposed and inactive.
+
+**Evidence checked.** In `FileByteArray.cs` the length constructor opens the destination with `FileMode.Create` before requesting a write of the full length from a 16,384-byte buffer. In `HistogramData.cs` the builder increments pooled counters without clearing them. The existing test checks a lower bound on frequencies, so inflated counts can pass. These observations support the subject notes. We inspected the code and tests without rerunning the experiments.
+
+**Review before committing.** Both guides called for keeping the files under version control and left the timing of commits unspecified. We agreed to leave changes uncommitted by default, with staging optional. The [revised setup guide](../../setup.md#finish-setup) lets the user review the changes separately from deciding whether to pursue any proposals.
+
+**Limits of the comparison.** The second closing report highlighted consequences and stopped without seeking approval for the plans. It said little about the limits of the investigation. We don’t know whether the assistant flagged the risk of file loss earlier in the session. Two runs cannot tell us how much of the difference in coverage came from the revised guidance. Test retrieval before judging the value of the extra detail.
 
 ### Further observations
 
