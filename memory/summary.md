@@ -1,11 +1,58 @@
 # Maintainer summary
 
-Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The [shared practices](../lode-working.md) and optional profiles are the basis for writing project-specific instructions. A returning assistant starts with the target project's `AGENTS.md` and follows it to the current-state file.
+Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The Lode is a body of knowledge that people can consult independently. It also serves as the assistant’s persistent project memory. The assistant maintains it as the work proceeds.
 
-**Next step — field trial.** Ask a first-time user to set up a project using only the [setup guide](../setup.md). Give an independent assistant a clean checkout and ask it to resume work. Use the [repository review plan](repository-review-plan.md#field-trial) to check what the assistant finds unaided and record where either participant needs help.
+**Current work — 18 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [core draft](../lode-working.md) incorporates all six decisions and the follow-up discussion. Our focus is now the [field trial](lode-method-review-plan.md#current-position).
 
-**Verification so far.** In three temporary Git repositories, a fresh process followed the links from `AGENTS.md`. In the new project it recovered the objective and next action from the summary. Both existing projects preserved their local instructions and handover, identified which rules took precedence, and linked successfully to the shared guidance, once at the root and once in an established guidance folder. These checks verified file contents and navigation. The field trial will test whether people and assistants can use them unaided.
+## Map
+
+- [Shared instructions](../lode-working.md) cover collaboration and maintaining the Lode. See [design decisions](#design-decisions) for the reasons behind the guidance.
+- [Setup](../setup.md) covers adoption. The [billing service](../profiles/software.md#maintaining-an-energy-billing-service) and [railway history](../profiles/research.md#writing-a-railway-history) illustrate the method in different domains.
+- [Verification](#verification) distinguishes the setup checks from the pending [field trial](lode-method-review-plan.md#field-trial).
+- [Example selection](#example-selection) explains which projects and situations to illustrate.
+
+## Terminology
+
+- **Core** means the shared instructions in `lode-working.md`. A **profile** adds guidance specific to a kind of work.
+- **Cognitive ownership** means the user retains the understanding and judgement needed to explain, direct and take responsibility for the work.
+- A **workstream** is a body of related work. A **plan** helps us explore, organise and resume that work. A **handover** prepares someone to pick it up.
+
+## Plans
+
+The [method review](lode-method-review-plan.md#current-position) is active. The [8 December review](repository-review-plan.md) is superseded and retained for background.
+
+## Design decisions
+
+**Why one core?** Software and research projects share the same ways of resuming work and keeping knowledge current. Keeping these practices in one place avoids duplication. Profiles explain what to record and how to verify it in each domain.
+
+**Why a local copy?** Rewriting the shared instructions for each project risks losing or distorting important behaviour. An unchanged copy travels with the project and can be compared directly with a newer version. Project rules and explicit exceptions stay in `AGENTS.md` and survive [updates to the core](../setup.md#updating-the-core).
+
+**Why Markdown by default?** People and assistants can read and edit it with ordinary text tools. Other formats can make particular information easier to use. For example, a large table may be easier to filter as a CSV file. [Link to it and explain it](../lode-working.md#explain-the-subject) so readers can find and interpret it without duplicating the data.
+
+**Why familiar names?** People can move between projects and know where to look for the summary, map, terminology and plans. [Splitting them out individually](../setup.md#from-one-file-to-several) lets a small project start with one file. The assistant can organise subject matter around the work itself.
+
+**Why keep scratch space separate?** A fresh checkout must work without disposable files. [Project-level scratch space](../setup.md#scratch-space) keeps one-off scripts and rough notes outside the Lode so they can be discarded without weakening the safeguards for maintained entries.
+
+**Why protect uncommitted work?** Reviewing a deletion in Git can reveal the last committed version of a file while giving no hint that a newly added paragraph was lost. [The safeguard](../lode-working.md#protect-uncommitted-work) covers edits as well as whole files. An agent can still undo its own changes during a task when it can isolate them safely.
+
+**Why discuss discrepancies?** Even an obvious correction may prompt a better decision. [Raise concerns](../lode-working.md#explore-consequential-choices-before-acting) and [discuss discrepancies](../lode-working.md#discuss-discrepancies-before-acting) before resolving them. Respect explicit delegation and keep changes visible.
+
+**Why suggest periodic reviews?** Routine upkeep can leave whole subjects untouched. An assistant that encounters outdated or duplicated guidance can explain what prompted a [wider review](../lode-working.md#review-the-lode-periodically) and suggest where to start. An old entry may still be the only record of why a decision was made.
+
+**Why suggest a plan?** The need often emerges mid-conversation. A draft gives both collaborators something to refine and a way to resume later. The assistant [offers to write one](../lode-working.md#let-plans-evolve) when that benefit becomes apparent, so the user can decide whether it would help.
+
+**Why keep handover details with the work?** A session can cover several workstreams, and each can span many sessions. During this review the summary pointed to a discussion while the plan already pointed to the field trial. Keeping the detailed next step in the plan gives us one place to update it. The summary points there or holds the details itself for work without a plan. A [handover](../lode-working.md#leave-the-next-session-a-starting-point) checks that this is enough for the next person or agent.
+
+**Why keep some plans?** [Plans evolve](../lode-working.md#let-plans-evolve) as we learn. The wider Lode records the reasoning and results throughout, so completed sub-plans can be deleted. A high-level plan can still explain how the parts of a major change fitted together. Git history is supplementary.
 
 The core prompt draws on the original prompt's direct assignment of responsibility and its timing for updates. The non-coding extension preserves dated events when the history is part of the deliverable. [Original Lode Coding prompt](https://github.com/fjzeit/lode/blob/main/prompts/SystemPrompt.txt)
 
-Keep examples sparse, fictional and broadly applicable. Choose projects where a decision or source from an earlier stage matters when someone resumes the work, such as maintaining software, revising a manuscript, or following a building project through construction. Keep the setup snippets usable across projects. Put subject-specific examples in the relevant profile, as with the [energy billing service](../profiles/software.md#maintaining-an-energy-billing-service) and the [railway history](../profiles/research.md#writing-a-railway-history). The core prompt includes one short entry showing how to record a decision and its rationale. Use the field trial to identify where readers need further guidance.
+## Verification
+
+Five temporary Git repositories exercised the setup examples. The basic and railway summaries gave the next step directly. The billing summary linked to the plan and the plan to the regression test file. Two existing projects kept their own rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`.
+
+In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. The field trial will test unaided use.
+
+## Example selection
+
+Keep examples sparse, fictional and broadly applicable. Choose projects where a decision or source from an earlier stage matters when someone resumes the work. Keep setup snippets usable across projects. Put subject-specific examples in the relevant profile. The core prompt includes one short entry showing a decision and its rationale. Use the field trial to identify where readers need further guidance.

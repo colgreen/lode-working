@@ -1,6 +1,7 @@
 MIT License
 
 Copyright (c) 2026 Colin Green
+Copyright (c) 2024 FJ Zeit
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -20,11 +21,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Attribution note:
+Attribution
 
-Lode Working is inspired by fjzeit's Lode Coding method and repository:
+The 2026 notice covers the original Lode Working materials by Colin Green.
+The 2024 notice covers material adapted from FJ Zeit's Lode Coding prompt.
+Both use the MIT terms above.
+Lode Working does not claim ownership of the Lode Coding project, method,
+or preexisting materials.
+
+Lode Coding
 https://github.com/fjzeit/lode
-
-This license applies to the original Lode Working materials in this repository.
-It does not claim ownership of the Lode Coding project, method, or preexisting
-materials.
+https://github.com/fjzeit/lode/blob/main/prompts/SystemPrompt.txt
+https://github.com/fjzeit/lode/blob/main/LICENSE

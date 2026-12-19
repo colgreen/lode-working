@@ -4,13 +4,13 @@ Use this profile when you investigate a subject or rely on evidence to write, pl
 
 - Seek direct evidence for the claim at hand, such as a dated offer, a specification, a measurement, or an interview. Identify secondary accounts when they supply context. For an external source, save a link and access date alongside the claim when they matter. For a project document, identify the document and the page, table, or section used.
 - Distinguish what a source reports from your interpretation. If the work involves a choice, identify the user's priorities and make the basis of comparison explicit, including units, time period, or scope where relevant.
-- Record what the evidence supports so far and which questions remain open. If sources conflict, record the specific disagreement and the next check that could resolve it. Revisit time-sensitive evidence before relying on it again.
+- Record what the evidence supports so far and which questions remain open. If accounts conflict, [pause and discuss the discrepancy](../lode-working.md#discuss-discrepancies-before-acting) with the user before revising a finding or relying on one interpretation. Show what each source says and suggest a check that could resolve the disagreement. Revisit time-sensitive evidence before relying on it again.
 
 When drafting a research paper, a long-form article, or a book, keep each substantive claim traceable to the source or analysis that supports it. Flag claims that still need checking. A source may support an argument in one chapter and a date in another. If a finding changes, use those references to revisit the passages and conclusions that depend on it.
 
-When developing a plan, record the observations and assumptions behind consequential choices. As work proceeds, distinguish proposals, approved revisions, and completed work. On a building project, link an approval to the drawing revision it covers and a progress update to the dated site record it draws on. If the site record shows a departure from the approved plan, preserve both references and record what needs checking.
+When developing a plan, record the observations and assumptions behind consequential choices. As work proceeds, distinguish proposals, approved revisions, and completed work. On a building project, link an approval to the drawing revision it covers and a progress update to the dated site record it draws on. If the site record shows a departure from the approved plan, discuss it with the user. Preserve both references and record what you agree to check.
 
-Keep the current question, findings, and next step in the project summary named in `AGENTS.md`. As the work develops, link from the summary to the chapter notes, analysis, or project records a returning session needs for that stage.
+Keep the current question and next step in the relevant plan or, for a small investigation without a plan, in the summary. Record findings and evidence by subject and link to them from the map so readers can still find them after the investigation ends.
 
 ## Writing a railway history
 
@@ -19,13 +19,17 @@ An author writing a history of a valley railway might put these instructions in 
 ```markdown
 # Writing a history of the valley railway
 
-At the start of a session, read the [project summary](memory/summary.md).
+At the start of each session, read and follow [Lode Working](lode-working.md).
+Then read the [project summary](memory/summary.md) to find where to resume.
+Project-specific rules in this file take precedence.
+
+Keep the map organised by town and explain railway terms as they arise.
 Keep a source reference in the chapter notes for each date used in the
-manuscript. If two accounts disagree, record what event each describes.
-When a date changes, check the book's timeline and any chapters that use it.
+manuscript. When we change a date, check the timeline and any chapters
+that use it.
 ```
 
-While the author is drafting the East Mill chapter, `memory/summary.md` gives the next session a particular source to check.
+The author can resume this investigation directly from `memory/summary.md`. The next step is to check a source before using a date.
 
 ```markdown
 Write a history of the valley railway for local readers. The book follows
@@ -35,4 +39,16 @@ In the East Mill chapter, give separate dates for the end of passenger
 and freight services. The stationmaster's diary records the last passenger
 train in 1964. Next, check which service the 1966 East Mill closure notice
 withdrew before using that date in the chapter or the timeline.
+
+## Map
+
+- The [East Mill notes](../notes/east-mill.md) give the source references
+  for the diary entry and the closure notice.
+
+## Terminology
+
+“Closure” can refer to the loss of one service while another continued.
+Name the service when giving a closure date.
 ```
+
+As more towns get chapters, the author’s assistant can move the town links to `memory/map.md` and link to it from the summary. The definition of closure can stay in the summary until there are enough terms to warrant a separate glossary.
