@@ -6,9 +6,9 @@ Review started 17 December 2026 at `b763fea`
 
 ## Current position
 
-**19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point). The [first Redzen setup](plans/redzen-field-trial.md#first-setup) used `cc90ec1`. The [second](plans/redzen-field-trial.md#second-setup) used `b5329e1`.
+**19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point).
 
-Resume from the [Redzen trial plan](plans/redzen-field-trial.md#current-position). Bring findings back here before deciding what to revise or test next.
+We’re still evaluating [initial setup](#6-does-the-method-survive-setup). The [three trials](summary.md#verification) prompted changes to when the assistant commits and how it reports serious risks. The [Redzen fresh-session checks](plans/redzen-field-trial.md#current-position) can wait.
 
 ## Decisions
 
@@ -90,6 +90,10 @@ This repository provided a useful test. I followed the links a returning assista
 **Initial knowledge.** Both Redzen setups produced useful knowledge with no development task. We agreed that [setup ends with a report](../setup.md#finish-setup). The second assistant left two proposed plans. The findings remained accessible without reading either plan. The user initiates any follow-up separately.
 
 **Review before committing.** The two assistants interpreted “under version control” differently. We agreed to [leave changes uncommitted](../lode-working.md#protect-uncommitted-work) throughout the project unless the user requests a commit or explicitly delegates that responsibility. Staging is optional.
+
+**Small project.** The [piook assistant](summary.md#piook-setup) left setup uncommitted. Its compact summary led to enough detail to reproduce the decoder checks without the original scratch files or either proposed plan.
+
+**Serious risks.** The user may read only the [final report](../setup.md#finish-setup). Lead with serious risks and highlight proposed remedies in any related plans.
 
 **Revised and implemented in the draft.** A short paraphrase can lose a rule without anyone noticing. The earlier starter covered changing the next action but missed discoveries that leave it unchanged. The [setup guide](../setup.md#what-to-copy) now gives new and existing projects the complete core. Both profile examples use the same opening lines as the [new project example](../setup.md#new-repository).
 

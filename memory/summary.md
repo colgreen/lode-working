@@ -2,13 +2,13 @@
 
 Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The Lode is a body of knowledge that people can consult independently. It also serves as the assistant’s persistent project memory. The assistant maintains it as the work proceeds.
 
-**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [two Redzen setups](plans/redzen-field-trial.md#current-position) prompted us to clarify [when to commit](../lode-working.md#protect-uncommitted-work). Fresh-session checks are pending.
+**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. We’re evaluating initial setup. After the [two Redzen setups](plans/redzen-field-trial.md#current-position) prompted us to clarify [when to commit](../lode-working.md#protect-uncommitted-work), we tried the revised guidance on [piook](#piook-setup), a much smaller project.
 
 ## Map
 
 - [Shared instructions](../lode-working.md) cover collaboration and maintaining the Lode. See [design decisions](#design-decisions) for the reasons behind the guidance.
 - [Setup](../setup.md) covers adoption. The [billing service](../profiles/software.md#maintaining-an-energy-billing-service) and [railway history](../profiles/research.md#writing-a-railway-history) illustrate the method in different domains.
-- [Verification](#verification) covers the setup checks. The [Redzen trial plan](plans/redzen-field-trial.md#observations) is where we’ll record experience using the method.
+- [Verification](#verification) covers the setup examples and field trials. The [Redzen trial plan](plans/redzen-field-trial.md#observations) has the detailed comparison of its two setups.
 - [Example selection](#example-selection) explains which projects and situations to illustrate.
 
 ## Terminology
@@ -19,8 +19,8 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 ## Plans
 
-- [Redzen field trial](plans/redzen-field-trial.md#current-position) is the current focus. Its evaluation stays here while the development work takes place in Redzen.
-- The [method review](lode-method-review-plan.md#current-position) tracks the wider evaluation, including the later railway exercise. The [8 December review](repository-review-plan.md) is retained for background.
+- The [method review](lode-method-review-plan.md#current-position) tracks the setup discussion and the later railway exercise. The [8 December review](repository-review-plan.md) is retained for background.
+- The [Redzen field trial](plans/redzen-field-trial.md#current-position) is paused before the fresh-session checks.
 
 ## Design decisions
 
@@ -59,6 +59,16 @@ The core prompt draws on the original prompt's direct assignment of responsibili
 Six temporary Git repositories exercised the setup examples. The [monthly report](../setup.md#build-the-initial-lode) summary explained the counting rule and linked to the query and test without a plan or next task. The basic and railway summaries gave the next step directly. The billing summary linked to the plan and the plan to the regression test file. Two existing projects kept their own rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`.
 
 In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. The [first Redzen setup](plans/redzen-field-trial.md#first-setup) used `cc90ec1`. The [second](plans/redzen-field-trial.md#second-setup) used `b5329e1` and kept its findings accessible independently of two proposed plans.
+
+### piook setup
+
+**19 December 2026.** The setup-only trial used Lode Working `a362466` on piook `2b64f00` in the `lode-working-trial` worktree. The assistant left all changes unstaged and uncommitted. Git could see the new files. The shared instructions and licence matched byte for byte, all 70 internal links resolved and the C sources were unchanged.
+
+**What the Lode added.** The summary kept the map and terminology together in about 410 words. Two subject entries brought the total to about 2,000 words. The receiver entry relates the original installation notes to the current GPIO code. The decoder entry explains how four bits of the search pattern also enter the checksum. We used its instructions to reproduce all eight synthetic cases with a fresh GCC harness on Windows. The decoder accepted the `0xF4` example and rejected the README’s `0xF8` example, each with a valid checksum. The transmitted pattern, live hardware and full Linux build remain unverified.
+
+**Proposals and warnings.** The two proposed plans (about 380 words together) separate a wiring check from a message format check that could use existing recordings. Both findings stand on their own in the subject entries. The summary and README point to the GPIO warning. The final report listed possible hardware damage as the first of two findings, after the setup changes.
+
+**Why lead with serious risks?** Colin read only the final report. We don’t know whether the assistant raised the risk earlier. The [setup guide](../setup.md#finish-setup) now asks the assistant to make the danger clear at the start of the report, even if the user skips every update and link. A proposed plan should highlight the risk and remedy, or explain what evidence is needed to recommend one. Changing the disputed wiring instructions remains a separate decision.
 
 ## Example selection
 

@@ -107,11 +107,17 @@ Each project chooses when to update. Compare the local core with the proposed re
 
 When first adopting Lode Working in an existing project, consider whether the findings warrant one or more [proposed plans](lode-working.md#let-plans-evolve). A single serious issue or several related findings may justify a draft. Mark each **Proposed**, link it from the summary and explain the basis for any suggested priorities. Check that someone who skips every proposal can still find and understand the findings in the Lode.
 
+If a plan addresses a serious risk, put the risk and the proposed remedy at the top. If the evidence is too limited to recommend a remedy, explain what to verify first.
+
 Compare the copied files with their sources. Using only the target project, follow the links from `AGENTS.md` to the core and summary, then to the findings and any plans.
 
 Check that `AGENTS.md`, the local core, its licence, the Lode and any plans are either tracked by Git or visible as untracked files. [Leave setup changes uncommitted](lode-working.md#protect-uncommitted-work) unless the user requested a commit or explicitly delegated that responsibility. Staging is optional.
 
-Close with a brief report. Say what changed, what you staged or committed, what you verified and what remains uncertain. Explain why the main findings matter and link to the evidence and any proposed plans. Stop there, even if a finding is urgent. Don’t ask the user to review or approve proposals as part of setup. The user can initiate discussion, further investigation or fixes separately, often in a fresh session.
+Assume the user may read only the final report. **Lead with any serious risks**, even if you flagged them earlier. Explain what could go wrong and under what conditions. Include any immediate precautions the evidence supports.
+
+Keep the report brief. Explain why the main findings matter and link to the evidence and any proposed plans. Say what changed, what you staged or committed, what you verified and what remains uncertain.
+
+Stop there, even if a finding is urgent. Don’t ask the user to review or approve proposals as part of setup. The user can initiate discussion, further investigation or fixes separately, often in a fresh session.
 
 ## Check the handover
 

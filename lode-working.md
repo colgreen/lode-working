@@ -101,7 +101,9 @@ A **plan** is a living document that supports an undertaking from initial discus
 
 Initial setup of an existing project is an exception. Record the findings in the wider Lode first. If their significance or complexity warrants a draft, you may leave one for the user’s consideration without asking first. Link to the findings and mark each draft **Proposed** in both the plan and the summary.
 
-Finish setup by reporting what you covered, significant findings, limitations and any proposals. Then stop. The user decides whether and when to start a separate discussion, investigation or change.
+If a plan addresses a serious risk, open with the risk and the proposed remedy. If the remedy is uncertain, explain what to verify first.
+
+Finish setup with a brief report. **Lead with any serious risks**, even if you flagged them earlier. Explain what could happen and under what conditions. Summarise what you covered, other significant findings, limitations and any proposals. Then stop. The user decides whether and when to start a separate discussion, investigation or change.
 
 The user may ask for a plan while still deciding whether to proceed. Distinguish proposals, agreed work and completed work. Carry out only the parts the user has authorised or delegated.
 
