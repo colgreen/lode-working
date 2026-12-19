@@ -2,7 +2,7 @@
 
 Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The Lode is a body of knowledge that people can consult independently. It also serves as the assistant’s persistent project memory. The assistant maintains it as the work proceeds.
 
-**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. We’re evaluating initial setup. After the [two Redzen setups](plans/redzen-field-trial.md#current-position) prompted us to clarify [when to commit](../lode-working.md#protect-uncommitted-work), we tried the revised guidance on [piook](#piook-setup), a much smaller project.
+**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. After the [Redzen](plans/redzen-field-trial.md#current-position) and [piook](#piook-setup) setup trials, we’re reviewing how the [README](../README.md#would-lode-working-help-your-project) helps people decide whether to adopt the method.
 
 ## Map
 
@@ -23,6 +23,8 @@ Lode Working builds on Lode Coding for software development and extends the meth
 - The [Redzen field trial](plans/redzen-field-trial.md#current-position) is paused before the fresh-session checks.
 
 ## Design decisions
+
+**Who decides whether to adopt Lode Working?** The user needs to weigh the benefit against the upkeep before asking an assistant to set it up. The [README](../README.md#would-lode-working-help-your-project) invites readers to test their existing records against a decision they might revisit. A project may already have a well-maintained knowledge base. The [setup guide](../setup.md#existing-repository) explains how to reuse it if the user chooses to proceed.
 
 **Why one core?** Software and research projects share the same ways of resuming work and keeping knowledge current. Keeping these practices in one place avoids duplication. Profiles explain what to record and how to verify it in each domain.
 

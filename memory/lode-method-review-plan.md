@@ -8,7 +8,7 @@ Review started 17 December 2026 at `b763fea`
 
 **19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point).
 
-We’re still evaluating [initial setup](#6-does-the-method-survive-setup). The [three trials](summary.md#verification) prompted changes to when the assistant commits and how it reports serious risks. The [Redzen fresh-session checks](plans/redzen-field-trial.md#current-position) can wait.
+After [three setup trials](summary.md#verification), review the [README](../README.md#would-lode-working-help-your-project) from a prospective user’s perspective. Can they judge what the method would add to their existing practices? The [Redzen checks](plans/redzen-field-trial.md#current-position) remain paused.
 
 ## Decisions
 
