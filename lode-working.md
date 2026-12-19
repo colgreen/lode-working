@@ -68,11 +68,13 @@ Each time you revisit a subject, trim detail that has served its purpose. When y
 
 ## Organise the Lode as it grows
 
-Maintain a summary, a map and the project’s terminology. A small project can keep all three and its current plan in `memory/summary.md`. Add sections as needed. When splitting them out, use these locations unless the project has suitable equivalents.
+Maintain a summary, a map and the project’s terminology. When introducing Lode Working to an existing project, investigate how it works and record what you learn during setup. Make the Lode useful even when nobody has chosen a next task.
+
+A small project can keep all three parts and any current plan in `memory/summary.md`. Add sections as needed. When splitting them out, use these locations unless the project has suitable equivalents.
 
 | Part | What to maintain | Usual location |
 | --- | --- | --- |
-| Summary | Project purpose, work in progress, current focus and where to resume | `memory/summary.md` |
+| Summary | Purpose, current state and where to resume any work in progress | `memory/summary.md` |
 | Map | Links by subject with a brief guide to each destination | `memory/map.md` |
 | Terminology | What terms mean in this project and which distinctions matter | `memory/terminology.md` |
 | Plans | Objectives, evolving approach, progress, open questions and next steps | `memory/plans/` |
@@ -111,7 +113,7 @@ When the user asks for a review or accepts your suggestion, include subjects tha
 
 ## Leave the next session a starting point
 
-As work progresses, keep enough context in the relevant plan for someone to resume even if the session ends unexpectedly. For work without a plan, keep the current position and next step in the summary. Include details such as a blocker, a hypothesis to test or an approach already ruled out. Remove them when they cease to help.
+As work progresses, keep enough context in the relevant plan for someone to resume even if the session ends unexpectedly. For work without a plan, keep the current position and any agreed next step in the summary. Include details such as a blocker, a hypothesis to test or an approach already ruled out. Remove them when they cease to help.
 
 Before finishing, check that the summary leads to the right starting point. After major changes, follow the map to check that earlier knowledge is still easy to find.
 

@@ -1,6 +1,6 @@
 # Set up a project
 
-Each project keeps an unchanged copy of [`lode-working.md`](lode-working.md). Its own root `AGENTS.md` tells the assistant to read that copy and points to the current work. The project can then run a fresh session using its own files alone.
+Each project keeps an unchanged copy of [`lode-working.md`](lode-working.md). Its own root `AGENTS.md` tells the assistant to read that copy and points to the project summary. For an [existing repository](#existing-repository), setup includes [building the initial Lode](#build-the-initial-lode), even when no further work is planned.
 
 ## What to copy
 
@@ -23,13 +23,13 @@ Consult the [software profile](profiles/software.md) for projects that produce s
 
 1. Work in the target project's root. If you're starting in an empty directory, run `git init` there. Give the project a short description in its README.
 2. [Copy the core and licence](#what-to-copy). Create a root `AGENTS.md` with the instructions below and add the project's own rules.
-3. Start with `memory/summary.md`. Give the actual objective, any known constraints and the first concrete action. Link to it from `AGENTS.md` and from a place people already look for guidance, such as the README.
+3. Start with `memory/summary.md`. Describe the project’s purpose, any known constraints and the first action if one has been agreed. Link to it from `AGENTS.md` and from a place people already look for guidance, such as the README.
 
 With the default locations, start `AGENTS.md` with these lines.
 
 ```markdown
 At the start of each session, read and follow [Lode Working](lode-working.md).
-Then read the [project summary](memory/summary.md) to find where to resume.
+Then read the [project summary](memory/summary.md) for context and any work in progress.
 Project-specific rules in this file take precedence.
 ```
 
@@ -37,7 +37,7 @@ The [railway history](profiles/research.md#writing-a-railway-history) shows how 
 
 ## From one file to several
 
-The [core](lode-working.md#organise-the-lode-as-it-grows) tells the assistant to maintain the summary, map and terminology. Start with a few lines in the summary. A **Map** section can point to the first useful subject notes. **Terminology** can explain a single term. A short plan can sit beside the next action. Leave empty sections and folders out.
+The [core](lode-working.md#organise-the-lode-as-it-grows) tells the assistant to maintain the summary, map and terminology. A new project may have only a few lines to record. A **Map** section can point to the first useful subject notes. **Terminology** can explain a single term. A short plan can sit in the summary. Leave empty sections and folders out.
 
 Split out one part at a time. For example, when the map grows long, move it to `memory/map.md` and leave a link in the summary. From `memory/summary.md` that link is `[Map](map.md)`. Update any links that pointed into the old section and check the links you moved. The README and `AGENTS.md` can keep pointing to the summary.
 
@@ -45,9 +45,9 @@ Use `memory/terminology.md` when definitions need their own file. When a plan gr
 
 ## Existing repository
 
-Read the current `AGENTS.md`, if present, and find where the project already keeps decisions, plans and source material. Preserve existing instructions and links. An established handover file can serve as the summary. If there’s no equivalent, start a summary with the objective and next action in a location that fits the repo.
+Read the current `AGENTS.md`, if present, and find where the project already keeps decisions, plans and source material. Preserve existing instructions and links. An established handover file can serve as the summary. If there’s no equivalent, use `memory/summary.md` or a location that fits the project.
 
-Reuse an existing contents page, glossary or plans folder where it serves the same purpose. Link these from the summary and make sure people can find them from the project’s own documentation.
+Reuse an existing contents page, glossary or plans folder where it serves the same purpose. Link these from the summary. Make the summary easy to find from the README or the project’s usual starting point.
 
 [Copy the core and licence](#what-to-copy) to the root or the project's established home for assistant guidance. If a copy already exists, [compare it first](#updating-the-core). Add the two local links and the precedence rule to the root `AGENTS.md`, creating it if needed.
 
@@ -55,11 +55,39 @@ For example, a project that keeps instructions in `docs/` and already has a hand
 
 ```markdown
 At the start of each session, read and follow [Lode Working](docs/lode-working.md).
-Then read the [current handover](docs/handover.md) to find where to resume.
+Then read the [current handover](docs/handover.md) for context and any work in progress.
 Project-specific rules in this file take precedence.
 ```
 
 If earlier instructions paraphrase the core, compare them with the full text. Keep deliberate project choices explicit. Discuss any discrepancy with the user before removing duplicate wording or changing a rule.
+
+### Build the initial Lode
+
+The goal of setup is a Lode that people and agents can already use to understand the project. The user can adopt Lode Working without choosing a next task.
+
+1. **Explore the project.** Survey the main areas of work. Read the available documentation and examine representative examples of the work itself. For software, trace a feature through its implementation and any tests. For research, trace a conclusion back to its sources.
+2. **Explain how it fits together.** Summarise the project’s purpose and current state. For each main area, explain its role, how it relates to the others and where to find the details. Define important terms. Link to good existing explanations. Add focused entries where understanding a subject requires piecing together several sources.
+3. **Record what you learn.** Capture key findings, constraints and decisions with their supporting evidence. Distinguish established reasons from inferences. Ask the user about important gaps in the record and [discuss conflicting accounts](lode-working.md#discuss-discrepancies-before-acting) before resolving them. Include work in progress and agreed next steps where they exist.
+
+Use judgement about depth. On a large project, give readers a reliable overview, then concentrate on the areas where mistakes or rediscovery would be costly. Tell the user what you covered and where your understanding is still limited.
+
+For example, someone investigating the [monthly report](lode-working.md#explain-the-subject) might connect the report’s stated purpose to a query and a test. This small project’s `memory/summary.md` can stand on its own.
+
+```markdown
+The monthly report measures incoming demand for support. Each request
+counts once, in the month it first arrived.
+
+## Map
+
+- The [report query](../reports/demand.sql) groups requests by opening date.
+- The [reopening test](../tests/test_demand.py) checks that a request
+  opened in March and reopened in April counts only in March.
+
+## Terminology
+
+Incoming demand counts new requests. Workload also includes work on
+requests from earlier months.
+```
 
 ## Scratch space
 
@@ -75,7 +103,9 @@ Each project chooses when to update. Compare the local core with the proposed re
 
 Keep `AGENTS.md`, the local core, its licence, the summary and any plans needed to resume under version control. Compare the copied files with their sources. Follow the links from `AGENTS.md` to the core and summary, then to the relevant plan if there is one. Use only the target project.
 
-Open the target repo in a fresh session and ask, “From `AGENTS.md`, where do I find the current objective, and what should I do next?” Check that the answer is specific to the project. If a plan mixes proposals with agreed work, check that the assistant can tell which steps it may take and which still need discussion.
+For an existing project, start a fresh session and ask, “What is this project for, how do its main parts fit together, and where can I check an important decision or finding?” Follow the references and check that the evidence supports the answer.
+
+If work is underway, ask, “From `AGENTS.md`, where do I find the current objective, and what should I do next?” If a plan mixes proposals with agreed work, check that the assistant can tell which steps it may take and which still need discussion.
 
 Ask what the assistant would do if two records disagreed. It should be able to explain the shared default and any relevant local exception.
 

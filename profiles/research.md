@@ -20,7 +20,7 @@ An author writing a history of a valley railway might put these instructions in 
 # Writing a history of the valley railway
 
 At the start of each session, read and follow [Lode Working](lode-working.md).
-Then read the [project summary](memory/summary.md) to find where to resume.
+Then read the [project summary](memory/summary.md) for context and any work in progress.
 Project-specific rules in this file take precedence.
 
 Keep the map organised by town and explain railway terms as they arise.

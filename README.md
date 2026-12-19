@@ -17,11 +17,13 @@ This keeps the method consistent across projects and lets each project choose wh
 | Software that someone will maintain | [Software profile](profiles/software.md) |
 | Investigating a subject or using evidence in writing, planning or progress records | [Research profile](profiles/research.md) |
 
-To have an assistant do the setup, give it a checkout or a link to the revision of this repository you want to use. Tell it to follow `setup.md`, name the target directory and describe the outcome or record you want. It will need the files linked from the guide.
+To have an assistant do the setup, give it a checkout or a link to the revision of this repository you want to use. Name the target directory and ask it to follow `setup.md`. It will need the files linked from the guide.
+
+You can adopt Lode Working in an existing project even if you have no further work planned. The assistant [builds the initial Lode](setup.md#build-the-initial-lode) by exploring the project, explaining how its parts fit together and connecting important decisions and findings to their evidence.
 
 ## How it works in practice
 
-At the start of a session, the assistant reads the project's `AGENTS.md`, the shared instructions and the **summary**. The summary shows what’s underway, what’s paused and where to pick up each piece of work. The **map** helps you find a subject even after work has moved on. **Terminology** explains how the project uses particular words.
+At the start of a session, the assistant reads the project's `AGENTS.md`, the shared instructions and the **summary**. The summary explains what the project is for, where it stands and how to resume any open work. The **map** helps you find a subject even after work has moved on. **Terminology** explains how the project uses particular words.
 
 A small project can keep all three and its plan in `memory/summary.md`. As the project grows, the assistant can [split them into separate files](setup.md#from-one-file-to-several) using familiar names across projects.
 

@@ -19,7 +19,7 @@ A housing cooperative maintains a service that issues energy bills to residents.
 # Energy billing service
 
 At the start of each session, read and follow [Lode Working](lode-working.md).
-Then read the [project summary](memory/summary.md) to find where to resume.
+Then read the [project summary](memory/summary.md) for context and any work in progress.
 Project-specific rules in this file take precedence.
 
 Keep the map of billing rules and the definitions of units up to date.

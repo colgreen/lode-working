@@ -6,9 +6,9 @@ Review started 17 December 2026 at `b763fea`
 
 ## Current position
 
-**18 December 2026.** The working draft incorporates the six decisions below. We’ve also agreed how to [maintain a plan](../lode-working.md#let-plans-evolve) and [hand work over](../lode-working.md#leave-the-next-session-a-starting-point). The [setup checks](summary.md#verification) cover the project files and links. The [field trial](#field-trial) with independent participants is still pending.
+**19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point). Since then we’ve revised [existing project setup](../setup.md#build-the-initial-lode). The first [field trial](#field-trial) will use Redzen.
 
-**Next step.** Prepare the fictional 1966 East Mill notice for the [railway history](../profiles/research.md#writing-a-railway-history). Keep the expected interpretation separate from the materials given to participants. Start the first-time user at the README.
+Resume from the [Redzen trial plan](plans/redzen-field-trial.md#current-position). Bring findings back here before deciding what to revise or test next.
 
 ## Decisions
 
@@ -87,13 +87,19 @@ This repository provided a useful test. I followed the links a returning assista
 
 ## 6. Does the method survive setup?
 
+**Initial knowledge.** Setup alone should leave an existing project with a useful Lode. The assistant investigates the project, links its existing knowledge and explains important connections. A new development task is optional. The [first stage of the Redzen trial](plans/redzen-field-trial.md#initial-setup) tests this before any design discussion.
+
 **Revised and implemented in the draft.** A short paraphrase can lose a rule without anyone noticing. The earlier starter covered changing the next action but missed discoveries that leave it unchanged. The [setup guide](../setup.md#what-to-copy) now gives new and existing projects the complete core. Both profile examples use the same opening lines as the [new project example](../setup.md#new-repository).
 
 **How the draft preserves consistency.** Keep one unmodified local copy and link to it from the project's own `AGENTS.md`. Put local rules, exceptions and delegation there. Use profiles to inform those rules. A project can work offline and [review updates](../setup.md#updating-the-core) before adopting them. Copies can diverge over time, so updates are a deliberate project choice.
 
-**Checked.** Five [setup checks](summary.md#verification) covered the files and links. The [README](../README.md#start-a-project) now supplies the repository context. The [licence](../LICENSE) includes the [upstream notice](https://github.com/fjzeit/lode/blob/main/LICENSE) verified on 17 December 2026. Its local name, `lode-working.LICENSE`, keeps it separate from the target project's licence.
+**Checked.** [Setup checks in six projects](summary.md#verification) covered the files and links, including an existing project with no planned work. The [README](../README.md#start-a-project) now supplies the repository context. The [licence](../LICENSE) includes the [upstream notice](https://github.com/fjzeit/lode/blob/main/LICENSE) verified on 17 December 2026. Its local name, `lode-working.LICENSE`, keeps it separate from the target project's licence.
 
 ## Field trial
+
+Start with [Redzen](plans/redzen-field-trial.md). Colin is genuinely considering reorganising the library. That gives us an opportunity to observe collaboration, planning and continuity across real sessions. The evaluation criteria stay in this repository so the assistant encounters the ordinary project instructions.
+
+### Later checks
 
 Use the [railway history](../profiles/research.md#writing-a-railway-history) with a fictional source supplied for the trial. Keep the source and expected interpretation separate from the prompts. Record each participant’s first answer, what they relied on and any help needed.
 

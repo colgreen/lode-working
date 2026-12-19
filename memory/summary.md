@@ -2,13 +2,13 @@
 
 Lode Working builds on Lode Coding for software development and extends the method to non-coding projects. The Lode is a body of knowledge that people can consult independently. It also serves as the assistant’s persistent project memory. The assistant maintains it as the work proceeds.
 
-**Current work — 18 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [core draft](../lode-working.md) incorporates all six decisions and the follow-up discussion. Our focus is now the [field trial](lode-method-review-plan.md#current-position).
+**Current work — 19 December 2026.** The revised method is on `docs/project-memory-and-plan` and has yet to merge into `main`. The [initial setup guidance](../setup.md#build-the-initial-lode) has changed since `4a06c18`. The [Redzen field trial](plans/redzen-field-trial.md#current-position) will use the revised guidance. Work in Redzen has yet to begin.
 
 ## Map
 
 - [Shared instructions](../lode-working.md) cover collaboration and maintaining the Lode. See [design decisions](#design-decisions) for the reasons behind the guidance.
 - [Setup](../setup.md) covers adoption. The [billing service](../profiles/software.md#maintaining-an-energy-billing-service) and [railway history](../profiles/research.md#writing-a-railway-history) illustrate the method in different domains.
-- [Verification](#verification) distinguishes the setup checks from the pending [field trial](lode-method-review-plan.md#field-trial).
+- [Verification](#verification) covers the setup checks. The [Redzen trial plan](plans/redzen-field-trial.md#observations) is where we’ll record experience using the method.
 - [Example selection](#example-selection) explains which projects and situations to illustrate.
 
 ## Terminology
@@ -19,13 +19,16 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 ## Plans
 
-The [method review](lode-method-review-plan.md#current-position) is active. The [8 December review](repository-review-plan.md) is superseded and retained for background.
+- [Redzen field trial](plans/redzen-field-trial.md#current-position) is the current focus. Its evaluation stays here while the development work takes place in Redzen.
+- The [method review](lode-method-review-plan.md#current-position) tracks the wider evaluation, including the later railway exercise. The [8 December review](repository-review-plan.md) is retained for background.
 
 ## Design decisions
 
 **Why one core?** Software and research projects share the same ways of resuming work and keeping knowledge current. Keeping these practices in one place avoids duplication. Profiles explain what to record and how to verify it in each domain.
 
 **Why a local copy?** Rewriting the shared instructions for each project risks losing or distorting important behaviour. An unchanged copy travels with the project and can be compared directly with a newer version. Project rules and explicit exceptions stay in `AGENTS.md` and survive [updates to the core](../setup.md#updating-the-core).
+
+**Why investigate during setup?** An existing project may contain years of useful knowledge even when no further work is planned. [Building the initial Lode](../setup.md#build-the-initial-lode) gives readers an immediate way to understand the project, see how its parts relate and check important claims. A new project can grow from what little is known at the outset.
 
 **Why Markdown by default?** People and assistants can read and edit it with ordinary text tools. Other formats can make particular information easier to use. For example, a large table may be easier to filter as a CSV file. [Link to it and explain it](../lode-working.md#explain-the-subject) so readers can find and interpret it without duplicating the data.
 
@@ -49,9 +52,9 @@ The core prompt draws on the original prompt's direct assignment of responsibili
 
 ## Verification
 
-Five temporary Git repositories exercised the setup examples. The basic and railway summaries gave the next step directly. The billing summary linked to the plan and the plan to the regression test file. Two existing projects kept their own rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`.
+Six temporary Git repositories exercised the setup examples. The [monthly report](../setup.md#build-the-initial-lode) summary explained the counting rule and linked to the query and test without a plan or next task. The basic and railway summaries gave the next step directly. The billing summary linked to the plan and the plan to the regression test file. Two existing projects kept their own rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`.
 
-In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. The field trial will test unaided use.
+In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. We checked that the [five setup files](plans/redzen-field-trial.md#what-the-assistant-sees) in the separate trial folder matched the revised working files and that their local links worked in isolation. The field trial will test unaided use.
 
 ## Example selection
 
