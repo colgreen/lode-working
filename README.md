@@ -2,7 +2,7 @@
 
 Lode Working is a way to build and maintain project knowledge with an AI assistant. As you work, the assistant records what you learn, why you make important decisions and where to check the evidence.
 
-This body of knowledge is the **Lode**. It lives in files alongside your work, usually in Markdown. You can read, edit and share it independently of the assistant. It also gives the assistant a persistent memory across sessions.
+This body of knowledge is the **Lode**. It lives alongside your work, usually in Markdown files, and gives the assistant a persistent memory across sessions. When you share the project, readers can follow the README to the Lode and consult it independently of the assistant.
 
 Suppose you want to drop support for an old file format. The code shows how the importer works. Finding out why you kept it might mean searching months of conversations. A short entry in the Lode can save that search.
 
@@ -32,11 +32,20 @@ If two records disagree, or the work differs from what the Lode describes, the a
 
 A [plan](lode-working.md#let-plans-evolve) gives you a place to explore ideas together, distinguish proposals from agreed work and pick up where you left off. The assistant records lasting findings in the wider Lode as you go. When you ask for a [handover](lode-working.md#leave-the-next-session-a-starting-point), the assistant checks that someone can resume from the summary and any relevant plan.
 
-From time to time, either of you can suggest a separate [review of the Lode](lode-working.md#review-the-lode-periodically) to cover neglected subjects. For example, if the assistant finds the same rule in several places, it can suggest reviewing the related entries together.
+From time to time, either of you can suggest a separate [review of the Lode](lode-working.md#review-the-lode-periodically) to cover neglected subjects. If a rule appears in several places, you might compare the entries together or ask the assistant to consolidate duplicates and bring any disagreements to you.
 
 ## Start a project
 
-To have an assistant do the setup, give it a checkout or a link to the revision of this repository you want to use. Name the target directory and ask it to follow the [setup guide](setup.md). It needs access to the guide, the two shared files and any relevant profiles.
+Lode Working assumes you use Git to track changes to your work and the Lode. You can use an [existing Git repository](setup.md#existing-repository) or have the assistant [initialise one in an empty directory](setup.md#new-repository).
+
+Start your assistant in the target directory and give it this request.
+
+```text
+Please set up Lode Working in this directory using the guide at
+https://github.com/colgreen/lode-working/blob/main/setup.md
+```
+
+We publish changes on `main`. For offline setup or a specific revision, replace the URL with the path to the [setup guide](setup.md) in a checkout of this repository. The assistant needs access to the guide, the two shared files and any relevant profiles.
 
 If your project spans several repositories or draws on knowledge maintained elsewhere, tell the assistant where to find those resources and which it may consult or modify.
 

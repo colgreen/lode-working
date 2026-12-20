@@ -8,7 +8,7 @@ Review started 17 December 2026 at `b763fea`
 
 **19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point).
 
-In the [second cartpole-physics setup](summary.md#cartpole-physics-setup), a fresh assistant following the [revised guide](../setup.md) found and used the related Lode. The prompt named the website repository and paper only. The [Redzen comparison](plans/redzen-field-trial.md#fresh-session-comparison) tested retrieval from two existing Lodes.
+In the [second cartpole-physics setup](verification.md#cartpole-physics-setup), a fresh assistant following the [revised guide](../setup.md) found and used the related Lode. The prompt named the website repository and paper only. The [Redzen comparison](plans/redzen-field-trial.md#fresh-session-comparison) tested retrieval from two existing Lodes.
 
 ## Decisions
 
@@ -27,7 +27,7 @@ This repository provided a useful test. I followed the links a returning assista
 | Question | What I could establish |
 | --- | --- |
 | What should we do next? | The [maintainer summary at the time](https://github.com/colgreen/lode-working/blob/b763fea260de1d4dbb2452aedf7be0fdf9195774/memory/summary.md) named a field trial. It distinguished earlier navigation checks from the untested experience of a first-time user. |
-| How far did the revision get? | The summary described the new design. I needed Git and the [8 December review](repository-review-plan.md) to distinguish the work on the branch, what was on `main` and the changes still under consideration. |
+| How far did the revision get? | The summary described the new design. I needed Git and the [8 December review](plans/archive/repository-review-plan.md) to distinguish the work on the branch, what was on `main` and the changes still under consideration. |
 | Why share a core across software and research? | The [README](../README.md#start-a-project) tells me which files to use. I found the explicit argument against maintaining separate methods in a [retired review](https://github.com/colgreen/lode-working/blob/13a5de997e2c5d6d3b4c82160d5c28993ef42c60/memory/repository-review.md#proposed-direction). That reasoning matters when deciding whether to add another profile. |
 
 **Keep the existing design.** One canonical [core](../lode-working.md), optional profiles, a project’s own `AGENTS.md` and a small starting record are a good fit. They let knowledge grow as people work.
@@ -56,7 +56,7 @@ This repository provided a useful test. I followed the links a returning assista
 
 ## 3. When can the assistant correct the record?
 
-**Revised and implemented.** We rejected the [earlier proposal](repository-review-plan.md#proposed-changes) to correct discrepancies independently whenever the evidence looks conclusive. Knowing what happens today leaves open what should happen next. A discrepancy can prompt a fresh look at the entire decision. This is part of [cognitive ownership](../README.md#how-it-works-in-practice).
+**Revised and implemented.** We rejected the [earlier proposal](plans/archive/repository-review-plan.md#proposed-changes) to correct discrepancies independently whenever the evidence looks conclusive. Knowing what happens today leaves open what should happen next. A discrepancy can prompt a fresh look at the entire decision. This is part of [cognitive ownership](../README.md#how-it-works-in-practice).
 
 **Default.** Record the disagreement and explain its consequences. Setup and reviews can continue with questions open. [Pause work that depends on choosing between accounts](../lode-working.md#discuss-discrepancies-before-acting), discuss the evidence, recommend a response and wait for the user’s direction. Respect explicit delegation and explain any changes.
 
@@ -79,11 +79,11 @@ This repository provided a useful test. I followed the links a returning assista
 
 **Revised and implemented.** [Plans evolve](../lode-working.md#let-plans-evolve) as work proceeds. We dropped the proposal to preserve an initial version on approval. The assistant keeps the wider Lode current throughout the work. Git can show the history of committed changes, but readers should find the reasoning and results in the Lode itself.
 
-**Across sessions.** We kept the term *plan* and the usual location `memory/plans/`. The plan carries the working context through discussion, execution and pauses. It distinguishes what the user has authorised from ideas still under discussion. A [handover](summary.md#design-decisions) checks and supplements that context. The summary identifies the current focus and links to the relevant plan.
+**Across sessions.** We kept the term *plan* and the usual location `memory/plans/`. The plan carries the working context through discussion, execution and pauses. It distinguishes what the user has authorised from ideas still under discussion. A [handover](design-decisions.md) checks and supplements that context. The summary identifies the current focus and links to the relevant plan.
 
 **What to keep.** Delete completed working plans under the [existing safeguards](../lode-working.md#authority-within-the-lode). A major project may use a high-level plan and a succession of short-lived sub-plans. Update the high-level plan as each part finishes. Archive it if its account of the work as a whole still adds value.
 
-**Check here.** The [reason for one shared core](summary.md#design-decisions) stands on its own. The [8 December review](repository-review-plan.md) still has incoming links, including one explaining which proposal we rejected in item 3. Account for those references before retiring it.
+**Check here.** The [reason for one shared core](design-decisions.md) stands on its own. We archived the [8 December review](plans/archive/repository-review-plan.md) because it records the proposal we rejected in [item 3](#3-when-can-the-assistant-correct-the-record).
 
 ## 6. Does the method survive setup?
 
@@ -91,7 +91,7 @@ This repository provided a useful test. I followed the links a returning assista
 
 **Review before committing.** The two assistants interpreted “under version control” differently. We agreed to [leave changes uncommitted](../lode-working.md#protect-uncommitted-work) throughout the project unless the user requests a commit or explicitly delegates that responsibility. Staging is optional.
 
-**Small project.** The [piook assistant](summary.md#piook-setup) left setup uncommitted. Its compact summary led to enough detail to reproduce the decoder checks without the original scratch files or either proposed plan.
+**Small project.** The [piook assistant](verification.md#piook-setup) left setup uncommitted. Its compact summary led to enough detail to reproduce the decoder checks without the original scratch files or either proposed plan.
 
 **Serious risks.** The user may read only the [final report](../setup.md#finish-setup). Lead with serious risks and highlight proposed remedies in any related plans.
 
@@ -99,15 +99,17 @@ This repository provided a useful test. I followed the links a returning assista
 
 **How the draft preserves consistency.** Keep one unmodified local copy and link to it from the project's own `AGENTS.md`. Put local rules, exceptions and delegation there. Use profiles to inform those rules. A project can work offline and [review updates](../setup.md#updating-the-core) before adopting them. Copies can diverge over time, so updates are a deliberate project choice.
 
-**Checked.** [Setup checks in six projects](summary.md#verification) covered the files and links, including an existing project with no planned work. The [README](../README.md#start-a-project) now supplies the repository context. The [licence](../LICENSE) includes the [upstream notice](https://github.com/fjzeit/lode/blob/main/LICENSE) verified on 17 December 2026. Its local name, `lode-working.LICENSE`, keeps it separate from the target project's licence.
+**Checked.** [Setup checks in six projects](verification.md#setup-examples) covered the files and links, including an existing project with no planned work. The [README](../README.md#start-a-project) now supplies the repository context. The [licence](../LICENSE) includes the [upstream notice](https://github.com/fjzeit/lode/blob/main/LICENSE) verified on 17 December 2026. Its local name, `lode-working.LICENSE`, keeps it separate from the target project's licence.
 
 ## Field trial
 
-The [completed adoption plan](plans/trial-adoption.md#current-position) records why we kept the Lodes for cartpole-physics, piook and Redzen. Ordinary work can now show what the assistant keeps current unaided and how much effort upkeep takes.
+The [completed adoption plan](plans/archive/trial-adoption.md#current-position) records why we kept the Lodes for cartpole-physics, piook and Redzen. Ordinary work can now show what the assistant keeps current unaided and how much effort upkeep takes.
 
-Both [fresh Redzen sessions](summary.md#redzen-retrieval) connected an explanation to its supporting code without help. The second also distinguished a proposed remedy from an agreed change. Keep the existing handover question. Redzen [adopted trial 02](plans/trial-adoption.md#3-redzen). The next tests concern collaboration and continuity through actual work if Colin decides to explore reorganising the library.
+Both [fresh Redzen sessions](verification.md#redzen-retrieval) connected an explanation to its supporting code without help. The second also distinguished a proposed remedy from an agreed change. Keep the existing handover question. Redzen [adopted trial 02](plans/archive/trial-adoption.md#3-redzen). The next tests concern collaboration and continuity through actual work if Colin decides to explore reorganising the library.
 
 ### Later checks
+
+When comparing versions of the core, use the same tasks and starting files in fresh sessions. Record what each assistant read, how well it answered, any corrections and the effort required of the user. A shorter prompt alone tells us little about the whole session.
 
 Use the [railway history](../profiles/research.md#writing-a-railway-history) with a fictional source supplied for the trial. Keep the source and expected interpretation separate from the prompts. Record each participant’s first answer, what they relied on and any help needed.
 

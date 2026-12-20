@@ -8,7 +8,7 @@ Colin wants to explore whether [Redzen](https://github.com/colgreen/Redzen) woul
 
 **Two setups reviewed.** Both started from Redzen `160b0ec`. The [first assistant](#first-setup) staged its work. The [second](#second-setup) committed locally before Colin could review it. Both original setups predate the [new default for commits](../../lode-working.md#protect-uncommitted-work).
 
-**Fresh sessions complete.** Both assistants answered the [project understanding question](../../setup.md#check-the-handover) unaided. Following the [comparison](#fresh-session-comparison), Redzen [adopted trial 02](trial-adoption.md#3-redzen) on local `main` at `ff13eb3` with Revision 1 and the first trial’s Base64 example. The design discussion has yet to start.
+**Fresh sessions complete.** Both assistants answered the [project understanding question](../../setup.md#check-the-handover) unaided. Following the [comparison](#fresh-session-comparison), Redzen [adopted trial 02](archive/trial-adoption.md#3-redzen) on local `main` at `ff13eb3` with Revision 1 and the first trial’s Base64 example. The design discussion has yet to start.
 
 ## What the assistant sees
 

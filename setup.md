@@ -1,6 +1,8 @@
 # Set up a project
 
-Each project keeps an unchanged copy of [`lode-working.md`](lode-working.md). Its own root `AGENTS.md` tells the assistant to read that copy and points to the project summary. For an [existing repository](#existing-repository), setup includes [building the initial Lode](#build-the-initial-lode), even when no further work is planned.
+Keep the Lode in the project’s Git repository alongside the work it describes. Read the [shared instructions](lode-working.md) and the project’s own `AGENTS.md`, if present, before making changes.
+
+Follow the steps for a [new repository](#new-repository) or an [existing repository](#existing-repository), then [finish setup](#finish-setup). If the project already uses Lode Working, see [Updating the core](#updating-the-core).
 
 When the user identifies a related repository, check its usual entry points, such as `AGENTS.md` and the README, for an existing Lode or other project knowledge. Consult relevant entries and link to useful sources. Respect the limits the user sets on what you may read or change.
 
@@ -25,7 +27,7 @@ Consult the [software profile](profiles/software.md) for projects that produce s
 
 1. Work in the target project's root. If you're starting in an empty directory, run `git init` there. Give the project a short description in its README.
 2. [Copy the core and licence](#what-to-copy). Create a root `AGENTS.md` with the instructions below and add the project's own rules.
-3. Start with `memory/summary.md`. Describe the project’s purpose, any known constraints and the first action if one has been agreed. Link to it from `AGENTS.md` and from a place people already look for guidance, such as the README.
+3. Start with `memory/summary.md`. Describe the project’s purpose, any known constraints and the first action if one has been agreed.
 
 With the default locations, start `AGENTS.md` with these lines.
 
@@ -37,21 +39,13 @@ Project-specific rules in this file take precedence.
 
 The [railway history](profiles/research.md#writing-a-railway-history) shows how to resume work directly from a summary. The [energy billing service](profiles/software.md#maintaining-an-energy-billing-service) shows a summary that leads to a plan.
 
-## From one file to several
-
-The [core](lode-working.md#organise-the-lode-as-it-grows) tells the assistant to maintain the summary, map and terminology. A new project may have only a few lines to record. A **Map** section can point to the first useful subject notes. **Terminology** can explain a single term. A short plan can sit in the summary. Leave empty sections and folders out.
-
-Split out one part at a time. For example, when the map grows long, move it to `memory/map.md` and leave a link in the summary. From `memory/summary.md` that link is `[Map](map.md)`. Update any links that pointed into the old section and check the links you moved. The README and `AGENTS.md` can keep pointing to the summary.
-
-Use `memory/terminology.md` when definitions need their own file. When a plan grows, move it to a file under `memory/plans/`. Leave a brief status and a link in the summary. Keep the next step and the context needed to resume in the plan. Let the assistant choose other names and locations that suit the project, discussing consequential choices with the user.
-
 ## Existing repository
 
-Read the current `AGENTS.md`, if present, and find where the project already keeps decisions, plans and source material. Preserve existing instructions and links. An established handover file can serve as the summary. If there’s no equivalent, use `memory/summary.md` or a location that fits the project.
+Find where the project already keeps decisions, plans and source material. Preserve existing instructions and links. An established handover file can serve as the summary. If there’s no equivalent, use `memory/summary.md` or a location that fits the project.
 
-Reuse an existing contents page, glossary or plans folder where it serves the same purpose. Link these from the summary. Make the summary easy to find from the README or the project’s usual starting point.
+Reuse an existing contents page, glossary or plans folder where it serves the same purpose. Link these from the summary.
 
-[Copy the core and licence](#what-to-copy) to the root or the project's established home for assistant guidance. If a copy already exists, [compare it first](#updating-the-core). Add the two local links and the precedence rule to the root `AGENTS.md`, creating it if needed.
+[Copy the core and licence](#what-to-copy) to the root or the project's established home for assistant guidance. If a copy already exists, [compare it first](#updating-the-core). Link the local core and summary from the root `AGENTS.md`, creating it if needed. State that project-specific rules take precedence.
 
 For example, a project that keeps instructions in `docs/` and already has a handover there could use the following lines. Substitute the project's actual paths.
 
@@ -63,9 +57,11 @@ Project-specific rules in this file take precedence.
 
 If earlier instructions paraphrase the core, compare them with the full text. Keep deliberate project choices explicit. Discuss any discrepancy with the user before removing duplicate wording or changing a rule.
 
-### Build the initial Lode
+Then [build the initial Lode](#build-the-initial-lode), even when no further work is planned.
 
-The goal of setup is a Lode that people and agents can already use to understand the project. The user can adopt Lode Working without choosing a next task.
+## Build the initial Lode
+
+For an existing project, give people and agents enough context to understand the work and check important findings.
 
 1. **Explore the project.** Survey the main areas of work. Read the available documentation and examine representative examples of the work itself. For software, trace a feature through its implementation and any tests. For research, trace a conclusion back to its sources.
 2. **Explain how it fits together.** Summarise the project’s purpose and current state. For each main area, explain its role, how it relates to the others and where to find the details. Define important terms. Link to good existing explanations. Add focused entries where understanding a subject requires piecing together several sources.
@@ -95,29 +91,27 @@ requests from earlier months.
 
 Suppose an older handbook says reopened requests count again. In the summary, attribute the counting rule above to the current query. Link to the handbook and explain that its rule would also count the request in April. You can finish setup with the intended rule still open.
 
+## From one file to several
+
+Use the [core’s layout guidance](lode-working.md#organise-the-lode-as-it-grows) to decide what belongs in the summary. Leave empty sections and folders out.
+
+Split out one part at a time. For example, when the map grows long, move it to `memory/map.md` and link to it from `memory/summary.md` with `[Map](map.md)`. Update links to the old section and check the links you moved. The README and `AGENTS.md` can keep pointing to the summary.
+
 ## Scratch space
 
-Follow the project’s existing convention. Otherwise, use `tmp/` at the project root, choosing another name if that one is taken. Create the directory only when needed. For `tmp/`, add `/tmp/` to the root `.gitignore` so Git still sees directories named `tmp/` elsewhere in the project.
+Create [scratch space](lode-working.md#decide-what-to-keep) only when needed. If you use `tmp/` at the project root, add `/tmp/` to the root `.gitignore` so Git still sees directories named `tmp/` elsewhere in the project.
 
 Check that someone with a clean checkout can resume the work and find the evidence for a decision without access to your scratch files.
 
-## Updating the core
-
-Each project chooses when to update. Check the revision at the top of the local `lode-working.md`. The [changelog](CHANGELOG.md) summarises what changed between revisions. Earlier copies may be unnumbered.
-
-Compare both local files with the proposed pair, even if the revision numbers match. Explain changes that affect how you work together. If the core contains local edits, agree which rules to keep in the project’s own instructions before replacing it.
-
-Once agreed, replace the [two files](#what-to-copy) together and repeat the [file and link checks](#finish-setup). Keep the existing Lode and plans in place.
-
 ## Finish setup
 
-When first adopting Lode Working in an existing project, consider whether the findings warrant one or more [proposed plans](lode-working.md#let-plans-evolve). A single serious issue or several related findings may justify a draft. Mark each **Proposed**, link it from the summary and explain the basis for any suggested priorities. Check that someone who skips every proposal can still find and understand the findings in the Lode.
+Link to the project summary from the README and explain what readers will find there. Check the link wherever the README appears. If a package includes the README without the Lode, link to the summary in the source repository or give its path in plain text.
 
-If a plan addresses a serious risk, put the risk and the proposed remedy at the top. If the evidence is too limited to recommend a remedy, explain what to verify first.
+For an existing project, consider whether a serious issue or several related findings warrant a [proposed plan](lode-working.md#initial-setup). Check that each draft is marked **Proposed** in the plan and summary, highlights any serious risk and explains any suggested priorities. Readers who skip every proposal should still be able to find and understand the findings.
 
-Compare the copied files with their sources. Using only the target project, follow the links from `AGENTS.md` to the core and summary, then to the findings and any plans.
+Compare the copied files with their originals, disregarding only differences between LF and CRLF line endings. Using only the target project, follow the links from `AGENTS.md` to the core and summary, then to the findings and any plans.
 
-Check that `AGENTS.md`, the local core, its licence, the Lode and any plans are either tracked by Git or visible as untracked files. [Leave setup changes uncommitted](lode-working.md#protect-uncommitted-work) unless the user requested a commit or explicitly delegated that responsibility. Staging is optional.
+Check that `AGENTS.md`, the README, the local core, its licence, the Lode and any plans are either tracked by Git or visible as untracked files. [Leave setup changes uncommitted](lode-working.md#protect-uncommitted-work) unless the user requested a commit or explicitly delegated that responsibility. Staging is optional.
 
 Assume the user may read only the final report. **Lead with any serious risks**, even if you flagged them earlier. Explain what could go wrong and under what conditions. Include any immediate precautions the evidence supports.
 
@@ -134,3 +128,13 @@ If work is underway, ask, “From `AGENTS.md`, where do I find the current objec
 Ask how the assistant would handle conflicting records during a review and when making a change that depends on choosing between them. Check that it can explain when to continue, when to pause and any relevant local exception.
 
 Once the focus has moved on, start at the README or contents page and look up an earlier decision by subject. Check that a returning assistant can reach the same explanation from the project summary, including any definitions needed to understand it.
+
+## Updating the core
+
+Each project chooses when to update. Check the revision at the top of the local `lode-working.md`. The [changelog](CHANGELOG.md) summarises what changed between revisions. Earlier copies may be unnumbered.
+
+Compare both local files with the proposed pair, even if the revision numbers match. Explain changes that affect how you work together.
+
+If you’re unsure whether a difference reflects a deliberate project-specific change, discuss it with the user before replacing the file. If the core contains local edits, agree which rules to keep in the project’s own instructions.
+
+Once agreed, replace the [two files](#what-to-copy) together and repeat the [file and link checks](#finish-setup). Keep the existing Lode and plans in place.
