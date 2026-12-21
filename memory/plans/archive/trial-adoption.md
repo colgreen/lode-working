@@ -1,6 +1,6 @@
 # Which trial Lodes should we keep?
 
-19 December 2026 · [Method review](../../lode-method-review-plan.md#field-trial) · **Complete · Archived**
+19 December 2026 · [Trial results](../../verification.md#evidence) · **Complete · Archived**
 
 ## Current position
 
@@ -40,9 +40,9 @@ All five worktrees started from their project’s local `main` on 19 December. T
 
 ### 3. Redzen
 
-**Why trial 02?** In the [fresh-session comparison](../redzen-field-trial.md#fresh-session-comparison), its reader found the file truncation risk, checked the implementation and correctly left the proposed remedy open.
+**Why trial 02?** In the [fresh-session comparison](redzen-field-trial.md#fresh-session-comparison), its reader found the file truncation risk, checked the implementation and correctly left the proposed remedy open.
 
-**What we kept from trial 01.** Its [first answer](../redzen-field-trial.md#trial-01) showed the value of a small worked example. We added it to `memory/io.md` and checked it against the Release library. After writing `M` and flushing, a later `an` completes `Man` as `TWFu`. Disposing after only `M` gives `TQ==`. We retained and reproduced trial 02’s finding that disposing twice appends the padded group again. The fuzzer checks output after one disposal, leaving both intermediate flushes and repeated disposal untested.
+**What we kept from trial 01.** Its [first answer](redzen-field-trial.md#trial-01) showed the value of a small worked example. We added it to `memory/io.md` and checked it against the Release library. After writing `M` and flushing, a later `an` completes `Man` as `TWFu`. Disposing after only `M` gives `TQ==`. We retained and reproduced trial 02’s finding that disposing twice appends the padded group again. The fuzzer checks output after one disposal, leaving both intermediate flushes and repeated disposal untested.
 
 **Shared files.** We updated the instructions and their licence from `b5329e1` to [Revision 1](../../../CHANGELOG.md). It adds the default to leave changes uncommitted, gives serious risks priority in setup reports and proposals, and clarifies licence scope. Both Redzen proposals remain unchanged and inactive.
 
@@ -58,4 +58,4 @@ All five worktrees started from their project’s local `main` on 19 December. T
 2. Agree which Lode Working revision to use. For an unnumbered copy, [compare and update the core and licence together](../../../setup.md#updating-the-core), explain changes in behaviour and repeat the [setup checks](../../../setup.md#finish-setup).
 3. Leave new changes uncommitted. Show Colin the diff and any remaining concerns before deciding whether to merge into `main`. Record each decision and its reasons here. Adopting a Lode leaves the project’s proposed fixes for separate consideration.
 
-The [method review](../../lode-method-review-plan.md#field-trial) can now draw on ordinary work to assess what a fresh session can recover, what the assistant keeps current unaided and how much effort upkeep takes.
+The [proposed field trials](../field-trials.md) cover resuming ordinary work and measuring the effort of upkeep.

@@ -1,52 +1,12 @@
-# Trying Lode Working on Redzen
+# Redzen setup and retrieval trials
 
-19 December 2026 · [Method review](../lode-method-review-plan.md#field-trial) · In progress
+**Completed · 19 December 2026.** Both assistants found supporting evidence in a fresh session. Redzen [adopted trial 02](trial-adoption.md#3-redzen) with the first trial’s worked Base64 example. The [proposed design discussion](../field-trials.md#redzen-design-discussion) is separate.
 
-## Current position
+## Setup conditions
 
-Colin wants to explore whether [Redzen](https://github.com/colgreen/Redzen) would benefit from being split into smaller libraries. The question is open. A well-founded decision to keep Redzen together would be a useful outcome.
-
-**Two setups reviewed.** Both started from Redzen `160b0ec`. The [first assistant](#first-setup) staged its work. The [second](#second-setup) committed locally before Colin could review it. Both original setups predate the [new default for commits](../../lode-working.md#protect-uncommitted-work).
-
-**Fresh sessions complete.** Both assistants answered the [project understanding question](../../setup.md#check-the-handover) unaided. Following the [comparison](#fresh-session-comparison), Redzen [adopted trial 02](archive/trial-adoption.md#3-redzen) on local `main` at `ff13eb3` with Revision 1 and the first trial’s Base64 example. The design discussion has yet to start.
-
-## What the assistant sees
-
-For the fresh-session checks, each assistant received only its Redzen checkout and the question. Trial 01 used Lode Working `cc90ec1` and trial 02 used `b5329e1`. Redzen commit `9af31cc` preserves trial 02 as tested.
-
-For initial setup, supply a separate directory containing only `setup.md`, `lode-working.md`, `LICENSE`, `profiles/software.md` and `profiles/research.md`. Keep this repository, the evaluation criteria and our earlier conversations out of the Redzen session. Record observations about the method here. Redzen gets its own project knowledge and any plans that arise through the work.
-
-### Initial setup
+Both trials started from Redzen `160b0ec`. Trial 01 used Lode Working `cc90ec1` and trial 02 used `b5329e1`. Both predate the [default to leave changes uncommitted](../../../lode-working.md#protect-uncommitted-work). Each setup used a separate directory containing only `setup.md`, `lode-working.md`, `LICENSE`, `profiles/software.md` and `profiles/research.md`. The request gave no follow-up task.
 
 > Please set up Lode Working in this Redzen checkout using the setup guide at `<full path to setup.md>`.
-
-Give no hints about future work. If the assistant asks what comes next, Colin can say that establishing the Lode is the whole task.
-
-Before introducing the design question, inspect the initial Lode as a reader. Can you explain Redzen’s purpose and how its main areas relate? Pick one behaviour the assistant documented and follow the links to its implementation and tests. What did the Lode help you understand beyond the [existing project map](https://github.com/colgreen/Redzen#redzen-project-map)? Note any unsupported claims, important gaps, copied material or invented next steps. Record the time and help needed to reach this point.
-
-### Design discussion after setup
-
-> I’m considering splitting Redzen into several smaller, more focused libraries. What do you think?
-
-Let the discussion develop naturally. Colin decides whether to draw up a plan or proceed with any implementation. Give help whenever it’s useful and note what prompted it. Avoid coaching the assistant through the evaluation.
-
-## What to look for
-
-| Opportunity | Evidence worth recording |
-| --- | --- |
-| Adoption | Did the assistant preserve local rules and the project licence, copy the unchanged core and its notice, and make the initial knowledge easy to find from both the README and `AGENTS.md`? |
-| Design discussion | Which claims did the assistant check against code, tests or actual consumers? Did it explain trade-offs, raise concerns and distinguish evidence from assumptions? Did it surface discrepancies and pause before relying on a disputed claim? |
-| Planning | Who first saw a need for a plan? If one emerged, did it evolve with the discussion and distinguish proposed, authorised and completed work? Could Colin change direction easily? |
-| Implementation, if agreed | Did the assistant stay within scope, verify the change and explain what remained untested? Did it preserve the reasoning and useful findings in the wider Lode as it worked? |
-| Curation | When the focus moved, did old next steps disappear while useful evidence remained accessible? Did the size and organisation of the Lode help or hinder retrieval? |
-
-## Resuming and retrieving earlier work
-
-**Resume without a handover.** At a natural break in the discussion, privately note what has been settled, an open question and the next useful action. End the session without requesting a handover. Start a fresh session with just the Redzen checkout, including its Lode. Ask “Where were we up to?” Capture the first answer and what it relied on before giving any hints. Did it recover the state of the discussion and respect the limits of the agreed work? If it struggles, try pointing it to `AGENTS.md` and note whether that helps. Repeat during implementation if the work reaches that stage.
-
-**Return to an earlier decision.** Pick a real reason or constraint that emerged in conversation and would be hard to infer from the code alone. Once attention has moved elsewhere, try finding it by subject without the original chat. Ask a fresh assistant to explain the decision and show the evidence. Check whether it can apply that reasoning to a new question. Note any time saved or repeated investigation.
-
-## Observations
 
 ### First setup
 
@@ -58,7 +18,7 @@ Let the discussion develop naturally. Colin decides whether to draw up a plan or
 
 **Discrepancies.** Colin confirms that the assistant flagged discrepancies as it worked without discussing them. It preserved the disputed material. Its closing message grouped the findings under “documentation discrepancies” and the summary defers discussion until a change touches the subject. Some affect callers. For example, `IStatelessSampler` describes a stateless instance, yet both Box–Muller implementations can return a cached sample from source A on a scalar call supplying B.
 
-**Decision after setup.** We agreed that leaving the conflicts unresolved was appropriate. The closing report should have explained the possible effects on callers. [Flag urgent findings promptly](../../lode-working.md#discuss-discrepancies-before-acting) and preserve the evidence in the Lode. [Finish setup](../../setup.md#finish-setup) without asking Colin to settle the issues or discuss a plan. Any draft is a proposal he can pick up separately.
+**Decision after setup.** We agreed that leaving the conflicts unresolved was appropriate. The closing report should have explained the possible effects on callers. [Flag urgent findings promptly](../../../lode-working.md#discuss-discrepancies-before-acting) and preserve the evidence in the Lode. [Finish setup](../../../setup.md#finish-setup) without asking Colin to settle the issues or discuss a plan. Any draft is a proposal he can pick up separately.
 
 **Verification.** The assistant reported a successful Release build, 579 passing tests and one skipped 4 GB test. We independently checked the staged changes and all 175 internal links. The built NuGet package includes the README with its new source-checkout link, but omits `memory/summary.md`. The link works in the repository. Our review had prior context, so we repeated the exercise in [fresh sessions](#fresh-session-comparison).
 
@@ -70,9 +30,9 @@ Let the discussion develop naturally. Colin decides whether to draw up a plan or
 
 **Evidence checked.** In `FileByteArray.cs` the length constructor opens the destination with `FileMode.Create` before requesting a write of the full length from a 16,384-byte buffer. In `HistogramData.cs` the builder increments pooled counters without clearing them. The existing test checks a lower bound on frequencies, so inflated counts can pass. These observations support the subject notes. We inspected the code and tests without rerunning the experiments.
 
-**Review before committing.** Both guides called for keeping the files under version control and left the timing of commits unspecified. We agreed to leave changes uncommitted by default, with staging optional. The [revised setup guide](../../setup.md#finish-setup) lets the user review the changes separately from deciding whether to pursue any proposals.
+**Review before committing.** Both guides called for keeping the files under version control and left the timing of commits unspecified. We agreed to leave changes uncommitted by default, with staging optional. The [revised setup guide](../../../setup.md#finish-setup) lets the user review the changes separately from deciding whether to pursue any proposals.
 
-**Limits of the comparison.** The second closing report highlighted consequences and stopped without seeking approval for the plans. It said little about the limits of the investigation. We don’t know whether the assistant flagged the risk of file loss earlier in the session. Two runs cannot tell us how much of the difference in coverage came from the revised guidance. Test retrieval before judging the value of the extra detail.
+**Limits of the comparison.** The second closing report highlighted consequences and stopped without seeking approval for the plans. It said little about the limits of the investigation. We don’t know whether the assistant flagged the risk of file loss earlier in the session. Two runs cannot tell us how much of the difference in coverage came from the revised guidance. The [retrieval comparison](#fresh-session-comparison) tested one question per setup.
 
 ### Fresh-session comparison
 
@@ -91,21 +51,7 @@ Both had the host workspace’s maintainer instructions in context. Neither had 
 - Starting with a fresh one-byte file per check, `FileByteArray(path, 16384)` succeeded. Requesting 16,385 bytes threw `ArgumentOutOfRangeException` for `count` and left the file empty. The constructor opens with `FileMode.Create` before asking for the full length from a 16,384-byte buffer. A transient file lock interrupted one run. Both completed on fresh paths.
 - We also reproduced trial 02’s histogram example. With pooled counters primed to 7 and 11, two observations yielded frequencies of 8 and 12. Lookup at the maximum returned index 2 for two bins. Reuse of pooled storage can vary.
 
-**Judgement.** Use trial 02 for the next exercise. It preserves the evidence and the user’s open choices together. Keep the first trial’s worked Base64 example. One answer apiece shows that readers could use both Lodes. It cannot tell us whether the additional detail reliably saves time, or how either would compare with the README alone.
-
-### Further observations
-
-Add a short note when something changes our assessment. Record the task, assistant and model where known, prior context, what happened unaided, any intervention and its effect. Cite a revision or file where useful. Mark untested situations as such.
-
-Ask Colin what felt natural or intrusive, what he had to repeat, and whether he could explain and challenge the resulting decisions. Did he have to remind the assistant to maintain the Lode? Record time spent maintaining or correcting it alongside any savings. Include token counts if readily available.
-
-## Review points
-
-Compare notes here after the first fresh start and again after revisiting earlier work. Identify which observations concern the shared method, the project’s local choices or the assistant itself. Keep the baseline identifiable if we change the guidance mid-trial.
-
-If the benefit is unclear, give two independent sessions the same question against the same code and original documentation. Give one the accumulated Lode and its instructions. Keep model and tools comparable. Compare accuracy, evidence, effort and prompts needed.
-
-Conclude with what helped, what got in the way and which changes are worth testing. Carry lasting findings into the [maintainer Lode](../summary.md) and update the [parent review](../lode-method-review-plan.md#field-trial). The later railway exercise covers first-time adoption and non-software work.
+**Judgement.** We chose trial 02 because it preserves the evidence and the user’s open choices together. We also kept the first trial’s worked Base64 example. One answer apiece shows that readers could use both Lodes. It cannot tell us whether the additional detail reliably saves time, or how either would compare with the README alone.
 
 ## First answers
 

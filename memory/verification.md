@@ -1,67 +1,106 @@
 # Verification
 
-## Routine checks
+## Procedures
 
-Use the checks relevant to the change. Note any gaps when reporting the result.
+### Routine checks
 
-- Review the diff, new files and whitespace. Check local links and headings, including links into moved material. Follow changed links to see whether the destination answers the question the label suggests.
+Use the checks relevant to the change. Report any gaps.
+
+- Review the diff, new files and whitespace. Check local links and heading targets, including incoming links to moved material. Follow changed links to see whether the destination answers the question the label suggests.
 - Compare affected guidance in the [README](../README.md), [setup guide](../setup.md) and [core](../lode-working.md). Check both [software](../profiles/software.md) and [research](../profiles/research.md) examples against the sample `AGENTS.md`. Resolve example paths from the files they illustrate.
 - When a rule changes, try a case where it matters. For example, would an assistant asked to tidy the Lode repair a broken link while leaving a disputed claim open?
 
-## Before publishing a revision
+### Publishing a revision
 
-- Repeat the routine checks. Compare the core and licence with the previous tag. Match the core’s revision number and date to the newest [changelog](../CHANGELOG.md) heading. Check that the entry explains the changes and that the [licence and attribution](../LICENSE) are intact.
-- Check out the release candidate with `core.autocrlf` enabled and disabled. This repository’s [Git attributes](../.gitattributes) should preserve both files byte for byte.
+Merging to `main` publishes the changes. The [README setup request](../README.md#getting-started) points there. Number the [core](../lode-working.md) and [licence](../LICENSE) as a pair. Advance the number once before merging changes to either file, even if several development commits contributed. Changes confined to setup, profiles or other documentation leave the number unchanged.
+
+1. Put the next number and date below the title in `lode-working.md`. Use the same wording for the newest [changelog](../CHANGELOG.md) heading. Explain what adopting projects will notice and any action they should consider.
+2. Run the [pre-publication checks](#before-publishing-a-revision) on the candidate.
+3. When publishing, tag the commit as `revision-1`, `revision-2` and so on. Verify that the tag contains the reviewed pair and changelog entry. Adopting projects copy [just the pair](../setup.md#what-to-copy). The changelog stays here.
+
+#### Before publishing a revision
+
+- Repeat the [routine checks](#routine-checks). Compare the pair with the previous tag. Check the revision number and date against the changelog, confirm the entry explains the changes and verify the licence and attribution.
+- Check out the candidate with `core.autocrlf` enabled and disabled. This repository’s [Git attributes](../.gitattributes) should preserve both files byte for byte.
 - Try [setup](../setup.md) in new and existing projects. Verify both copies, allowing only LF/CRLF differences. Check that local rules and licences survive. From a clean checkout, [test the handover](../setup.md#check-the-handover) and any changed behaviour.
 
-## Reading costs
+## Evidence
 
-**20 December 2026.** Splitting the [maintainer summary](summary.md) reduced it from 2,692 to 491 words at the time of the split. Including `AGENTS.md`, the estimated reading cost fell from 4,946 to 1,149 tokens.
+### Reading costs
 
-In adopting projects, each session reads the [core](../lode-working.md). Revision 1 contained 2,053 words. The December draft grew to 2,146 words before editing brought it down to 1,745, saving roughly 530 tokens per full read. These estimates use four characters per token with LF endings. The [fresh-session exercises](lode-method-review-plan.md#later-checks) can test whether the shorter wording affects retrieval, upkeep or user effort.
+The [core](../lode-working.md) at `870eb5c` costs an estimated 493 fewer tokens per full read than Revision 1. We use four characters per token with LF endings. Actual model usage and the [cost of upkeep](plans/field-trials.md#what-to-compare) remain unmeasured.
 
-## Setup examples
+| Version | Words | Estimated tokens |
+| --- | ---: | ---: |
+| Published `revision-1` | 2,053 | 3,158 |
+| Review baseline `71eba83` | 1,745 | 2,811 |
+| Revised core `870eb5c` | 1,656 | 2,665 |
 
-**Revision 1.** We checked out the shared files in temporary repositories with `core.autocrlf` both enabled and disabled. Both files matched the originals byte for byte in each case. [Cartpole-physics trial 02](plans/archive/trial-adoption.md#1-cartpole-physics) is the first trial to use the numbered pair.
+**Earlier comparisons.** The earlier estimate of 530 tokens saved used a longer 2,146-word draft as the baseline for `71eba83`. Later, moving adoption steps to setup reduced an intermediate version from about 2,940 to 2,801 tokens before the final edits. At `71eba83`, the sample instructions, summary and core together came to about 3,105 tokens for the railway and 3,085 for billing before opening its plan.
 
-**Line endings in adopting projects.** In a temporary repository with `core.autocrlf=true`, checkout converted both copied files to CRLF. The [setup check](../setup.md#finish-setup) compares the text after converting only CRLF to LF. This accepted the checkout and caught changed wording, trailing spaces and a missing final newline. In the same test, `git diff --no-index --ignore-cr-at-eol` overlooked the loss of the final newline.
+#### Maintainer sessions
 
-Six temporary Git repositories exercised the setup examples. The [monthly report](../setup.md#build-the-initial-lode) summary explained the counting rule and linked to the query and test without a plan or next task. The basic and railway summaries gave the next step directly. The billing summary linked to the plan and the plan to the regression test file. Two existing projects kept their own rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`.
+On 20 December 2026, splitting the [summary](summary.md) reduced it from 2,692 to 491 words. Including `AGENTS.md`, the estimated reading cost fell from 4,946 to 1,149 tokens.
 
-In clean copies of the tracked files, all local links resolved, the core and licence matched the source files byte for byte, and each project’s own licence was preserved. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures. The [first Redzen setup](plans/redzen-field-trial.md#first-setup) used `cc90ec1`. The [second](plans/redzen-field-trial.md#second-setup) used `b5329e1` and kept its findings accessible independently of two proposed plans.
+By 21 December the summary had grown to 561 words. Moving the [publication procedure](#publishing-a-revision) and [example selection](design-decisions.md#example-selection) to their respective topics and revising the map brought it to 284. The estimated cost of reading `AGENTS.md` and the summary fell from 1,340 to 876 tokens.
 
-## Redzen retrieval
+Later that day we [adopted the full method here](design-decisions.md#why-use-the-working-copy-here). Reading the revised [maintainer instructions](../AGENTS.md), working core and summary once each came to about 3,596 tokens, including 2,665 for the core. Sessions that already needed the core for the task would have incurred that part of the cost anyway.
 
-The [two fresh sessions](plans/redzen-field-trial.md#first-answers) illustrate different uses of a Lode. A small worked example helped the first assistant explain why a stream can accept more data after a flush and where test coverage ends. The second assistant followed a warning in the summary to the exact failing input, the cause in the code and an unresolved decision in a proposed plan. We reproduced both behaviours independently. One exchange per setup gives us examples of useful retrieval, with no measure yet of long-term upkeep or time saved.
+### Setup examples
 
-## piook setup
+In clean checkouts of all six temporary Git projects, local links resolved, the core and licence matched the source files byte for byte and each project retained its own licence. Whether a newcomer can complete setup unaided remains [untested](plans/field-trials.md#first-time-adoption).
 
-**19 December 2026.** The setup-only trial used Lode Working `a362466` on piook `2b64f00` in the `lode-working-trial` worktree. The assistant left all changes unstaged and uncommitted. Git could see the new files. The shared instructions and licence matched byte for byte, all 70 internal links resolved and the C sources were unchanged.
+- The [monthly report](../setup.md#build-the-initial-lode) explained the counting rule and linked to the query and test without a plan or next task. The basic and railway summaries gave the next step directly. The billing summary led through a plan to a regression test.
+- Two existing projects kept local rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures.
 
-**What the Lode added.** The summary kept the map and terminology together in about 410 words. Two subject entries brought the total to about 2,000 words. The receiver entry relates the original installation notes to the current GPIO code. The decoder entry explains how four bits of the search pattern also enter the checksum. We used its instructions to reproduce all eight synthetic cases with a fresh GCC harness on Windows. The decoder accepted the `0xF4` example and rejected the README’s `0xF8` example, each with a valid checksum. The transmitted pattern, live hardware and full Linux build remain unverified.
+#### Line endings
 
-**Proposals and warnings.** The two proposed plans (about 380 words together) separate a wiring check from a message format check that could use existing recordings. Both findings stand on their own in the subject entries. The summary and README introduction point to the GPIO warning. The [adoption review](plans/archive/trial-adoption.md#2-piook) found that readers going directly to the wiring section could miss it. The final report listed possible hardware damage as the first of two findings, after the setup changes.
+In temporary checkouts of Revision 1, the shared files matched byte for byte with `core.autocrlf` enabled and disabled. [Cartpole-physics trial 02](plans/archive/trial-adoption.md#1-cartpole-physics) was the first trial to use the numbered pair.
 
-**Why lead with serious risks?** Colin read only the final report. We don’t know whether the assistant raised the risk earlier. The [setup guide](../setup.md#finish-setup) now asks the assistant to make the danger clear at the start of the report, even if the user skips every update and link. A proposed plan should highlight the risk and remedy, or explain what evidence is needed to recommend one. Changing the disputed wiring instructions remains a separate decision.
+In a separate adopting repository, `core.autocrlf=true` converted both copies to CRLF on checkout. The [setup comparison](../setup.md#finish-setup) normalised only CRLF to LF. It accepted the checkout and caught changed wording, trailing spaces and a missing final newline. In the same test, `git diff --no-index --ignore-cr-at-eol` missed the lost final newline.
 
-## cartpole-physics setup
+### Redzen retrieval
 
-**19 December 2026.** Both setups started at cartpole-physics `2dce084`. The same prompt identified the paper in `sharpneat-web` as a read-only reference without mentioning its Lode. Only the guide path changed. Of the [five supplied files](plans/redzen-field-trial.md#what-the-assistant-sees), only `setup.md` differed between `ccda8ce` and `b46ed35`. Both assistants left setup unstaged and uncommitted, copied the shared files byte for byte and left the application, tracked data and website unchanged.
+Two fresh assistants recovered useful evidence without a hint. Both had the host workspace’s instructions in context. One exchange per setup tells us little about long-term upkeep or time savings.
 
-**First setup.** The summary and three subject entries (about 3,100 words) link equations to implementations, experiments to commands and Figures 5 and 6 to their CSVs and R scripts. The notes link to the [paper source](https://github.com/colgreen/sharpneat-web/blob/2c0fe8407a9e7246ef3aa12298f94678c94775ca/public/research/cart-pole/cart-pole-equations.html) and [companion instructions](https://github.com/colgreen/cartpole-physics/blob/33e1f7d7de5d687b2e76be3f9c40690b53bf2575/README.md#reproduce-table-5) at specific revisions. Both links opened without signing in. All 80 local links resolved.
+The [first setup](plans/archive/redzen-field-trial.md#first-setup) used `cc90ec1`. Its worked example helped the assistant explain why a stream can accept more data after a flush and where test coverage ends. The [second](plans/archive/redzen-field-trial.md#second-setup) used `b5329e1` and kept findings accessible independently of two proposed plans. A summary warning led the assistant to the failing input, its cause and an unresolved decision. We [reproduced both behaviours](plans/archive/redzen-field-trial.md#fresh-session-comparison). The archive preserves the [original answers](plans/archive/redzen-field-trial.md#first-answers).
 
-**What the assistant missed.** Asked afterwards, the assistant said it had consulted the HTML, both PNGs and Git history and metadata. It never opened the website’s root `AGENTS.md`, which points to the summary and map. It neither discovered nor used the website’s Lode. The prompt named the repository and directed attention to the paper. The guide at `ccda8ce` covered discovery only in the target repository.
+### piook setup
 
-**What changed.** The [README](../README.md#getting-started) invites users to identify relevant material in other repositories. The [setup guide](../setup.md) asks the assistant to check their entry points and respect any limits the user sets on what it may read or change. The assistant uses judgement about which entries to consult and link.
+A compact Lode let us reproduce the decoder checks. The [adoption review](plans/archive/trial-adoption.md#2-piook) also exposed a weakness in warning placement. Readers going straight to the wiring instructions could miss the GPIO warning in the summary and README introduction. The actual circuit, transmitted pattern, live hardware and full Linux build remain unverified.
 
-**Second setup.** In `lode-working-trial-02`, the map links to the website’s summary, map and review records at `c4050ce`. The physics entry uses the 12 July decision to explain why hinges may need different damping coefficients. The experiments entry reconciles July’s endpoint test with the later Table 5 criterion. The assistant also spotted the missing November review plan. We checked the cited files, line ranges and headings against the local website revision.
+**19 December 2026.** The setup-only trial used `a362466` on piook `2b64f00` in `lode-working-trial`. The assistant left changes unstaged and uncommitted. Git could see all new files. The pair matched byte for byte, all 70 links resolved and C sources were unchanged.
 
-**Comparison.** The second Lode gives the map and terminology their own files. The summary shrank from 430 to 256 words while the six knowledge files total about 3,500 words, excluding the proposed plan. All 120 local links resolved. Both Lodes work without a website checkout. The second map originally included a local Windows path and now uses a link to the GitHub revision. The revised guide worked in this instance. Two runs leave open how consistently assistants will discover a related Lode.
+**What the Lode added.** The summary of about 410 words included the map and terminology. Two entries brought the total to about 2,000 words. One related the installation notes to current GPIO code. The other explained how four search-pattern bits enter the checksum. Following those instructions, we reproduced all eight synthetic cases with a fresh GCC harness on Windows. The decoder accepted `0xF4` and rejected the README’s `0xF8`, each with a valid checksum.
 
-**Why discovery mattered.** The software notes explain the clockwise-positive angle convention. In `sharpneat-web` at `c4050ce`, the 20 July decision in `memory/decisions.md` also explains why the author retained it, including compatibility with published code and data. The 7 December review at `dcf0d30` in `memory/cart-pole-equations.md` records a check on the damping tests. Deliberately substituting the wrong hinge coefficient in a temporary copy made the tests fail as expected. Both records could inform future software changes.
+**Why lead with serious risks?** Colin read only the final report. It described setup changes before warning about possible hardware damage, the first of two findings. We don’t know whether the assistant raised the risk earlier. [Setup](../setup.md#finish-setup) now puts serious risks first in reports and proposals. Changing disputed instructions remains a separate decision.
 
-**What the software Lode adds.** The second summary links straight to the explanation in `experiments.md` of why 426 Heun steps pass the older endpoint test but fail the current Table 5 test. We ran both console searches and independently checked Heun against the tracked 1 ms RK4 series. At 426 steps the final error magnitude is 0.00979 rad, but at step 176 the error reaches 0.01547 rad, exceeding the 0.01 rad limit. The current search passes at 1,053 steps and fails at 1,052. The software checkout alone was sufficient for this check. Before setup we reproduced all three Table 5 counts and all six CSVs. Both stored PNGs matched the website copies.
+The two proposed plans (about 380 words together) separated a wiring check from a message format check that could use existing recordings. Both findings stood on their own in the subject entries.
 
-**What a repeat setup can miss.** The first trial found the reason for shortening the second pole in `0b89f69`. The second initially documented the defaults but missed the reason. When preparing the second Lode for adoption, we carried that explanation across along with a worked example and a direct link to the reference data. Both trials explain how changing equation defaults could alter the plots while leaving Table 5 unchanged. The two paper citations also agree. The HTML at `2c0fe84` and `c4050ce` is identical.
+### cartpole-physics setup
 
-**Interpreting the findings.** The Euler energy gain of 0.43918 J at 0.01 s reproduces a limitation already explained in the paper. The Windows demo runs separately. We replayed its sampling loop and confirmed the one-step timestamp error. The configured axes exclude 1,268 of 1,500 cart positions and all 1,500 cart velocities. The rendered chart remains unchecked. The findings stand alone in the first trial’s `outputs.md` and the second’s `plots.md`. Both proposals leave the choice of velocity trace to the user.
+Only the second assistant discovered the related website’s Lode. It recovered design reasons that the code alone could not explain, yet missed a reason the first setup found. Two runs cannot tell us how reliably assistants will find a related Lode. [Adoption](plans/archive/trial-adoption.md#1-cartpole-physics) combined the useful material from both.
+
+**19 December 2026.** Both runs started at cartpole-physics `2dce084`. The prompt named the paper in `sharpneat-web` as a read-only reference without mentioning its Lode. Only the guide path changed in the prompt. Of the [five supplied files](plans/archive/redzen-field-trial.md#setup-conditions), only `setup.md` differed. Both assistants copied the pair byte for byte, left changes unstaged and uncommitted, and preserved the application, tracked data and website.
+
+| Observation | First setup · `ccda8ce` | Second setup · `b46ed35` |
+| --- | --- | --- |
+| Website discovery | Reported reading the HTML, both PNGs and Git history and metadata. Missed the website’s root `AGENTS.md` and Lode. | Linked to the website’s summary, map and review records at `c4050ce`. Spotted the missing November review plan. |
+| Organisation | A 430-word summary and three subject entries, about 3,100 words in all. | A 256-word summary with separate map and terminology. Six knowledge files totalled about 3,500 words, excluding the proposal. |
+| Local links | All 80 resolved. | All 120 resolved. We replaced a Windows path in the map with a link to the GitHub revision. |
+
+The first guide covered discovery only in the target repository. The [README](../README.md#getting-started) invites users to identify related material. [Setup](../setup.md) asks the assistant to check those repositories’ entry points and respect limits on access and edits.
+
+#### What the website explained
+
+The first Lode connected equations to implementations, experiments to commands and Figures 5 and 6 to CSVs and R scripts. Its links to the [paper source](https://github.com/colgreen/sharpneat-web/blob/2c0fe8407a9e7246ef3aa12298f94678c94775ca/public/research/cart-pole/cart-pole-equations.html) and [companion instructions](https://github.com/colgreen/cartpole-physics/blob/33e1f7d7de5d687b2e76be3f9c40690b53bf2575/README.md#reproduce-table-5) opened without signing in. Both Lodes work without a website checkout. Both cited the same paper, with identical HTML at `2c0fe84` and `c4050ce`.
+
+We checked the second Lode’s references against the local website revision. The 12 July decision explained why damping can differ by hinge. The 20 July entry in `memory/decisions.md` explained why the author kept the clockwise-positive angle convention for compatibility with published code and data. A 7 December review at `dcf0d30` in `memory/cart-pole-equations.md` recorded that substituting the wrong hinge coefficient in a temporary copy made the damping tests fail.
+
+The first trial found the reason for shortening the second pole in `0b89f69`. The second initially recorded only the defaults. We carried the explanation across with a worked example and a direct reference to the data. Both Lodes explained how changing equation defaults could affect plots while leaving Table 5 unchanged.
+
+#### Checking the numerical results
+
+The second summary led to `experiments.md`, which reconciled July’s endpoint test with the later Table 5 criterion. At 426 Heun steps the final error magnitude is 0.00979 rad, but the error at step 176 reaches 0.01547 rad, above the 0.01 rad limit. The current search passes at 1,053 steps and fails at 1,052. We ran both console searches and checked Heun against the tracked 1 ms RK4 series using only the software checkout. Before setup we reproduced all three Table 5 counts and all six CSVs. Both stored PNGs matched the website copies.
+
+The Euler energy gain of 0.43918 J at 0.01 s was already explained in the paper. Replaying the separate Windows demo’s sampling loop confirmed a one-step timestamp error. The configured axes excluded 1,268 of 1,500 cart positions and all 1,500 cart velocities. The rendered chart remains unchecked. The first trial’s `outputs.md` and the second’s `plots.md` explain the findings independently of the proposals. Both leave the velocity trace choice to the user.
