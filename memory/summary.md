@@ -21,7 +21,7 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 ## Plans
 
-- **Current focus.** Review the [shorter core](../lode-working.md) before [publication](#publishing-a-revision). The [reading estimates](verification.md#reading-costs) leave open how it affects behaviour in fresh sessions.
+- **Current focus.** Discuss the [repository review findings](plans/review-2026-12-20.md) individually. The [shorter core](../lode-working.md) is under review before [publication](#publishing-a-revision). The [reading estimates](verification.md#reading-costs) leave open how it affects behaviour in fresh sessions.
 - The [method review](lode-method-review-plan.md#current-position) tracks the setup discussion and the later railway exercise.
 - The [Redzen field trial](plans/redzen-field-trial.md#current-position) records both first answers. The design and continuity exercises remain open.
 

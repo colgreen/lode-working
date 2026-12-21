@@ -18,7 +18,11 @@ Lode Working builds on [Lode Coding](https://fjzeit.github.io/lode) for software
 
 Lode Working can help if you keep explaining the same background or repeating investigations when you return to a project. On a new project you can capture decisions while the reasons are fresh. On an established project with little documentation, the first useful result may be a coherent account of how the pieces fit together. Even a small project can yield knowledge worth keeping after the work ends.
 
-**Already have a knowledge base?** Consider what the method would add. When decisions are well documented and the only difficulty is finding them, a short guide to the existing records may be enough. If you adopt Lode Working, you can build on what you have. For example, the assistant could maintain your existing handover page as the project summary and link to the original records.
+**Already have a knowledge base?** Consider what the method would add. When decisions are well documented and the only difficulty is finding them, a short guide to the existing records may be enough.
+
+If you adopt Lode Working, you decide which existing records the assistant maintains as part of the Lode and which it uses only as references. For example, you might ask the assistant to keep your project summary up to date while leaving approved plans unchanged.
+
+By default, the assistant can [revise and reorganise the Lode](lode-working.md#authority-within-the-lode) and remove material that has served its purpose. When [closing a plan](lode-working.md#close-plans), it preserves lasting findings in the wider Lode. It archives the plan if it still helps explain the work and otherwise deletes it. You can set your own rules in the project’s `AGENTS.md`, such as “Archive every completed plan.”
 
 **Keeping a Lode useful takes time.** The assistant updates entries as you work without waiting for you to ask. You review important changes, question interpretations and help decide what’s still worth keeping. For a one-off task where you only need the result, that effort may outweigh the benefit.
 
@@ -30,7 +34,7 @@ At the start of each session, the assistant reads the project’s instructions a
 
 If two records disagree, or the work differs from what the Lode describes, the assistant records the discrepancy and explains why it matters. It can keep gathering evidence. Before making a change that depends on choosing between accounts, it [pauses to discuss the decision with you](lode-working.md#discuss-discrepancies-before-acting). You can delegate specific decisions and still expect to know what changed and why.
 
-A [plan](lode-working.md#let-plans-evolve) gives you a place to explore ideas together, distinguish proposals from agreed work and pick up where you left off. The assistant records lasting findings in the wider Lode as you go. When you ask for a [handover](lode-working.md#leave-the-next-session-a-starting-point), the assistant checks that someone can resume from the summary and any relevant plan.
+A [plan](lode-working.md#working-with-plans) gives you a place to explore ideas together, distinguish proposals from agreed work and pick up where you left off. The assistant records lasting findings in the wider Lode as you go. When you ask for a [handover](lode-working.md#handovers), the assistant checks that someone can resume from the summary and any relevant plan.
 
 From time to time, either of you can suggest a separate [review of the Lode](lode-working.md#review-the-lode-periodically) to cover neglected subjects. If a rule appears in several places, you might compare the entries together or ask the assistant to consolidate duplicates and bring any disagreements to you.
 

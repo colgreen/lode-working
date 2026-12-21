@@ -6,7 +6,7 @@ Review started 17 December 2026 at `b763fea`
 
 ## Current position
 
-**19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#let-plans-evolve) and [handovers](../lode-working.md#leave-the-next-session-a-starting-point).
+**19 December 2026.** Baseline `4a06c18` incorporates the six decisions below and the guidance on [plans](../lode-working.md#working-with-plans) and [handovers](../lode-working.md#handovers).
 
 In the [second cartpole-physics setup](verification.md#cartpole-physics-setup), a fresh assistant following the [revised guide](../setup.md) found and used the related Lode. The prompt named the website repository and paper only. The [Redzen comparison](plans/redzen-field-trial.md#fresh-session-comparison) tested retrieval from two existing Lodes.
 
@@ -77,7 +77,7 @@ This repository provided a useful test. I followed the links a returning assista
 
 ## 5. What survives when a plan closes?
 
-**Revised and implemented.** [Plans evolve](../lode-working.md#let-plans-evolve) as work proceeds. We dropped the proposal to preserve an initial version on approval. The assistant keeps the wider Lode current throughout the work. Git can show the history of committed changes, but readers should find the reasoning and results in the Lode itself.
+**Revised and implemented.** [Plans evolve](../lode-working.md#working-with-plans) as work proceeds. We dropped the proposal to preserve an initial version on approval. The assistant keeps the wider Lode current throughout the work. Git can show the history of committed changes, but readers should find the reasoning and results in the Lode itself.
 
 **Across sessions.** We kept the term *plan* and the usual location `memory/plans/`. The plan carries the working context through discussion, execution and pauses. It distinguishes what the user has authorised from ideas still under discussion. A [handover](design-decisions.md) checks and supplements that context. The summary identifies the current focus and links to the relevant plan.
 

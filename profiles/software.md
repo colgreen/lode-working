@@ -60,7 +60,7 @@ and use that rate for reprints. The [regression test](../../tests/test_invoices.
 now reproduces the fault. After a rise from 25 to 30 p/kWh, reprinting
 an invoice for 100 kWh shows £30 instead of the original £25.
 
-Next, implement the agreed change for new invoices and rerun the test.
+The team asked us to fix reprints for new invoices and rerun the test.
 
 For older invoices, one proposal is to recover the original charge
 from archived copies. Check with the team before implementing a fallback.

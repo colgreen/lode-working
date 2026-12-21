@@ -4,7 +4,7 @@ Keep the Lode in the project’s Git repository alongside the work it describes.
 
 Follow the steps for a [new repository](#new-repository) or an [existing repository](#existing-repository), then [finish setup](#finish-setup). If the project already uses Lode Working, see [Updating the core](#updating-the-core).
 
-When the user identifies a related repository, check its usual entry points, such as `AGENTS.md` and the README, for an existing Lode or other project knowledge. Consult relevant entries and link to useful sources. Respect the limits the user sets on what you may read or change.
+When the user identifies a related repository, check its usual entry points, such as `AGENTS.md` and the README, for an existing Lode or other project knowledge. Consult relevant entries and link to useful sources. Respect the limits the user sets on what you may read or change. If the repositories have different audiences, raise any concerns with the user before including sensitive information in the Lode.
 
 ## What to copy
 
@@ -41,9 +41,11 @@ The [railway history](profiles/research.md#writing-a-railway-history) shows how 
 
 ## Existing repository
 
-Find where the project already keeps decisions, plans and source material. Preserve existing instructions and links. An established handover file can serve as the summary. If there’s no equivalent, use `memory/summary.md` or a location that fits the project.
+Find where the project already keeps decisions, plans and source material. Preserve existing instructions and links.
 
-Reuse an existing contents page, glossary or plans folder where it serves the same purpose. Link these from the summary.
+Before incorporating existing records, briefly explain which records you propose to maintain as part of the Lode and which you’ll use only as references. Explain how you can [revise, move or remove Lode material](lode-working.md#authority-within-the-lode) and [when you archive or delete closed plans](lode-working.md#close-plans). Record any exceptions the user chooses in the project’s `AGENTS.md`.
+
+An established handover file can serve as the summary. If there’s no equivalent, use `memory/summary.md` or a location that fits the project. Where appropriate, reuse an existing contents page, glossary or plans folder and link to it from the summary.
 
 [Copy the core and licence](#what-to-copy) to the root or the project's established home for assistant guidance. If a copy already exists, [compare it first](#updating-the-core). Link the local core and summary from the root `AGENTS.md`, creating it if needed. State that project-specific rules take precedence.
 
@@ -71,7 +73,7 @@ Use judgement about depth. On a large project, give readers a reliable overview,
 
 Flag urgent findings as soon as you discover them and explain the consequences. Continue with the parts of setup that need no decision. For example, conflicting instructions about where to keep the summary may require clarification before you move it. Disagreements about the project’s behaviour can remain open.
 
-For the [monthly report](lode-working.md#explain-the-subject), a short `memory/summary.md` can connect the report’s purpose to a query and a test.
+For the [monthly report](lode-working.md#explain-the-topic), a short `memory/summary.md` can connect the report’s purpose to a query and a test.
 
 ```markdown
 The monthly report measures incoming demand for support. Each request
@@ -107,15 +109,15 @@ Check that someone with a clean checkout can resume the work and find the eviden
 
 Link to the project summary from the README and explain what readers will find there. Check the link wherever the README appears. If a package includes the README without the Lode, link to the summary in the source repository or give its path in plain text.
 
-For an existing project, consider whether a serious issue or several related findings warrant a [proposed plan](lode-working.md#initial-setup). Check that each draft is marked **Proposed** in the plan and summary, highlights any serious risk and explains any suggested priorities. Readers who skip every proposal should still be able to find and understand the findings.
+For an existing project, record the findings in the wider Lode first so readers can find and understand them even if they skip every proposal. If the findings are significant or complex, you may [draft a plan](lode-working.md#working-with-plans) without asking. Link to the findings, highlight any serious risk and explain any suggested priorities. Mark each draft **Proposed** in both the plan and the summary.
 
 Compare the copied files with their originals, disregarding only differences between LF and CRLF line endings. Using only the target project, follow the links from `AGENTS.md` to the core and summary, then to the findings and any plans.
 
 Check that `AGENTS.md`, the README, the local core, its licence, the Lode and any plans are either tracked by Git or visible as untracked files. [Leave setup changes uncommitted](lode-working.md#protect-uncommitted-work) unless the user requested a commit or explicitly delegated that responsibility. Staging is optional.
 
-Assume the user may read only the final report. **Lead with any serious risks**, even if you flagged them earlier. Explain what could go wrong and under what conditions. Include any immediate precautions the evidence supports.
+Assume the user may read only the final report. **Lead with any serious risks**, even if you flagged them earlier. Explain what could go wrong and under what conditions. Include any immediate precautions the evidence supports. If adding a [warning](lode-working.md#keep-the-lode-current-as-you-work) to existing instructions needs the user’s agreement, recommend where to put it and leave the instructions unchanged.
 
-Keep the report brief. Explain why the main findings matter and link to the evidence and any proposed plans. Say what changed, what you staged or committed, what you verified and what remains uncertain.
+Keep the report brief. Summarise what you covered, explain why the main findings matter and link to the evidence and any proposed plans. Say what changed, what you staged or committed, what you verified and what remains uncertain.
 
 Stop there, even if a finding is urgent. Don’t ask the user to review or approve proposals as part of setup. The user can initiate discussion, further investigation or fixes separately, often in a fresh session.
 
