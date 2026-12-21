@@ -52,7 +52,7 @@ The [two fresh sessions](plans/redzen-field-trial.md#first-answers) illustrate d
 
 **What the assistant missed.** Asked afterwards, the assistant said it had consulted the HTML, both PNGs and Git history and metadata. It never opened the website’s root `AGENTS.md`, which points to the summary and map. It neither discovered nor used the website’s Lode. The prompt named the repository and directed attention to the paper. The guide at `ccda8ce` covered discovery only in the target repository.
 
-**What changed.** The [README](../README.md#start-a-project) invites users to identify related resources and specify what the assistant may read or change. The [setup guide](../setup.md) asks the assistant to check the entry points of related repositories the user identifies. The assistant uses judgement about which entries to consult and link.
+**What changed.** The [README](../README.md#getting-started) invites users to identify relevant material in other repositories. The [setup guide](../setup.md) asks the assistant to check their entry points and respect any limits the user sets on what it may read or change. The assistant uses judgement about which entries to consult and link.
 
 **Second setup.** In `lode-working-trial-02`, the map links to the website’s summary, map and review records at `c4050ce`. The physics entry uses the 12 July decision to explain why hinges may need different damping coefficients. The experiments entry reconciles July’s endpoint test with the later Table 5 criterion. The assistant also spotted the missing November review plan. We checked the cited files, line ranges and headings against the local website revision.
 

@@ -1,6 +1,6 @@
 # Design decisions
 
-**Who decides whether to adopt Lode Working?** The user needs to weigh the benefit against the upkeep before asking an assistant to set it up. The [README](../README.md#would-lode-working-help-your-project) invites readers to test their existing records against a decision they might revisit. A completed plan may still be a team’s record of approval. We explain the defaults before adoption and during [setup](../setup.md#existing-repository) so users can decide what belongs in the Lode and which plans to keep. Local rules let them do this without adding an approval step for every project.
+**Who decides whether to adopt Lode Working?** The user needs to weigh the benefit against the upkeep before asking an assistant to set it up. The [README](../README.md#would-lode-working-help-your-project) explains why preserving decisions and project direction helps on continuing projects and when the effort may outweigh the benefit. A completed plan may still be a team’s record of approval. We flag possible deletions in [Getting started](../README.md#getting-started) and explain the defaults during [setup](../setup.md#existing-repository) so users can decide what belongs in the Lode and which plans to keep. Local rules let them do this without adding an approval step for every project.
 
 **Why one core?** Software and research projects share the same ways of resuming work and keeping knowledge current. Keeping these practices in one place avoids duplication. Profiles explain what to record and how to verify it in each domain.
 
@@ -51,3 +51,15 @@ Repository owners decide how to keep the Lode current when changes happen outsid
 **Where should serious warnings appear?** The summary reaches an assistant starting a session. The README reaches people exploring the project. In [piook](plans/archive/trial-adoption.md#2-piook), a reader going straight to the wiring instructions could miss both. A [brief warning](../lode-working.md#keep-the-lode-current-as-you-work) where someone is about to act can reach that reader while keeping the full explanation and evidence in one place.
 
 The core prompt draws on the original prompt's direct assignment of responsibility and its timing for updates. The non-coding extension preserves dated events when the history is part of the deliverable. [Original Lode Coding prompt](https://github.com/fjzeit/lode/blob/main/prompts/SystemPrompt.txt)
+
+## Repository documents and audiences
+
+| Document | Purpose | Primary audience |
+| --- | --- | --- |
+| [`README.md`](../README.md) | Introduce Lode Working, explain its benefits and limitations, and help readers decide whether to adopt it and how to get started. | Prospective and existing users |
+| [`lode-working.md`](../lode-working.md) | Define the method and how to apply it throughout a project. | Agents in projects using Lode Working |
+| [`setup.md`](../setup.md) | Explain how to introduce Lode Working into a project and update an existing installation. | Agents setting up or updating Lode Working |
+| [`AGENTS.md`](../AGENTS.md) | Set the rules and conventions for maintaining this repository. | Agents maintaining Lode Working |
+| [`memory/`](summary.md) | Preserve project knowledge, design decisions, their rationale, supporting evidence and ongoing plans. | People and agents maintaining Lode Working |
+
+The README should give readers enough understanding to assess Lode Working and get started. Leave detailed operating instructions to the core and setup guide.

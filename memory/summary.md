@@ -6,6 +6,7 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 ## Map
 
+- See [repository documents and audiences](design-decisions.md#repository-documents-and-audiences) for what belongs in each document and how much detail to include in the README.
 - [Shared instructions](../lode-working.md) cover collaboration and maintaining the Lode. See [design decisions](design-decisions.md) for the reasons behind the guidance.
 - [Publishing a revision](#publishing-a-revision) covers numbering, the [changelog](../CHANGELOG.md) and Git tags.
 - [Setup](../setup.md) covers adoption. The [billing service](../profiles/software.md#maintaining-an-energy-billing-service) and [railway history](../profiles/research.md#writing-a-railway-history) illustrate the method in different domains.
@@ -21,13 +22,13 @@ Lode Working builds on Lode Coding for software development and extends the meth
 
 ## Plans
 
-- **Current focus.** Discuss the [repository review findings](plans/review-2026-12-20.md) individually. The [shorter core](../lode-working.md) is under review before [publication](#publishing-a-revision). The [reading estimates](verification.md#reading-costs) leave open how it affects behaviour in fresh sessions.
+- **Current focus.** We adopted the revised [README](../README.md) on this branch. The [README review](plans/readme-review.md) records the remaining questions. The [repository review](plans/review-2026-12-20.md) is open at [finding 9](plans/review-2026-12-20-practice.md#9-the-first-session). The [shorter core](../lode-working.md) is under review before [publication](#publishing-a-revision). The [reading estimates](verification.md#reading-costs) leave open how it affects behaviour in fresh sessions.
 - The [method review](lode-method-review-plan.md#current-position) tracks the setup discussion and the later railway exercise.
 - The [Redzen field trial](plans/redzen-field-trial.md#current-position) records both first answers. The design and continuity exercises remain open.
 
 ## Publishing a revision
 
-Merging to `main` publishes the changes. The [README setup request](../README.md#start-a-project) points there. Number the [core](../lode-working.md) and [licence](../LICENSE) as a pair. Advance the number once before merging changes to either file. Several development commits can contribute to one revision. Changes confined to setup, examples or other documentation leave the number unchanged.
+Merging to `main` publishes the changes. The [README setup request](../README.md#getting-started) points there. Number the [core](../lode-working.md) and [licence](../LICENSE) as a pair. Advance the number once before merging changes to either file. Several development commits can contribute to one revision. Changes confined to setup, examples or other documentation leave the number unchanged.
 
 1. Put the next number and date below the title in `lode-working.md`. Use the same wording for the newest heading in the [changelog](../CHANGELOG.md). Explain what adopting projects will notice and any action they should consider.
 2. Run the [pre-publication checks](verification.md#before-publishing-a-revision) on the candidate revision.

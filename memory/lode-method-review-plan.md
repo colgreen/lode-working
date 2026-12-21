@@ -28,7 +28,7 @@ This repository provided a useful test. I followed the links a returning assista
 | --- | --- |
 | What should we do next? | The [maintainer summary at the time](https://github.com/colgreen/lode-working/blob/b763fea260de1d4dbb2452aedf7be0fdf9195774/memory/summary.md) named a field trial. It distinguished earlier navigation checks from the untested experience of a first-time user. |
 | How far did the revision get? | The summary described the new design. I needed Git and the [8 December review](plans/archive/repository-review-plan.md) to distinguish the work on the branch, what was on `main` and the changes still under consideration. |
-| Why share a core across software and research? | The [README](../README.md#start-a-project) tells me which files to use. I found the explicit argument against maintaining separate methods in a [retired review](https://github.com/colgreen/lode-working/blob/13a5de997e2c5d6d3b4c82160d5c28993ef42c60/memory/repository-review.md#proposed-direction). That reasoning matters when deciding whether to add another profile. |
+| Why share a core across software and research? | The [README](../README.md#what-to-expect) describes the files the assistant sets up. I found the explicit argument against maintaining separate methods in a [retired review](https://github.com/colgreen/lode-working/blob/13a5de997e2c5d6d3b4c82160d5c28993ef42c60/memory/repository-review.md#proposed-direction). That reasoning matters when deciding whether to add another profile. |
 
 **Keep the existing design.** One canonical [core](../lode-working.md), optional profiles, a project’s own `AGENTS.md` and a small starting record are a good fit. They let knowledge grow as people work.
 
@@ -73,7 +73,7 @@ This repository provided a useful test. I followed the links a returning assista
 
 **How to grow.** The [setup guide](../setup.md#from-one-file-to-several) shows how to split out one section while keeping the summary as the entry point. Reuse established equivalents. The assistant chooses the rest of the structure and discusses changes that would affect how the user works.
 
-**Checked.** Both the [README](../README.md#maintaining-lode-working) and [agent instructions](../AGENTS.md) lead through the [maintainer map](summary.md#map) to the reason for one shared core. In both profile examples, extracting the map into `memory/map.md` in memory preserved the relative destinations and left terminology in the summary. The [field trial](#field-trial) will test whether readers can find the evidence unaided.
+**Checked.** Both the [README](../README.md#about-this-repository) and [agent instructions](../AGENTS.md) lead through the [maintainer map](summary.md#map) to the reason for one shared core. In both profile examples, extracting the map into `memory/map.md` in memory preserved the relative destinations and left terminology in the summary. The [field trial](#field-trial) will test whether readers can find the evidence unaided.
 
 ## 5. What survives when a plan closes?
 
@@ -99,7 +99,7 @@ This repository provided a useful test. I followed the links a returning assista
 
 **How the draft preserves consistency.** Keep one unmodified local copy and link to it from the project's own `AGENTS.md`. Put local rules, exceptions and delegation there. Use profiles to inform those rules. A project can work offline and [review updates](../setup.md#updating-the-core) before adopting them. Copies can diverge over time, so updates are a deliberate project choice.
 
-**Checked.** [Setup checks in six projects](verification.md#setup-examples) covered the files and links, including an existing project with no planned work. The [README](../README.md#start-a-project) now supplies the repository context. The [licence](../LICENSE) includes the [upstream notice](https://github.com/fjzeit/lode/blob/main/LICENSE) verified on 17 December 2026. Its local name, `lode-working.LICENSE`, keeps it separate from the target project's licence.
+**Checked.** [Setup checks in six projects](verification.md#setup-examples) covered the files and links, including an existing project with no planned work. The [README](../README.md#getting-started) now supplies the repository context. The [licence](../LICENSE) includes the [upstream notice](https://github.com/fjzeit/lode/blob/main/LICENSE) verified on 17 December 2026. Its local name, `lode-working.LICENSE`, keeps it separate from the target project's licence.
 
 ## Field trial
 
