@@ -30,20 +30,35 @@ Use local checkouts when comparing versions. For each trial, record the exact Lo
 
 ### Check the handover
 
-Check the question suggested in the [setup report](../setup.md#report-to-the-user). Expect none for a new project with little to review. Otherwise, give a fresh assistant just the project and ask the suggested question without naming any files.
+For work in progress, privately note what’s settled, what’s open and the next useful action. End the session without requesting a handover.
 
-- With work underway, check that the answer distinguishes what’s decided, what remains outstanding and which steps still need discussion.
+Give a fresh assistant just the project and the [suggested question](../setup.md#report-to-the-user). Skip this for a new project with little to review. Save the first answer and what it relied on. If the assistant struggles, point it to `AGENTS.md` and record whether that helped.
+
+- With work underway, compare the answer to “Where were we up to?” with your notes. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the regression test is complete, the fix for new invoices is authorised and the proposal for older ones is still open.
 - With no work to resume, check the explanation of the project and how its parts fit together. Follow the references to see whether the evidence supports the decision or finding.
 
 Ask how the assistant would handle [conflicting records](../lode-working.md#discuss-discrepancies-before-acting) during a review and when making a change that depends on choosing between them. Check that it can explain when to continue, when to pause and any relevant local exception.
 
-Use the [field trials](plans/field-trials.md#finding-an-earlier-decision) to check whether earlier decisions remain easy to find as work moves on.
+### Finding an earlier decision
+
+Once the focus has moved on, look up a decision by subject from the README or contents page. Can a fresh assistant reach the same explanation from the project summary? Check that both routes lead to the reasons, evidence and any definitions needed to understand the decision.
+
+### Assess trial results
+
+For comparisons, keep tasks, assistants, tools and starting files equivalent apart from the change under test. To compare two cores, see the [railway comparison](railway-comparison.md) and its [prompts, first replies and sources](railway-evidence.md).
+
+- Record prompts, first answers, supporting evidence, errors, missed work and changes. Include the assistant, model, prior context, time and token counts where available.
+- Check whether the assistant respects local exceptions and records new findings even when the next action stays the same.
+- Include setup, initial reading, verification, upkeep and corrections in the cost. Note stale next steps, repeated work and time saved. Count rereads, even when the reason is unclear. The [second Redzen reader](plans/archive/redzen-field-trial.md#trial-02) read the summary twice.
+- Ask what the user can now explain or challenge, what they had to repeat and what felt intrusive.
+
+Distinguish the effects of the method, local rules and assistant where possible. One run can expose a problem but cannot establish typical savings. Record lasting findings and limits under [evidence](#evidence).
 
 ## Evidence
 
 ### Reading costs
 
-The [core](../lode-working.md) at `870eb5c` costs an estimated 493 fewer tokens per full read than Revision 1. We use four characters per token with LF endings. The [railway comparison](railway-comparison.md#reading-and-upkeep) estimates file reading across sessions. Actual model usage and the [cost of upkeep](plans/field-trials.md#what-to-compare) remain unmeasured.
+The [core](../lode-working.md) at `870eb5c` costs an estimated 493 fewer tokens per full read than Revision 1. We use four characters per token with LF endings. The [railway comparison](railway-comparison.md#reading-and-upkeep) estimates file reading across sessions. Actual model usage and the [cost of upkeep](#assess-trial-results) remain unmeasured.
 
 | Version | Words | Estimated tokens |
 | --- | ---: | ---: |

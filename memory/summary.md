@@ -5,7 +5,7 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 ## Plans
 
 - **Publication.** We resolved all 23 review findings on `review-20261220`. The working copy still carries [Revision 1](../CHANGELOG.md), published on `main` at [`00daecb`](https://github.com/colgreen/lode-working/tree/revision-1) on 19 December 2026. Before merging, advance the revision, update the changelog and run the [pre-publication checks](verification.md#before-publishing-a-revision).
-- **Proposed trials.** [First-time adoption](plans/field-trials.md#first-time-adoption) remains untested. The [Redzen discussion](plans/field-trials.md#redzen-design-discussion) depends on Colin choosing to explore a library split.
+- **Optional [field trials](plans/field-trials.md).** We could observe a newcomer trying setup, follow a Redzen design discussion if Colin considers splitting the library, or compare the Lode with ordinary documentation.
 
 ## Map
 

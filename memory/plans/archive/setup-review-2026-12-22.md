@@ -54,7 +54,7 @@ These walkthroughs drew on [earlier setup trials](../../verification.md#setup-ex
 
 ### 20. Who checks the handover?
 
-**Implemented · 22 December.** [Report to the user](../../../setup.md#report-to-the-user) tells the agent [which question to suggest](../../design-decisions.md#why-suggest-a-question-in-the-setup-report). We kept the question from finding 9 for work in progress and added the [Redzen question](redzen-field-trial.md#fresh-session-comparison) for existing projects with no work to resume. New projects with little to review get neither. [Verification](../../verification.md#check-the-handover) covers evidence and conflicting records. [Field trials](../field-trials.md#finding-an-earlier-decision) test whether readers can still find earlier decisions.
+**Implemented · 22 December.** [Report to the user](../../../setup.md#report-to-the-user) tells the agent [which question to suggest](../../design-decisions.md#why-suggest-a-question-in-the-setup-report). We kept the question from finding 9 for work in progress and added the [Redzen question](redzen-field-trial.md#fresh-session-comparison) for existing projects with no work to resume. New projects with little to review get neither. [Verification](../../verification.md#check-the-handover) covers evidence, conflicting records and [finding an earlier decision](../../verification.md#finding-an-earlier-decision).
 
 ### 21. Links into the installed core
 
