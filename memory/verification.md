@@ -30,7 +30,7 @@ Use local checkouts when comparing versions. For each trial, record the exact Lo
 
 ### Check the handover
 
-Check the question suggested in the [setup report](../setup.md#finish-setup). Expect none for a new project with little to review. Otherwise, give a fresh assistant just the project and ask the suggested question without naming any files.
+Check the question suggested in the [setup report](../setup.md#report-to-the-user). Expect none for a new project with little to review. Otherwise, give a fresh assistant just the project and ask the suggested question without naming any files.
 
 - With work underway, check that the answer distinguishes what’s decided, what remains outstanding and which steps still need discussion.
 - With no work to resume, check the explanation of the project and how its parts fit together. Follow the references to see whether the evidence supports the decision or finding.
@@ -65,14 +65,14 @@ Later that day we [adopted the full method here](design-decisions.md#why-use-the
 
 In clean checkouts of all six temporary Git projects, local links resolved, the core and licence matched the source files byte for byte and each project retained its own licence. Whether a newcomer can complete setup unaided remains [untested](plans/field-trials.md#first-time-adoption).
 
-- The [monthly report](../setup.md#build-the-initial-lode) explained the counting rule and linked to the query and test without a plan or next task. The basic and railway summaries gave the next step directly. The billing summary led through a plan to a regression test.
+- The [monthly report](../setup.md#monthly-report-example) explained the counting rule and linked to the query and test without a plan or next task. The basic and railway summaries gave the next step directly. The billing summary led through a plan to a regression test.
 - Two existing projects kept local rules and used `docs/handover.md` as the summary, with the core at the root or in `docs/`. The `/tmp/` rule excluded root scratch files while retaining nested `tmp/` fixtures.
 
 #### Line endings
 
 In temporary checkouts of Revision 1, the shared files matched byte for byte with `core.autocrlf` enabled and disabled. [Cartpole-physics trial 02](plans/archive/trial-adoption.md#1-cartpole-physics) was the first trial to use the numbered pair.
 
-In a separate adopting repository, `core.autocrlf=true` converted both copies to CRLF on checkout. The [setup comparison](../setup.md#finish-setup) normalised only CRLF to LF. It accepted the checkout and caught changed wording, trailing spaces and a missing final newline. In the same test, `git diff --no-index --ignore-cr-at-eol` missed the lost final newline.
+In a separate adopting repository, `core.autocrlf=true` converted both copies to CRLF on checkout. The [setup comparison](../setup.md#verify-the-setup) normalised only CRLF to LF. It accepted the checkout and caught changed wording, trailing spaces and a missing final newline. In the same test, `git diff --no-index --ignore-cr-at-eol` missed the lost final newline.
 
 ### Links across core revisions
 
@@ -84,7 +84,7 @@ On 22 December 2026 I compared the Revision 1 core at `00daecb` with the candida
 | `#explain-the-subject` | [Explain the topic](../lode-working.md#explain-the-topic) |
 | `#let-plans-evolve` | [Working with plans](../lode-working.md#working-with-plans) and [Close plans](../lode-working.md#close-plans) |
 
-I took both sample `AGENTS.md` blocks from the [working guide](../setup.md#new-project). In memory, I gave `memory/summary.md` a link to `../lode-working.md#let-plans-evolve`. For the [alternative layout](../setup.md#existing-project), `docs/handover.md` linked to `lode-working.md#let-plans-evolve`. Both startup links and the added link resolved in each layout with Revision 1. Substituting the candidate core broke only the added link in each case.
+I took both sample `AGENTS.md` blocks from the [working guide](../setup.md#what-to-customise). In memory, I gave `memory/summary.md` a link to `../lode-working.md#let-plans-evolve`. For the alternative layout, `docs/handover.md` linked to `lode-working.md#let-plans-evolve`. Both startup links and the added link resolved in each layout with Revision 1. Substituting the candidate core broke only the added link in each case.
 
 The example links were synthetic. The Revision 1 guide itself used the old plans heading, but adopting projects copy only the core and licence. Whether any installed project needs a link repaired remains unknown.
 
@@ -94,7 +94,7 @@ We left this check implicit in the setup guide. [Updating the core](../setup.md#
 
 On 22 December 2026, Colin opened a fresh Codex session at `22a7d30` with “Where were we up to?” The first answer identified [finding 9](plans/review-2026-12-20.md#decisions-so-far) as the next discussion, counted 11 settled findings and listed the seven remaining in order. It also flagged the revision number to advance before merging.
 
-The session already contained the root `AGENTS.md`. The assistant read the working core, [summary](summary.md), review plan and trial notes, and checked Git. Colin gave no file hint. Users can judge the answer without knowing how their assistant loads project instructions. We put the suggestion in the [setup report](../setup.md#finish-setup) so it reaches users who read only that report, as Colin did in the [piook trial](#piook-setup).
+The session already contained the root `AGENTS.md`. The assistant read the working core, [summary](summary.md), review plan and trial notes, and checked Git. Colin gave no file hint. Users can judge the answer without knowing how their assistant loads project instructions. We put the suggestion in the [setup report](../setup.md#report-to-the-user) so it reaches users who read only that report, as Colin did in the [piook trial](#piook-setup).
 
 ### Redzen retrieval
 
@@ -110,7 +110,7 @@ A compact Lode let us reproduce the decoder checks. The [adoption review](plans/
 
 **What the Lode added.** The summary of about 410 words included the map and terminology. Two entries brought the total to about 2,000 words. One related the installation notes to current GPIO code. The other explained how four search-pattern bits enter the checksum. Following those instructions, we reproduced all eight synthetic cases with a fresh GCC harness on Windows. The decoder accepted `0xF4` and rejected the README’s `0xF8`, each with a valid checksum.
 
-**Why lead with serious risks?** Colin read only the final report. It described setup changes before warning about possible hardware damage, the first of two findings. We don’t know whether the assistant raised the risk earlier. [Setup](../setup.md#finish-setup) now puts serious risks first in reports and proposals. Changing disputed instructions remains a separate decision.
+**Why lead with serious risks?** Colin read only the final report. It described setup changes before warning about possible hardware damage, the first of two findings. We don’t know whether the assistant raised the risk earlier. [Setup](../setup.md#report-to-the-user) now puts serious risks first in reports and proposals. Changing disputed instructions remains a separate decision.
 
 The two proposed plans (about 380 words together) separated a wiring check from a message format check that could use existing recordings. Both findings stood on their own in the subject entries.
 

@@ -24,7 +24,7 @@ The [shop importer example](../README.md#how-it-works-in-practice) starts with a
 
 ### Why use the working copy here?
 
-People considering Lode Working can see how we use it to maintain this repository. Following the [standard startup instructions](../setup.md#new-project) gives us first-hand experience of reading the core and keeping a Lode current. A separate set of abbreviated instructions could drift from the method and hide problems users encounter.
+People considering Lode Working can see how we use it to maintain this repository. Following the [standard startup instructions](../setup.md#what-to-customise) gives us first-hand experience of reading the core and keeping a Lode current. A separate set of abbreviated instructions could drift from the method and hide problems users encounter.
 
 We follow the working copy so we can try changes before publication. An unpublished edit can therefore affect the next session. Our [local rules](../AGENTS.md) allow agreed edits to the canonical source. The usual advice to leave the shared file unchanged applies to copies in adopting projects.
 
@@ -32,7 +32,7 @@ We follow the working copy so we can try changes before publication. An unpublis
 
 Software and research projects share the same ways of resuming work and keeping knowledge current. Profiles explain what to record and verify in each domain. A single core avoids duplicating the shared practices.
 
-The [cost of reading the core](verification.md#reading-costs) recurs in every session. We moved adoption steps to [setup](../setup.md#finish-setup) but kept the exception for drafting a plan during setup beside the [usual permission rule](../lode-working.md#working-with-plans). Reviews, plan closure and handovers recur throughout a project. Moving these short instructions to another file would complicate installation and updates. An assistant overlooking the link could miss a rule.
+The [cost of reading the core](verification.md#reading-costs) recurs in every session. We moved adoption steps to [setup](../setup.md) but kept the exception for drafting a plan during setup beside the [usual permission rule](../lode-working.md#working-with-plans). Reviews, plan closure and handovers recur throughout a project. Moving these short instructions to another file would complicate installation and updates. An assistant overlooking the link could miss a rule.
 
 ### Why a local copy?
 
@@ -48,11 +48,17 @@ In the cartpole-physics trial, `lode-working.LICENSE` was the only licence file 
 
 ## Adoption and setup
 
+### Why two routes through setup?
+
+A [new project](../setup.md#new-project) can start with its purpose and a few constraints. An [existing project](../setup.md#existing-project) needs an agreed scope and a decision about which records the assistant may maintain. Only that route includes the initial investigation and the option to draft plans without asking.
+
+Both routes lead to [the same installation steps](../setup.md#install-the-shared-files). In the earlier guide, an assistant following the links could skip local rules and the check for scratch files. An assistant reading straight through could start copying before learning how to handle existing files. The guide now puts comparison first. [Updates](../setup.md#updating-the-core) reuse the verification steps without repeating the initial investigation.
+
 ### Who chooses what the assistant maintains?
 
-The project owner decides where to keep existing documentation and which records the assistant may maintain as part of the Lode. A team can use [`docs/handover.md` as its summary](../setup.md#existing-project) while keeping signed plans alongside it as evidence of approval. An assistant that assumes it maintains the whole folder could [delete a signed plan](../lode-working.md#close-plans) when the work ends.
+The project owner decides where to keep existing documentation and which records the assistant may maintain as part of the Lode. A team can use [`docs/handover.md` as its summary](../setup.md#what-to-customise) while keeping signed plans alongside it as evidence of approval. An assistant that assumes it maintains the whole folder could [delete a signed plan](../lode-working.md#close-plans) when the work ends.
 
-[Getting started](../README.md#getting-started) asks owners to explain their update and review procedures. [Setup](../setup.md#existing-project) asks the assistant to discuss the choices and record the agreement in `AGENTS.md`. Existing responsibilities still apply. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the assistant must document a change to a billing rule once the tests pass. That duty gives it no general authority to reorganise the billing guide.
+[Getting started](../README.md#getting-started) asks owners to explain their update and review procedures. [Setup](../setup.md#existing-project) asks the assistant to discuss the choices and [record the agreement](../setup.md#what-to-customise) in `AGENTS.md`. Existing responsibilities still apply. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the assistant must document a change to a billing rule once the tests pass. That duty gives it no general authority to reorganise the billing guide.
 
 ### Who decides what sensitive information to keep?
 
@@ -64,13 +70,13 @@ The user does. Personal financial records may be the whole purpose of a private 
 
 The [second Redzen setup](plans/archive/redzen-field-trial.md#second-setup) uncovered additional risks. The [second cartpole investigation](verification.md#cartpole-physics-setup) recovered design reasons but missed one found in the first. These trials show why investigation can be valuable, but they tell us little about how much to do in one session.
 
-The assistant takes a quick look and [agrees the scope](../setup.md#existing-project) with the owner unless they have already specified it. A small project may fit in one session. A large project can start with an overview and a [proposed plan](../setup.md#finish-setup) for deeper work. Later sessions can use the Lode to track progress and preserve findings as they go.
+The assistant takes a quick look and [agrees the scope](../setup.md#existing-project) with the owner unless they have already specified it. A small project may fit in one session. A large project can start with an overview and a [proposed plan](../setup.md#build-the-initial-lode) for deeper work. Later sessions can use the Lode to track progress and preserve findings as they go.
 
-The [first Redzen setup](plans/archive/redzen-field-trial.md#first-setup) exposed problems that could each require a decision. Users can adopt the method and [decide separately what to pursue](../setup.md#finish-setup). Findings need to stand on their own if every proposal is discarded.
+The [first Redzen setup](plans/archive/redzen-field-trial.md#first-setup) exposed problems that could each require a decision. Users can adopt the method and [decide separately what to pursue](../setup.md#report-to-the-user). Findings need to stand on their own if every proposal is discarded.
 
 ### Why suggest a question in the setup report?
 
-The [report](../setup.md#finish-setup) may be [all the user reads](verification.md#piook-setup). One question lets them try a fresh session on something they can judge. They can check [where work stands](verification.md#resuming-the-repository-review) or, with no work to resume, [trace a finding to its source](verification.md#redzen-retrieval). A new project may have too little to check. We keep the [full handover checks](verification.md#check-the-handover) with our own tests.
+The [report](../setup.md#report-to-the-user) may be [all the user reads](verification.md#piook-setup). One question lets them try a fresh session on something they can judge. They can check [where work stands](verification.md#resuming-the-repository-review) or, with no work to resume, [trace a finding to its source](verification.md#redzen-retrieval). A new project may have too little to check. We keep the [full handover checks](verification.md#check-the-handover) with our own tests.
 
 ## Organising project knowledge
 
@@ -112,7 +118,7 @@ The summary reaches assistants and the README reaches people exploring a project
 
 The user can review the work before it enters project history. Staging can help without disturbing existing selections. A commit requires a request or explicit delegation.
 
-Setup may finish before the first commit. The assistant [checks that the Lode works without scratch files](../setup.md#scratch-space) and [reports which files to commit together](../setup.md#finish-setup). For example, a README link may work locally while the new summary it points to is still untracked.
+Setup may finish before the first commit. The assistant [checks that the Lode works without scratch files](../setup.md#verify-the-setup) and [reports which files to commit together](../setup.md#report-to-the-user). For example, a README link may work locally while the new summary it points to is still untracked.
 
 ### Why protect uncommitted work?
 
