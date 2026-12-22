@@ -113,7 +113,7 @@ Stop there, even for urgent findings. Leave it to the user to initiate discussio
 
 Each project chooses when to update. Check the revision at the top of the local `lode-working.md`. Earlier copies may be unnumbered. The [changelog](CHANGELOG.md) summarises changes between revisions.
 
-Compare both local files with the proposed pair, even if the numbers match. Explain changes that affect how you work together.
+Compare both local files with the proposed pair, even if the numbers match. Explain how the update affects your work together, taking local rules into account.
 
 If you’re unsure whether a difference reflects a deliberate local change, discuss it with the user before replacing the file. If the core contains local edits, agree which rules to keep in the project’s own instructions.
 
