@@ -7,6 +7,7 @@ These trials are optional. The [pre-publication checks](../verification.md#befor
 Start a newcomer at the [README](../../README.md). Observe the first difficulty without teaching the route in advance.
 
 - Can they explain why the same feature request might lead to different changes, what needs checking and who decides? Ask a reader outside software development for an equivalent example.
+- After the [importer example](../../README.md#how-it-works-in-practice), ask “North Street has submitted its first version 2 file. The assistant recommends retiring version 1. What would you do, and why?” Record their first answer before prompting. Can they explain why version 1 was kept and what they would check now?
 - Try the [setup shortcut](../../README.md#getting-started) separately. Can someone starting there explain what will change in their repository, which records the assistant may maintain and what can happen to completed plans?
 - After setup, can the user explain who maintains the Lode? Check that the local core and licence match the source and that the project instructions lead to the core and summary.
 

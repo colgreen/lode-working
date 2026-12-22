@@ -29,13 +29,7 @@ The core accounted for 90–94% of the example startup text. We kept [one core](
 
 ## 12. Testing cognitive ownership
 
-The [README](../../README.md#how-it-works-in-practice) makes the owner’s understanding central. A correct answer from a fresh assistant is a different outcome. In the [railway exchange](../railway-evidence.md#5-author-decision) the simulated author supplied the reason and both years. The final question asked the assistant to retrieve that reason. It tells us little about whether a person could recognise an unsupported recommendation or redirect the work.
-
-The [proposed trials](field-trials.md) and [assessment guidance](../verification.md#assess-trial-results) already ask useful questions. A full comparison with ordinary documentation would cost more and would vary both the accumulated material and instructions together. If one side did better, we would still need to establish whether the instructions or the extra information helped.
-
-**Recommendation.** Add one changed circumstance to the existing newcomer exercise or an ordinary decision, before commissioning another comparison. For example, the team has received North Street’s first version 2 file. An assistant proposes retiring version 1. Ask the owner to locate the earlier reason, explain what the receipt establishes and identify what they would check or challenge before deciding. Accept a reasoned change of strategy.
-
-**Check.** Record the owner’s first explanation, evidence found, prompts needed and any correction to the record. Include time spent maintaining it. This gives a concrete observation even if the assistant’s initial answer sounds excellent. Keep the larger comparison optional and qualify claims about savings until repeated work supports them.
+**Implemented · 22 December 2026.** The [railway exercise](../railway-evidence.md#6-retrieving-the-decision) tested whether an assistant could recover a decision and its rationale. The [optional newcomer trial](field-trials.md#first-time-adoption) now asks a person to reassess the importer decision when North Street sends its first version 2 file. The exercise remains untried.
 
 ## 13. Evidence that changes under a link
 
