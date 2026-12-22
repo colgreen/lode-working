@@ -24,7 +24,7 @@ The [shop importer example](../README.md#how-it-works-in-practice) starts with a
 
 ### Why use the working copy here?
 
-People considering Lode Working can see how we use it to maintain this repository. Following the [standard startup instructions](../setup.md#new-repository) gives us first-hand experience of reading the core and keeping a Lode current. A separate set of abbreviated instructions could drift from the method and hide problems users encounter.
+People considering Lode Working can see how we use it to maintain this repository. Following the [standard startup instructions](../setup.md#new-project) gives us first-hand experience of reading the core and keeping a Lode current. A separate set of abbreviated instructions could drift from the method and hide problems users encounter.
 
 We follow the working copy so we can try changes before publication. An unpublished edit can therefore affect the next session. Our [local rules](../AGENTS.md) allow agreed edits to the canonical source. The usual advice to leave the shared file unchanged applies to copies in adopting projects.
 
@@ -50,9 +50,9 @@ In the cartpole-physics trial, `lode-working.LICENSE` was the only licence file 
 
 ### Who chooses what the assistant maintains?
 
-The project owner decides where to keep existing documentation and which records the assistant may maintain as part of the Lode. A team can use [`docs/handover.md` as its summary](../setup.md#existing-repository) while keeping signed plans alongside it as evidence of approval. An assistant that assumes it maintains the whole folder could [delete a signed plan](../lode-working.md#close-plans) when the work ends.
+The project owner decides where to keep existing documentation and which records the assistant may maintain as part of the Lode. A team can use [`docs/handover.md` as its summary](../setup.md#existing-project) while keeping signed plans alongside it as evidence of approval. An assistant that assumes it maintains the whole folder could [delete a signed plan](../lode-working.md#close-plans) when the work ends.
 
-[Getting started](../README.md#getting-started) asks owners to explain their update and review procedures. [Setup](../setup.md#existing-repository) asks the assistant to discuss the choices and record the agreement in `AGENTS.md`. Existing responsibilities still apply. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the assistant must document a change to a billing rule once the tests pass. That duty gives it no general authority to reorganise the billing guide.
+[Getting started](../README.md#getting-started) asks owners to explain their update and review procedures. [Setup](../setup.md#existing-project) asks the assistant to discuss the choices and record the agreement in `AGENTS.md`. Existing responsibilities still apply. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the assistant must document a change to a billing rule once the tests pass. That duty gives it no general authority to reorganise the billing guide.
 
 ### Who decides what sensitive information to keep?
 
@@ -69,6 +69,8 @@ The [first Redzen setup](plans/archive/redzen-field-trial.md#first-setup) expose
 ### Why Git and Markdown?
 
 Keeping knowledge alongside the work in Git lets people review changes together and recover earlier versions. Readers should still be able to understand decisions without searching Git history.
+
+[Setup](../setup.md) can initialise Git for any project. The work already present determines which steps apply. A manuscript still needs the [existing project investigation](../setup.md#build-the-initial-lode) even if its first Git repository was created moments ago.
 
 Markdown works with ordinary text tools. When another format serves the material better, such as a CSV for filtering a large table, [link to it and explain it](../lode-working.md#explain-the-topic) to avoid duplication.
 

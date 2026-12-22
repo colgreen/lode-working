@@ -42,9 +42,9 @@ You have the final say and can correct the assistant’s account. The aim is for
 
 ## Getting started
 
-For an existing project, start your AI assistant in the project’s Git repository.
+Start your AI assistant in your project folder. For a new project, this can be an empty folder.
 
-For a new project, you can start your assistant in an empty folder. It will initialise a Git repository for you during setup.
+If your project isn’t already under Git version control, your assistant will initialise a Git repository during setup.
 
 Your assistant needs to be able to read the setup guide, follow links and edit local files.
 

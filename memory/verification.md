@@ -69,7 +69,7 @@ On 22 December 2026 I compared the Revision 1 core at `00daecb` with the candida
 | `#explain-the-subject` | [Explain the topic](../lode-working.md#explain-the-topic) |
 | `#let-plans-evolve` | [Working with plans](../lode-working.md#working-with-plans) and [Close plans](../lode-working.md#close-plans) |
 
-I took both sample `AGENTS.md` blocks from the [working guide](../setup.md#new-repository). In memory, I gave `memory/summary.md` a link to `../lode-working.md#let-plans-evolve`. For the [alternative layout](../setup.md#existing-repository), `docs/handover.md` linked to `lode-working.md#let-plans-evolve`. Both startup links and the added link resolved in each layout with Revision 1. Substituting the candidate core broke only the added link in each case.
+I took both sample `AGENTS.md` blocks from the [working guide](../setup.md#new-project). In memory, I gave `memory/summary.md` a link to `../lode-working.md#let-plans-evolve`. For the [alternative layout](../setup.md#existing-project), `docs/handover.md` linked to `lode-working.md#let-plans-evolve`. Both startup links and the added link resolved in each layout with Revision 1. Substituting the candidate core broke only the added link in each case.
 
 The example links were synthetic. The Revision 1 guide itself used the old plans heading, but adopting projects copy only the core and licence. Whether any installed project needs a link repaired remains unknown.
 

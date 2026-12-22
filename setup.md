@@ -2,7 +2,9 @@
 
 Keep the Lode in the project’s Git repository alongside the work it describes. Read the [shared instructions](lode-working.md) and the project’s own `AGENTS.md`, if present, before making changes.
 
-Follow the steps for a [new repository](#new-repository) or an [existing repository](#existing-repository), then [finish setup](#finish-setup). If the project already uses Lode Working, see [Updating the core](#updating-the-core).
+Clarify the project boundaries with the user if necessary. If the project isn’t already under Git version control, initialise a repository in the project root.
+
+Follow the steps for a [new project](#new-project) or an [existing project](#existing-project), then [finish setup](#finish-setup). If the project already uses Lode Working, see [Updating the core](#updating-the-core).
 
 When the user identifies a related repository, check its usual entry points, such as `AGENTS.md` and the README, for an existing Lode or other project knowledge. Consult relevant entries and link to useful sources. Respect the limits the user sets on what you may read or change. If the repositories have different audiences, raise any concerns with the user before including sensitive information in the Lode.
 
@@ -23,9 +25,9 @@ Put the project's conventions, exceptions and any explicit delegation of decisio
 
 Consult the [software profile](profiles/software.md) for projects that produce software and the [research profile](profiles/research.md) for work that depends on interpreting evidence. Use either, both or neither. Draw on them to write specific local rules, such as which tests to run or where to cite sources. The profiles stay here.
 
-## New repository
+## New project
 
-1. Work in the target project's root. If you're starting in an empty directory, run `git init` there. Give the project a short description in its README.
+1. Give the project a short description in its README.
 2. [Copy the core and licence](#what-to-copy). Create a root `AGENTS.md` with the instructions below and add the project's own rules.
 3. Start with `memory/summary.md`. Describe the project’s purpose, any known constraints and the first action if one has been agreed.
 
@@ -39,7 +41,7 @@ Project-specific rules in this file take precedence.
 
 The [railway history](profiles/research.md#writing-a-railway-history) shows how to resume work directly from a summary. The [energy billing service](profiles/software.md#maintaining-an-energy-billing-service) shows a summary that leads to a plan.
 
-## Existing repository
+## Existing project
 
 Find where the project already keeps decisions, plans and source material. Preserve existing instructions and links.
 

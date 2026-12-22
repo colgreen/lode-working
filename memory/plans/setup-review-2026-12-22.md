@@ -1,8 +1,8 @@
 # Setup guide review · 22 December 2026
 
-**In discussion.** Resume at [finding 10](#10-choosing-a-setup-route). How should an assistant choose a setup route when the starting point is unclear?
+**In discussion.** Resume at [finding 11](#11-the-cost-of-initial-investigation). How much investigation is enough during setup?
 
-This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Finding 19](#19-who-chooses-which-records-the-assistant-maintains) is settled. Eight questions remain.
+This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. Findings [19](#19-who-chooses-which-records-the-assistant-maintains) and [10](#10-choosing-a-setup-route) are settled. Seven questions remain.
 
 ## Purpose and scope
 
@@ -22,7 +22,6 @@ I traced both perspectives through the working copy at `22a7d30` plus the [agree
 
 | Priority | Decision |
 | --- | --- |
-| Medium | [10. Which setup route applies?](#10-choosing-a-setup-route) |
 | Medium | [11. How much investigation is enough?](#11-the-cost-of-initial-investigation) |
 | Medium | [12. What can a colleague check out?](#12-sharing-the-result) |
 | Medium | [20. Who should run the remaining handover checks?](#20-who-checks-the-handover) |
@@ -44,12 +43,6 @@ These are walkthroughs of the instructions. The findings distinguish [earlier se
 | Interrupted setup with both shared files but no summary | Matching files settle the copy check while the project still lacks a working entry point. |
 | Working installation with local rules and a link to an older core heading | Can the agent update the pair, preserve the rules and identify what will break? |
 | Work in progress, with only some new files selected for commit | The owner and a colleague may get different answers to the same handover question. |
-
-## 10. Choosing a setup route
-
-[Getting started](../../README.md#getting-started) invites a description of a new project, but the copyable request alone gives no purpose for the [summary](../../setup.md#new-repository). A manuscript outside Git fits neither starting point. An interrupted installation with just the shared files could be mistaken for an [update](../../setup.md#updating-the-core), which assumes a Lode already exists.
-
-**Recommendation.** Choose a route from the work present, the Git boundary and whether the project instructions lead to a usable Lode. Ask for a missing purpose before writing one. Establish which files belong together before initialising Git around existing work. Preserve a partial installation, compare existing copies and finish the missing steps. Try each case with unrelated files or local instructions present.
 
 ## 11. The cost of initial investigation
 
@@ -105,4 +98,8 @@ At the start of the review the guide had about 1,826 words including examples. [
 
 ### 19. Who chooses which records the assistant maintains?
 
-**Implemented · 22 December.** [Getting started](../../README.md#getting-started) makes the owner’s role explicit. [Setup](../../setup.md#existing-repository) calls for a conversation about location, upkeep and existing procedures. Existing records remain references by default. The [owner’s decision or delegation](../design-decisions.md#who-chooses-what-the-assistant-maintains) determines which records the assistant may move or maintain. This lets the owner assign responsibility for one document without handing over a whole folder.
+**Implemented · 22 December.** [Getting started](../../README.md#getting-started) makes the owner’s role explicit. [Setup](../../setup.md#existing-project) calls for a conversation about location, upkeep and existing procedures. Existing records remain references by default. The [owner’s decision or delegation](../design-decisions.md#who-chooses-what-the-assistant-maintains) determines which records the assistant may move or maintain. This lets the owner assign responsibility for one document without handing over a whole folder.
+
+### 10. Choosing a setup route
+
+**Implemented · 22 December.** [Getting started](../../README.md#getting-started) now tells users to open their project folder. The assistant can initialise Git for both [new](../../setup.md#new-project) and [existing](../../setup.md#existing-project) projects. The [work already present](../design-decisions.md#why-git-and-markdown) determines which route applies. We kept the guidance brief and left unusual cases such as interrupted installations to the assistant’s judgement.
