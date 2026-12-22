@@ -41,6 +41,9 @@ underway. Reprints of older invoices are still under discussion.
   issuing and reprinting invoices.
 - [Calculation tests](../tests/test_billing.py) check charges, including
   the £25 charge for 100 kWh at 25 p/kWh.
+- The [reprint test](../tests/test_invoices.py) shows a £25 invoice
+  reprinting at £30 after a tariff increase. We agreed to save the rate
+  on each new invoice line so reprints preserve the original charge.
 
 ## Terminology
 
@@ -53,14 +56,8 @@ The plan in `memory/plans/invoice-reprints.md` gives the next session enough con
 ```markdown
 # Invoice reprints
 
-Reprints must show the original charge after a tariff change.
-
-We agreed to save the rate on each new invoice line when we issue it
-and use that rate for reprints. The [regression test](../../tests/test_invoices.py)
-now reproduces the fault. After a rise from 25 to 30 p/kWh, reprinting
-an invoice for 100 kWh shows £30 instead of the original £25.
-
-The team asked us to fix reprints for new invoices and rerun the test.
+The team asked us to implement the [agreed fix](../summary.md#map)
+for new invoices and rerun the reprint test.
 
 For older invoices, one proposal is to recover the original charge
 from archived copies. Check with the team before implementing a fallback.
