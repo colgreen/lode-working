@@ -4,9 +4,10 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 
 ## Plans
 
-- **Current focus.** The setup guide review is complete. Resume the [repository review](plans/review-2026-12-20.md#discussion-order) with [finding 16](plans/review-2026-12-20.md#16-testing-the-method-over-time) on testing the method over time. [Finding 18](plans/review-2026-12-20.md#18-recording-project-strategy) on project strategy follows.
+- **Current focus.** [Finding 18](plans/review-2026-12-20.md#18-recording-project-strategy) is the last open question in the repository review. Should the core explicitly ask assistants to record agreed long-term objectives?
+- **Trial result.** We kept the shorter core after the [railway comparison](railway-comparison.md). Both versions preserved the evidence and the author’s decision across sessions. The cost of longer-term upkeep remains open.
 - **Publication.** [Revision 1](../CHANGELOG.md) is on `main` ([tag](https://github.com/colgreen/lode-working/tree/revision-1) at `00daecb`, 19 December 2026). The shorter core under review on `review-20261220` still carries that number. Advance it before merging.
-- **Proposed trials.** Decide whether to use the [railway exercise](plans/field-trials.md#railway-history) to compare upkeep and [reading costs](verification.md#reading-costs). The [Redzen discussion](plans/field-trials.md#redzen-design-discussion) depends on Colin choosing to explore a library split.
+- **Proposed trials.** [First-time adoption](plans/field-trials.md#first-time-adoption) remains untested. The [Redzen discussion](plans/field-trials.md#redzen-design-discussion) depends on Colin choosing to explore a library split.
 
 ## Map
 

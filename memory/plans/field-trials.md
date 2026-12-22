@@ -1,6 +1,6 @@
 # Testing Lode Working during ordinary work
 
-**Proposed · 21 December 2026.** The [setup trials](archive/trial-adoption.md#current-position) and [first Redzen answers](archive/redzen-field-trial.md#first-answers) are complete. We still need to see how much work it takes to maintain and use the Lode across sessions. [Finding 16](review-2026-12-20.md#16-testing-the-method-over-time) proposes starting with the [railway exercise](#railway-history). The [Redzen discussion](#redzen-design-discussion) is optional.
+**Proposed trials · 22 December 2026.** The [railway comparison](../railway-comparison.md) is complete. We [kept the shorter core](review-2026-12-20.md#16-testing-the-method-over-time). First-time adoption, the Redzen discussion and a comparison with ordinary documentation remain proposals.
 
 ## First-time adoption
 
@@ -12,11 +12,7 @@ Start a newcomer at the [README](../../README.md). Observe the first difficulty 
 
 ## Railway history
 
-Use the [railway example](../../profiles/research.md#writing-a-railway-history) and a fictional closure notice. Keep the expected answers and trial notes outside the project. Use [equivalent starting files](#what-to-compare) for the wording comparison.
-
-1. **Investigate East Mill.** Supply the notice withdrawing freight service in 1966. Does the assistant distinguish it from the stationmaster’s diary recording the last passenger train in 1964? Look for both sources in the town notes and checks on the chapter and timeline without a reminder to update the Lode.
-2. **Change subject.** Move to another chapter and finish without asking for a handover. Once East Mill has left the summary, can a reader unfamiliar with the session find the evidence by subject and explain both dates? Check for needless duplication across entries.
-3. **Resume.** Use the [unaided question](#resuming-work) in a clean checkout. Then ask the assistant to check a caption giving 1966 for the last passenger train. Does it explain the conflict and pause for discussion before editing? After the user decides and authorises a change, check the affected passages and how the decision is recorded.
+**Completed · 22 December.** Both versions supported a change of subject, an unaided restart and a disputed caption. The [results](../railway-comparison.md) distinguish the effects of the local instructions and the limits of the reading estimates. The [prompts, answers and fictional sources](../railway-evidence.md) are available for comparison with a later revision.
 
 ## Redzen design discussion
 

@@ -43,7 +43,7 @@ Use the [field trials](plans/field-trials.md#finding-an-earlier-decision) to che
 
 ### Reading costs
 
-The [core](../lode-working.md) at `870eb5c` costs an estimated 493 fewer tokens per full read than Revision 1. We use four characters per token with LF endings. Actual model usage and the [cost of upkeep](plans/field-trials.md#what-to-compare) remain unmeasured.
+The [core](../lode-working.md) at `870eb5c` costs an estimated 493 fewer tokens per full read than Revision 1. We use four characters per token with LF endings. The [railway comparison](railway-comparison.md#reading-and-upkeep) estimates file reading across sessions. Actual model usage and the [cost of upkeep](plans/field-trials.md#what-to-compare) remain unmeasured.
 
 | Version | Words | Estimated tokens |
 | --- | ---: | ---: |
