@@ -1,6 +1,6 @@
 # Early repository and method reviews · December 2026
 
-**Archived.** The 17 December method review superseded the 8 December proposals. The six decisions below were in place at `4a06c18` on 19 December. See the [20 December review](../review-2026-12-20.md) for subsequent changes and [field trials](../field-trials.md) for outstanding exercises.
+**Archived.** The 17 December method review superseded the 8 December proposals. The six decisions below were in place at `4a06c18` on 19 December. See the [20 December review](review-2026-12-20.md) for subsequent changes and [field trials](../field-trials.md) for outstanding exercises.
 
 ## Proposed changes
 

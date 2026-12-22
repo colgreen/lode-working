@@ -4,9 +4,7 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 
 ## Plans
 
-- **Current focus.** [Finding 18](plans/review-2026-12-20.md#18-recording-project-strategy) is the last open question in the repository review. Should the core explicitly ask assistants to record agreed long-term objectives?
-- **Trial result.** We kept the shorter core after the [railway comparison](railway-comparison.md). Both versions preserved the evidence and the author’s decision across sessions. The cost of longer-term upkeep remains open.
-- **Publication.** [Revision 1](../CHANGELOG.md) is on `main` ([tag](https://github.com/colgreen/lode-working/tree/revision-1) at `00daecb`, 19 December 2026). The shorter core under review on `review-20261220` still carries that number. Advance it before merging.
+- **Publication.** We resolved all 23 review findings on `review-20261220`. The working copy still carries [Revision 1](../CHANGELOG.md), published on `main` at [`00daecb`](https://github.com/colgreen/lode-working/tree/revision-1) on 19 December 2026. Before merging, advance the revision, update the changelog and run the [pre-publication checks](verification.md#before-publishing-a-revision).
 - **Proposed trials.** [First-time adoption](plans/field-trials.md#first-time-adoption) remains untested. The [Redzen discussion](plans/field-trials.md#redzen-design-discussion) depends on Colin choosing to explore a library split.
 
 ## Map
@@ -15,6 +13,7 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 - [Design decisions](design-decisions.md) explain [why we share one core](design-decisions.md#why-one-core), [when to pause](design-decisions.md#when-does-a-discrepancy-require-a-pause) and [why handover details stay with the work](design-decisions.md#why-keep-handover-details-with-the-work).
 - [Setup](../setup.md) covers adoption. The [setup review](plans/archive/setup-review-2026-12-22.md) records the scenarios and decisions behind the guide. The [billing service](../profiles/software.md#maintaining-an-energy-billing-service) and [railway history](../profiles/research.md#writing-a-railway-history) show the method in use.
 - See [routine checks](verification.md#routine-checks) for edits, [publishing a revision](verification.md#publishing-a-revision) for releases and [evidence](verification.md#evidence) for setup tests and trial results.
+- The [20 December review](plans/archive/review-2026-12-20.md) explains why we kept the shorter core and [named objectives alongside decisions](plans/archive/review-2026-12-20.md#18-recording-project-strategy). In the [railway comparison](railway-comparison.md) both versions preserved the evidence and the author’s decision across sessions. Longer-term upkeep remains unmeasured.
 - **Background.** The [early reviews](plans/archive/repository-review-plan.md) explain rejected proposals. The [adoption record](plans/archive/trial-adoption.md#current-position) explains which Lodes cartpole-physics, piook and Redzen kept locally. The [Redzen comparison](plans/archive/redzen-field-trial.md#fresh-session-comparison) links to both original answers.
 
 ## Terminology

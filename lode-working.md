@@ -62,7 +62,7 @@ Complex topics may need an overview linking the parts and showing how they inter
 
 - Explain what applies, where and why. Include constraints, important exceptions and relevant software contracts and invariants.
 - Link to sources and existing explanations. Identify uncertainties and how to resolve them. Consider keeping promising leads as open questions.
-- Record decisions and reasons as soon as they’re settled. Distinguish planned from completed work. Preserve dated records and sources when chronology matters.
+- Record objectives, decisions and their reasons as soon as they’re settled. Distinguish planned from completed work. Preserve dated records and sources when chronology matters.
 
 Use Markdown by default. When other formats aid understanding, upkeep or queries, link to them from Markdown and explain their contents and use. Add examples or diagrams where helpful. Keep diagrams simple and prefer Mermaid for diagrams you maintain.
 

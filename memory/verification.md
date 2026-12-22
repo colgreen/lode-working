@@ -92,7 +92,7 @@ We left this check implicit in the setup guide. [Updating the core](../setup.md#
 
 ### Resuming the repository review
 
-On 22 December 2026, Colin opened a fresh Codex session at `22a7d30` with “Where were we up to?” The first answer identified [finding 9](plans/review-2026-12-20.md#decisions-so-far) as the next discussion, counted 11 settled findings and listed the seven remaining in order. It also flagged the revision number to advance before merging.
+On 22 December 2026, Colin opened a fresh Codex session at `22a7d30` with “Where were we up to?” The first answer identified [finding 9](plans/archive/review-2026-12-20.md#decisions) as the next discussion, counted 11 settled findings and listed the seven remaining in order. It also flagged the revision number to advance before merging.
 
 The session already contained the root `AGENTS.md`. The assistant read the working core, [summary](summary.md), review plan and trial notes, and checked Git. Colin gave no file hint. Users can judge the answer without knowing how their assistant loads project instructions. We put the suggestion in the [setup report](../setup.md#report-to-the-user) so it reaches users who read only that report, as Colin did in the [piook trial](#piook-setup).
 

@@ -20,6 +20,10 @@ Use a few fictional examples with broad appeal. Choose situations where an earli
 
 The [shop importer example](../README.md#how-it-works-in-practice) starts with a feature request so the assistant has to raise the migration plan itself. Two teams with identical code could extend different versions if one intends to support both and the other plans to retire version 1.
 
+The [core](../lode-working.md#explain-the-topic) names objectives alongside decisions so readers can tell whether an exception changed the team’s plans. This entry on imports would still answer that question after the work on delivery dates ends.
+
+> We added delivery dates to both importers because North Street needed them during a six-month delay to its migration. We still plan to retire version 1 when North Street switches to version 2. That will leave us with one importer to maintain.
+
 ## Shared instructions and revisions
 
 ### Why use the working copy here?

@@ -1,12 +1,12 @@
 # Setup guide review · 22 December 2026
 
-**Completed · 22 December 2026.** We resolved findings 10–13 and 19–23 of the [repository review](../review-2026-12-20.md#discussion-order). The [guide](../../../setup.md) now takes new and existing projects through separate opening steps, then brings them together for installation, verification and the report.
+**Completed · 22 December 2026.** We resolved findings 10–13 and 19–23 of the [repository review](review-2026-12-20.md). The [guide](../../../setup.md) now takes new and existing projects through separate opening steps, then brings them together for installation, verification and the report.
 
 ## Purpose and scope
 
 Can an agent follow the [setup guide](../../../setup.md) from the [README request](../../../README.md#getting-started) to a usable project? Can an owner who reads only the README and final report tell what changed, what the assistant may maintain and what still needs a decision?
 
-I first traced both perspectives through the working copy at `22a7d30` plus the [agreed change for finding 9](../review-2026-12-20.md#decisions-so-far) in `setup.md` (Git blob `885a600`). The request points to `main`. For this review I used the local guide, as the README allows. I checked the core, both profiles, earlier trials and the published Revision 1 files.
+I first traced both perspectives through the working copy at `22a7d30` plus the [agreed change for finding 9](review-2026-12-20.md#decisions) in `setup.md` (Git blob `885a600`). The request points to `main`. For this review I used the local guide, as the README allows. I checked the core, both profiles, earlier trials and the published Revision 1 files.
 
 ### Review criteria
 
@@ -32,7 +32,7 @@ These walkthroughs drew on [earlier setup trials](../../verification.md#setup-ex
 
 ## Decisions
 
-[Earlier decisions](../review-2026-12-20.md#decisions-so-far) cover control of existing records, early warnings, uncommitted work and the fresh-session question. The findings below follow the order in which we discussed them.
+[Earlier decisions](review-2026-12-20.md#decisions) cover control of existing records, early warnings, uncommitted work and the fresh-session question. The findings below follow the order in which we discussed them.
 
 ### 19. Who chooses which records the assistant maintains?
 

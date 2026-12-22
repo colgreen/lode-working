@@ -2,7 +2,7 @@
 
 **Result.** Both versions supported the same decisions in this exercise. The candidate reduced the initial reading by 14% across the core, local instructions and summary. I recommend keeping it for the next revision. We have one run per version and no measure of total effort.
 
-[Prompts, first replies and starting files](railway-evidence.md) · [Review question](plans/review-2026-12-20.md#16-testing-the-method-over-time)
+[Prompts, first replies and starting files](railway-evidence.md) · [Review decision](plans/archive/review-2026-12-20.md#16-testing-the-method-over-time)
 
 ## What happened
 

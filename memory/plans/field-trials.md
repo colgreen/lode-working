@@ -1,6 +1,6 @@
 # Testing Lode Working during ordinary work
 
-**Proposed trials · 22 December 2026.** The [railway comparison](../railway-comparison.md) is complete. We [kept the shorter core](review-2026-12-20.md#16-testing-the-method-over-time). First-time adoption, the Redzen discussion and a comparison with ordinary documentation remain proposals.
+**Proposed trials · 22 December 2026.** The [railway comparison](../railway-comparison.md) is complete. We [kept the shorter core](archive/review-2026-12-20.md#16-testing-the-method-over-time). First-time adoption, the Redzen discussion and a comparison with ordinary documentation remain proposals.
 
 ## First-time adoption
 
