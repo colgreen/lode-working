@@ -1,8 +1,8 @@
 # Setup guide review · 22 December 2026
 
-**In discussion.** Resume at [finding 11](#11-the-cost-of-initial-investigation). How much investigation is enough during setup?
+**In discussion.** Resume at [finding 12](#12-sharing-the-result). How can the owner tell whether a colleague can use the Lode from a fresh checkout?
 
-This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. Findings [19](#19-who-chooses-which-records-the-assistant-maintains) and [10](#10-choosing-a-setup-route) are settled. Seven questions remain.
+This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Decisions so far](#decisions-and-next-steps) cover findings 19, 10 and 11. Six questions remain.
 
 ## Purpose and scope
 
@@ -22,7 +22,6 @@ I traced both perspectives through the working copy at `22a7d30` plus the [agree
 
 | Priority | Decision |
 | --- | --- |
-| Medium | [11. How much investigation is enough?](#11-the-cost-of-initial-investigation) |
 | Medium | [12. What can a colleague check out?](#12-sharing-the-result) |
 | Medium | [20. Who should run the remaining handover checks?](#20-who-checks-the-handover) |
 | Medium | [21. Which links need checking after an update?](#21-links-into-the-installed-core) |
@@ -43,12 +42,6 @@ These are walkthroughs of the instructions. The findings distinguish [earlier se
 | Interrupted setup with both shared files but no summary | Matching files settle the copy check while the project still lacks a working entry point. |
 | Working installation with local rules and a link to an older core heading | Can the agent update the pair, preserve the rules and identify what will break? |
 | Work in progress, with only some new files selected for commit | The owner and a colleague may get different answers to the same handover question. |
-
-## 11. The cost of initial investigation
-
-[Build the initial Lode](../../setup.md#build-the-initial-lode) asks for broad reading before giving advice about depth. [Redzen](archive/redzen-field-trial.md#second-setup) grew from about 2,600 to 4,800 words outside plans across two useful setups. The second found additional risks but said little about the limits of its investigation. A substantial [second cartpole investigation](../verification.md#cartpole-physics-setup) still missed reasoning found in the first. Length alone tells us little about coverage.
-
-**Recommendation.** Give the depth guidance before exploration. Once a reader can explain the main parts and check an important claim, concentrate on costly mistakes and significant gaps. Reuse good explanations and offer a narrower scope when much work remains. Summarise sampling and omissions in the report and keep material limits beside the claims. Can a reader tell what the investigation added and what remains unchecked?
 
 ## 12. Sharing the result
 
@@ -103,3 +96,7 @@ At the start of the review the guide had about 1,826 words including examples. [
 ### 10. Choosing a setup route
 
 **Implemented · 22 December.** [Getting started](../../README.md#getting-started) now tells users to open their project folder. The assistant can initialise Git for both [new](../../setup.md#new-project) and [existing](../../setup.md#existing-project) projects. The [work already present](../design-decisions.md#why-git-and-markdown) determines which route applies. We kept the guidance brief and left unusual cases such as interrupted installations to the assistant’s judgement.
+
+### 11. The cost of initial investigation
+
+**Implemented · 22 December.** [What to expect](../../README.md#what-to-expect) explains the choice. After a [preliminary look](../../setup.md#existing-project), the assistant recommends an approach and agrees the scope with the owner unless already specified. A brief overview can support a [proposed plan](../../setup.md#finish-setup) for later sessions. The [trials](../design-decisions.md#why-investigate-during-setup-and-stop-at-a-report) gave us no basis for prescribing a fixed depth. The report identifies important gaps.

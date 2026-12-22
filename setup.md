@@ -43,7 +43,9 @@ The [railway history](profiles/research.md#writing-a-railway-history) shows how 
 
 ## Existing project
 
-Find where the project already keeps decisions, plans and source material. Preserve existing instructions and links.
+Take a preliminary look at the project. Find where it keeps decisions, plans and source material. Preserve existing instructions and links.
+
+Unless the user has already specified the scope, recommend an approach and agree with them how much to investigate during setup. Consider a brief overview and a [plan](lode-working.md#working-with-plans) for more detailed work over later sessions.
 
 If the project has existing documentation, discuss with the user where to keep it, which records you should maintain as part of the Lode and how existing update and review procedures apply. Explain how you can [revise, move or remove Lode material](lode-working.md#authority-within-the-lode) and [when you archive or delete closed plans](lode-working.md#close-plans).
 
@@ -67,13 +69,13 @@ Then [build the initial Lode](#build-the-initial-lode), even when no further wor
 
 ## Build the initial Lode
 
-For an existing project, give people and agents enough context to understand the work and check important findings.
+Adapt the following steps to the agreed scope. Even a brief overview should show readers where to find the main parts of the work, how to check important findings and what remains unexplored.
 
-1. **Explore the project.** Survey the main areas of work. Read the available documentation and examine representative examples of the work itself. For software, trace a feature through its implementation and any tests. For research, trace a conclusion back to its sources.
-2. **Explain how it fits together.** Summarise the project’s purpose and current state. For each main area, explain its role, how it relates to the others and where to find the details. Define important terms. Link to good existing explanations. Add focused entries where understanding a subject requires piecing together several sources.
+1. **Explore the project.** Survey the main areas of work. Read relevant documentation and examine a representative sample of the work itself. For software, you might trace a feature through its implementation and any tests. For research, you might trace a conclusion back to its sources.
+2. **Explain how it fits together.** Summarise the project’s purpose and current state. For each area you cover, explain its role, how it relates to the others and where to find the details. Define important terms. Link to good existing explanations. Add focused entries where understanding a subject requires piecing together several sources.
 3. **Record what you learn.** Capture key findings, constraints and decisions with their supporting evidence. Distinguish established reasons from inferences. Identify important gaps and [record conflicting accounts](lode-working.md#discuss-discrepancies-before-acting) alongside the subject. Include work in progress and agreed next steps where they exist.
 
-Use judgement about depth. On a large project, give readers a reliable overview, then concentrate on the areas where mistakes or rediscovery would be costly. Ask the user about gaps that affect setup.
+Focus deeper investigation on areas where mistakes or rediscovery would be costly. Ask the user about gaps that affect setup.
 
 Flag urgent findings as soon as you discover them and explain the consequences. Continue with the parts of setup that need no decision. For example, conflicting instructions about where to keep the summary may require clarification before you move it. Disagreements about the project’s behaviour can remain open.
 
@@ -113,7 +115,7 @@ Check that someone with a clean checkout can resume the work and find the eviden
 
 Link to the project summary from the README and explain what readers will find there. Check the link wherever the README appears. If a package includes the README without the Lode, link to the summary in the source repository or give its path in plain text.
 
-For an existing project, record the findings in the wider Lode first so readers can find and understand them even if they skip every proposal. If the findings are significant or complex, you may [draft a plan](lode-working.md#working-with-plans) without asking. Link to the findings, highlight any serious risk and explain any suggested priorities. Mark each draft **Proposed** in both the plan and the summary.
+For an existing project, record the findings in the wider Lode first so readers can find and understand them even if they skip every proposal. If further investigation would help or the findings are significant or complex, you may [draft a plan](lode-working.md#working-with-plans) without asking. Link to the findings, highlight any serious risk and explain any suggested priorities. Mark each draft **Proposed** in both the plan and the summary.
 
 Compare the copied files with their originals, disregarding only differences between LF and CRLF line endings. Using only the target project, follow the links from `AGENTS.md` to the core and summary, then to the findings and any plans.
 
@@ -121,7 +123,7 @@ Check that `AGENTS.md`, the README, the local core, its licence, the Lode and an
 
 Assume the user may read only the final report. **Lead with any serious risks**, even if you flagged them earlier. Explain what could go wrong and under what conditions. Include any immediate precautions the evidence supports. If adding a [warning](lode-working.md#keep-the-lode-current-as-you-work) to existing instructions needs the user’s agreement, recommend where to put it and leave the instructions unchanged.
 
-Keep the report brief. Summarise what you covered, explain why the main findings matter and link to the evidence and any proposed plans. Say what changed, what you staged or committed, what you verified and what remains uncertain.
+Keep the report brief. Summarise what you covered and any important gaps. Explain why the main findings matter and link to the evidence and any proposed plans. Say what changed, what you staged or committed, what you verified and what remains uncertain.
 
 If work is underway, suggest in the report that the user start a fresh session and ask “Where were we up to?” They can then check that the assistant understands what’s been decided, what remains outstanding and which steps still need discussion.
 

@@ -62,6 +62,10 @@ The user does. Personal financial records may be the whole purpose of a private 
 
 [An initial investigation](../setup.md#build-the-initial-lode) can make years of work understandable even when no further changes are planned. A new project can start with what little is known.
 
+The [second Redzen setup](plans/archive/redzen-field-trial.md#second-setup) uncovered additional risks. The [second cartpole investigation](verification.md#cartpole-physics-setup) recovered design reasons but missed one found in the first. These trials show why investigation can be valuable, but they tell us little about how much to do in one session.
+
+The assistant takes a quick look and [agrees the scope](../setup.md#existing-project) with the owner unless they have already specified it. A small project may fit in one session. A large project can start with an overview and a [proposed plan](../setup.md#finish-setup) for deeper work. Later sessions can use the Lode to track progress and preserve findings as they go.
+
 The [first Redzen setup](plans/archive/redzen-field-trial.md#first-setup) exposed problems that could each require a decision. Users can adopt the method and [decide separately what to pursue](../setup.md#finish-setup). Findings need to stand on their own if every proposal is discarded.
 
 ## Organising project knowledge

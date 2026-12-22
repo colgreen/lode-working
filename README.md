@@ -65,7 +65,7 @@ If you have existing documentation, you decide where to keep it and which record
 
 The assistant creates or updates a short summary of your project, including its purpose and any known constraints.
 
-For an existing project, it also investigates how the project works, documents its findings and identifies gaps in understanding.
+For an existing project, agree with your assistant how much investigation to undertake during setup. On a large project, you might prefer a brief initial overview and a plan for a more detailed investigation over subsequent sessions.
 
 The assistant copies the Lode Working instructions and their licence into your project. It creates or updates `AGENTS.md` so your assistant can find the instructions and project summary in future sessions. It also adds a link to the summary in your project’s README.
 
