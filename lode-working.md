@@ -140,6 +140,8 @@ Include rarely visited topics. Review large Lodes in sections. Check what still 
 
 Keep enough context in the plan to resume after an interruption. Without a plan, record the current position and any agreed next step in the summary. Retain blockers, hypotheses and rejected approaches while useful.
 
+Where it matters, make clear what the user has authorised and what still needs their agreement.
+
 Before finishing, check that the summary leads to the right starting point. After major changes, check that the map still leads to earlier knowledge.
 
 ### Handovers
