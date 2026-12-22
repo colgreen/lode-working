@@ -70,21 +70,24 @@ The [core](../lode-working.md) at `870eb5c` costs an estimated 493 fewer tokens 
 
 #### Startup reads in Codex
 
-On 22 December 2026 all 27 fresh Codex sessions received the complete project `AGENTS.md` automatically, read the core and fetched `AGENTS.md` once more. The timing varied.
+On 22 December 2026 we compared four openings in 36 fresh Codex sessions. Each session log contained the full `AGENTS.md` in the initial context and again in the output of one explicit file read. The table shows when that read occurred. The last two versions produced identical patterns.
 
 | Opening under “Start with the Lode” | With first summary read | With plan | After plan |
 | --- | ---: | ---: | ---: |
 | Original at `e710c10` | 9 | 0 | 0 |
 | Added “Use any complete, current copies already in context.” | 1 | 3 | 5 |
 | Replaced the first sentence with “Start each session by reading the summary named in `AGENTS.md`.” | 0 | 6 | 3 |
+| Removed both references to `AGENTS.md` from the shorter opening at `6bcbd7e` | 0 | 6 | 3 |
 
-We compared the first two versions in pairs, then tested the shorter opening separately. For each version we asked “Where were we up to with invoice reprints, and when should we update the billing guide?” six times and “Where were we up to?” three times. With the shorter opening, all six billing runs fetched `AGENTS.md` with the plan. The other three fetched it while checking project files.
+We compared the first two versions in pairs, then tested the other two separately. For each version we asked “Where were we up to with invoice reprints, and when should we update the billing guide?” six times and “Where were we up to?” three times. With both later versions, Codex fetched `AGENTS.md` with the plan for the first question and while checking other files for the second.
 
-All 18 billing answers said to wait for the tests to pass. All 27 distinguished the agreed fix for new invoices from the open proposal for older ones. Run 16 attributed the guide update to the plan instead of `AGENTS.md`. Run 25 questioned whether the agreed fix was necessary because the test invoice already held the original charge.
+All 24 answers about the guide said to wait for the tests to pass. All 36 distinguished the agreed fix for new invoices from the open proposal for older ones. Run 16 attributed the guide update to the plan instead of `AGENTS.md`. Run 25 questioned whether the agreed fix was necessary because the test invoice already held the original charge.
 
 Each read-only session used a separate Git project with the three [billing snippets](../profiles/software.md#maintaining-an-energy-billing-service), core and licence from `e710c10`, plus six supporting files. Only the opening varied. We checked the initial context, tool outputs and file contents. The project files stayed unchanged.
 
-The [trial data](startup-trial.jsonl) starts with the setup, prompts and supporting files. Each subsequent line records one session’s first reply, shell command numbers for each read, elapsed seconds and token counts. Cached input is included in total input. Git ownership warnings, misread pound signs and attempts to run tests without pytest affected the work. Total usage cannot isolate the cost of rereading. We tested one model and project, with preloaded instructions throughout.
+In a separate check (run 37), we used the [alternative layout](../setup.md#what-to-customise) and the core without the filename. Codex found the handbook’s next task in `docs/handover.md` and recommended keeping a new spelling rule in `AGENTS.md`.
+
+The [trial data](startup-trial.jsonl) starts with the setup, prompts and supporting files. Each subsequent line records one session’s first reply, shell command numbers for each read, elapsed seconds and token counts. Cached input is included in total input. Git ownership warnings, misread pound signs and attempts to run tests without pytest affected the work. Total usage cannot isolate the cost of rereading. We tested one model with preloaded instructions throughout.
 
 #### Maintainer sessions
 

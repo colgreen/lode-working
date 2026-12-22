@@ -14,7 +14,7 @@ The [README request](../../README.md#getting-started) names `main`. Local `main`
 
 ## 11. Recurring reading cost
 
-**Implemented · 22 December 2026.** The [project instructions](../../setup.md#what-to-customise) already direct agents to the core. The [core](../../lode-working.md#start-with-the-lode) now points straight to the named summary. This removes a circular instruction. All [27 Codex sessions](../verification.md#startup-reads-in-codex) reread the preloaded `AGENTS.md`. The nine using the shorter opening did so after reading the summary.
+**Implemented and closed · 22 December 2026.** We removed the circular reading instruction and both references to `AGENTS.md` from the [core](../../lode-working.md#start-with-the-lode). [Setup](../../setup.md#what-to-customise) already specifies where to put local rules and links to the core and summary. We kept the change for clarity. None of the [four versions tested](../verification.md#startup-reads-in-codex) prevented an explicit read of the preloaded file.
 
 The estimates below count each file once at `1f47ccf`, using LF endings and [four characters per token](../verification.md#reading-costs). They exclude rereads, tool overhead and caching.
 

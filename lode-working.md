@@ -8,7 +8,7 @@ The **Lode** is the project’s persistent memory. People and agents can consult
 
 ## Start with the Lode
 
-Start each session by reading the summary named in `AGENTS.md`. Local rules take precedence. By default, put project-specific rules and exceptions in `AGENTS.md` and leave `lode-working.md` unchanged.
+Start each session by reading the project summary. Local rules take precedence. By default, keep project-specific rules and exceptions in the project’s own instructions and leave `lode-working.md` unchanged.
 
 Consult the Lode before investigating a topic. Use the map to find relevant entries and read the sections and definitions you need. Consult plans where relevant to the user’s request. Read further as needed to check dependencies or evidence.
 
