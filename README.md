@@ -38,7 +38,9 @@ The assistant finds the following entry in the Lode.
 
 **You** — “Yes, unfortunately their migration has been postponed by six months. We’ll need to support delivery dates in both versions.”
 
-The assistant implements the change and updates the Lode to explain the exception. A future assistant can see why version 1 gained a new feature and that the plan to retire it still stands.
+The assistant updates both importers and the Lode.
+
+> North Street’s six-month delay meant both versions needed delivery dates. We still plan to retire version 1 when North Street switches.
 
 You have the final say and can correct the assistant’s account. The aim is for you to retain enough understanding of the work to question assumptions, explain your decisions and take responsibility for the result. We call this **cognitive ownership**.
 
