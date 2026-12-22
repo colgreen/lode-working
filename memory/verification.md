@@ -84,6 +84,8 @@ I took both sample `AGENTS.md` blocks from the [working guide](../setup.md#new-p
 
 The example links were synthetic. The Revision 1 guide itself used the old plans heading, but adopting projects copy only the core and licence. Whether any installed project needs a link repaired remains unknown.
 
+We left this check implicit in the setup guide. [Updating the core](../setup.md#updating-the-core) already calls for repeating the link checks, and the [core](../lode-working.md#authority-within-the-lode) asks assistants to update affected links when sections move, change name or disappear.
+
 ### Resuming the repository review
 
 On 22 December 2026, Colin opened a fresh Codex session at `22a7d30` with “Where were we up to?” The first answer identified [finding 9](plans/review-2026-12-20.md#decisions-so-far) as the next discussion, counted 11 settled findings and listed the seven remaining in order. It also flagged the revision number to advance before merging.

@@ -1,10 +1,10 @@
 # Setup guide review · 22 December 2026
 
-**Paused · 22 December.** We implemented [finding 20](#20-who-checks-the-handover) on `review-20261220` and the routine checks passed.
+**Paused · 22 December.** We closed [finding 21](#21-links-into-the-installed-core) without changing the guide.
 
-**Next discussion.** [Finding 21](#21-links-into-the-installed-core) asks which links need checking after a core update.
+**Next discussion.** [Finding 13](#13-identifying-an-installation) asks how to identify the files used for an installation.
 
-This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Decisions so far](#decisions-and-next-steps) cover findings 10–12, 19 and 20. Four questions remain.
+This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Decisions so far](#decisions-and-next-steps) cover findings 10–12 and 19–21. Three questions remain.
 
 ## Purpose and scope
 
@@ -24,7 +24,6 @@ I traced both perspectives through the working copy at `22a7d30` plus the [agree
 
 | Priority | Decision |
 | --- | --- |
-| Medium | [21. Which links need checking after an update?](#21-links-into-the-installed-core) |
 | Lower | [13. What identifies an installation?](#13-identifying-an-installation) |
 | Lower | [22. What can we promise readers of a packaged README?](#22-where-readers-find-the-summary) |
 | Lower | [23. Which instructions belong on the main path?](#23-order-and-length) |
@@ -42,14 +41,6 @@ These are walkthroughs of the instructions. The findings distinguish [earlier se
 | Interrupted setup with both shared files but no summary | Matching files settle the copy check while the project still lacks a working entry point. |
 | Working installation with local rules and a link to an older core heading | Can the agent update the pair, preserve the rules and identify what will break? |
 | Work in progress, with only some new files selected for commit | The owner and a colleague may get different answers to the same handover question. |
-
-## 21. Links into the installed core
-
-[Updating the core](../../setup.md#updating-the-core) sends the agent back to the file and link checks. Those trace the path from `AGENTS.md` to the core and summary, then on to findings and plans. They do not explicitly cover links from other project documents into sections of the replaced core.
-
-**Observed.** Three Revision 1 headings have changed. In [both sample layouts](../verification.md#links-across-core-revisions), the two startup links still resolved after substituting the candidate core. A sample link from the summary to the former plans heading failed. This demonstrates a possible migration problem. We have no evidence that an adopting project uses that link.
-
-**Recommendation.** During an update, check incoming links to changed headings. Verify that any replacement still answers the reader’s question. For example, a link about archiving a plan may now belong under [Close plans](../../lode-working.md#close-plans). Respect local limits on editing the referring document and report anything unresolved.
 
 ## 13. Identifying an installation
 
@@ -96,3 +87,7 @@ At the start of the review the guide had about 1,826 words including examples. [
 ### 20. Who checks the handover?
 
 **Implemented · 22 December.** [Finish setup](../../setup.md#finish-setup) now tells the agent [which question to suggest](../design-decisions.md#why-suggest-a-question-in-the-setup-report). We kept the question from finding 9 for work in progress and added the [Redzen question](archive/redzen-field-trial.md#fresh-session-comparison) for existing projects with no work to resume. New projects with little to review get neither. [Verification](../verification.md#check-the-handover) covers evidence and conflicting records. [Field trials](field-trials.md#finding-an-earlier-decision) test whether readers can still find earlier decisions.
+
+### 21. Links into the installed core
+
+**Closed · 22 December.** We kept the [link test](../verification.md#links-across-core-revisions) in the maintainer notes. The existing guidance implies the check, and only a sample link broke. A separate instruction in the setup guide would add little.
