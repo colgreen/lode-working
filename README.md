@@ -59,7 +59,7 @@ For offline setup or a specific revision, replace the URL with the path to [setu
 
 If you’re starting from scratch, describe what you want to achieve. Explain any objectives, constraints or decisions the assistant might otherwise be unaware of. Point it to relevant material in other repositories where appropriate.
 
-If you have existing documentation, you decide which records the assistant may maintain as part of the Lode. The assistant can reorganise and remove Lode material, including deleting completed plans. You can specify exceptions during setup.
+If you have existing documentation, you decide where to keep it and which records, if any, the assistant may maintain as part of the Lode. Tell the assistant how you handle updates and reviews. The assistant can reorganise and remove Lode material, including deleting completed plans. You can specify exceptions during setup.
 
 ### What to expect
 

@@ -50,7 +50,9 @@ In the cartpole-physics trial, `lode-working.LICENSE` was the only licence file 
 
 ### Who chooses what the assistant maintains?
 
-Users weigh [benefit against upkeep](../README.md#would-lode-working-help-your-project) and decide which records belong in the Lode. A completed plan may be a team’s record of approval. We flag possible deletions in [Getting started](../README.md#getting-started) and explain the defaults [before reusing records](../setup.md#existing-repository). Local exceptions protect records such as signed plans without imposing an approval step on every project.
+The project owner decides where to keep existing documentation and which records the assistant may maintain as part of the Lode. A team can use [`docs/handover.md` as its summary](../setup.md#existing-repository) while keeping signed plans alongside it as evidence of approval. An assistant that assumes it maintains the whole folder could [delete a signed plan](../lode-working.md#close-plans) when the work ends.
+
+[Getting started](../README.md#getting-started) asks owners to explain their update and review procedures. [Setup](../setup.md#existing-repository) asks the assistant to discuss the choices and record the agreement in `AGENTS.md`. Existing responsibilities still apply. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the assistant must document a change to a billing rule once the tests pass. That duty gives it no general authority to reorganise the billing guide.
 
 ### Who decides what sensitive information to keep?
 

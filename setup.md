@@ -43,7 +43,9 @@ The [railway history](profiles/research.md#writing-a-railway-history) shows how 
 
 Find where the project already keeps decisions, plans and source material. Preserve existing instructions and links.
 
-Before incorporating existing records, briefly explain which records you propose to maintain as part of the Lode and which you’ll use only as references. Explain how you can [revise, move or remove Lode material](lode-working.md#authority-within-the-lode) and [when you archive or delete closed plans](lode-working.md#close-plans). Record any exceptions the user chooses in the project’s `AGENTS.md`.
+If the project has existing documentation, discuss with the user where to keep it, which records you should maintain as part of the Lode and how existing update and review procedures apply. Explain how you can [revise, move or remove Lode material](lode-working.md#authority-within-the-lode) and [when you archive or delete closed plans](lode-working.md#close-plans).
+
+Treat existing records as references by default. Move them or take on their upkeep only with the user’s agreement or within the scope of an explicit delegation. Record the agreed responsibilities and exceptions in the project’s `AGENTS.md`.
 
 An established handover file can serve as the summary. If there’s no equivalent, use `memory/summary.md` or a location that fits the project. Where appropriate, reuse an existing contents page, glossary or plans folder and link to it from the summary.
 

@@ -1,8 +1,8 @@
 # Setup guide review · 22 December 2026
 
-**Ready for discussion.** Start with [finding 19](#19-who-chooses-which-records-the-assistant-maintains). An assistant could treat signed records as plans it may eventually remove. The proposed safeguard is to use them as references until the owner’s choice is clear.
+**In discussion.** Resume at [finding 10](#10-choosing-a-setup-route). How should an assistant choose a setup route when the starting point is unclear?
 
-This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. Findings 19–23 are new. The walkthroughs are complete. All recommendations below are open for discussion.
+This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Finding 19](#19-who-chooses-which-records-the-assistant-maintains) is settled. Eight questions remain.
 
 ## Purpose and scope
 
@@ -22,7 +22,6 @@ I traced both perspectives through the working copy at `22a7d30` plus the [agree
 
 | Priority | Decision |
 | --- | --- |
-| High | [19. When can the assistant take over existing records?](#19-who-chooses-which-records-the-assistant-maintains) |
 | Medium | [10. Which setup route applies?](#10-choosing-a-setup-route) |
 | Medium | [11. How much investigation is enough?](#11-the-cost-of-initial-investigation) |
 | Medium | [12. What can a colleague check out?](#12-sharing-the-result) |
@@ -45,12 +44,6 @@ These are walkthroughs of the instructions. The findings distinguish [earlier se
 | Interrupted setup with both shared files but no summary | Matching files settle the copy check while the project still lacks a working entry point. |
 | Working installation with local rules and a link to an older core heading | Can the agent update the pair, preserve the rules and identify what will break? |
 | Work in progress, with only some new files selected for commit | The owner and a colleague may get different answers to the same handover question. |
-
-## 19. Who chooses which records the assistant maintains?
-
-[Getting started](../../README.md#getting-started) gives the owner the choice. [Existing repository](../../setup.md#existing-repository) requires an explanation before incorporating records and says to record exceptions. The [core](../../lode-working.md#explore-consequential-choices-before-acting) expects the user to decide or delegate consequential choices. Could an agent read the setup step alone, explain its proposal and immediately adopt a whole plans folder? A later assistant could then apply [plan closure](../../lode-working.md#close-plans) to signed records. This is a possible reading. We saw no such loss in the trials.
-
-**Recommendation.** Make the [owner’s choice](../design-decisions.md#who-chooses-what-the-assistant-maintains) explicit at the point of reuse. Honour an existing decision or delegation. Where the scope is unclear, ask which records the assistant may maintain. Use those records only as references in the meantime. Continue the investigation and write new entries. Can the owner authorise upkeep of a handover while signed plans stay outside the Lode?
 
 ## 10. Choosing a setup route
 
@@ -100,7 +93,7 @@ The [revision](../verification.md#publishing-a-revision) identifies the core and
 
 ## 23. Order and length
 
-The working guide has about 1,826 words including examples. [Finish setup](../../setup.md#finish-setup) accounts for 366 and serves several purposes. An agent following the opening links directly to a route and then to the finish can miss [customisation](../../setup.md#what-to-customise) and the checkout check under [scratch space](../../setup.md#scratch-space). An agent reading straight through meets the instruction to [copy both files](../../setup.md#what-to-copy) before the instruction to compare an existing copy. There is no recorded overwrite.
+At the start of the review the guide had about 1,826 words including examples. [Finish setup](../../setup.md#finish-setup) accounted for 366 and served several purposes. An agent following the opening links directly to a route and then to the finish can miss [customisation](../../setup.md#what-to-customise) and the checkout check under [scratch space](../../setup.md#scratch-space). An agent reading straight through meets the instruction to [copy both files](../../setup.md#what-to-copy) before the instruction to compare an existing copy. There is no recorded overwrite.
 
 **Recommendation.** Use the opening to choose a route. Make the copy table a reference and put the comparison before the first instruction to write. Group shared completion steps by what to verify, what to tell the owner and where to stop. [Build the initial Lode](../../setup.md#build-the-initial-lode) already covers recording findings, so the final check can simply ask whether readers can find them without the proposals. Keep occasional tasks such as [splitting the map](../../setup.md#from-one-file-to-several) available by link. Try following just the indicated route for an empty folder and for an existing project with local changes.
 
@@ -109,3 +102,7 @@ The working guide has about 1,826 words including examples. [Finish setup](../..
 **Agreed.** Review the guide separately from implementation. [Earlier decisions](review-2026-12-20.md#decisions-so-far) cover the owner’s control of existing records, early warnings, protection of uncommitted work and the fresh-session question.
 
 **Pending.** Discuss the [findings in order](#discussion-order) before editing guidance. Record each outcome and reason here, preserve lasting decisions in the [maintainer Lode](../summary.md#map) and verify agreed changes against the relevant scenarios. Include the two sample layouts and the [monthly report](../../setup.md#build-the-initial-lode), where setup can finish with a disagreement still open. Return to [findings 16 and 18](review-2026-12-20.md#discussion-order) after this review.
+
+### 19. Who chooses which records the assistant maintains?
+
+**Implemented · 22 December.** [Getting started](../../README.md#getting-started) makes the owner’s role explicit. [Setup](../../setup.md#existing-repository) calls for a conversation about location, upkeep and existing procedures. Existing records remain references by default. The [owner’s decision or delegation](../design-decisions.md#who-chooses-what-the-assistant-maintains) determines which records the assistant may move or maintain. This lets the owner assign responsibility for one document without handing over a whole folder.
