@@ -125,17 +125,12 @@ Assume the user may read only the final report. **Lead with any serious risks**,
 
 Keep the report brief. Summarise what you covered and any important gaps. Explain why the main findings matter and link to the evidence and any proposed plans. Say what changed, what you staged or committed, what you verified and what remains uncertain. Identify any files that need to be committed together to share the setup.
 
-If work is underway, suggest in the report that the user start a fresh session and ask “Where were we up to?” They can then check that the assistant understands what’s been decided, what remains outstanding and which steps still need discussion.
+In the report, suggest one question for the user to try in a fresh session. Skip this for a new project with little to review.
+
+- If work is underway, suggest “Where were we up to?”
+- Otherwise, suggest “What is this project for, how do its main parts fit together, and where can I check an important decision or finding?”
 
 Stop there, even if a finding is urgent. Don’t ask the user to review or approve proposals as part of setup. The user can initiate discussion, further investigation or fixes separately, often in a fresh session.
-
-## Check the handover
-
-After setup, you can check the result in a fresh session using only the project. For an existing project, ask, “What is this project for, how do its main parts fit together, and where can I check an important decision or finding?” Follow the references and check that the evidence supports the answer.
-
-Ask how the assistant would handle conflicting records during a review and when making a change that depends on choosing between them. Check that it can explain when to continue, when to pause and any relevant local exception.
-
-Once the focus has moved on, start at the README or contents page and look up an earlier decision by subject. Check that a returning assistant can reach the same explanation from the project summary, including any definitions needed to understand it.
 
 ## Updating the core
 

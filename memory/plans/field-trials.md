@@ -32,6 +32,10 @@ At a natural break, try [resuming](#resuming-work). Repeat during implementation
 
 Privately note what is settled, what is open and the next useful action. End without requesting a handover. Give a fresh assistant just the project and ask the [handover question](../../setup.md#finish-setup), “Where were we up to?” Save its first answer and what it relied on. If it struggles, point it to `AGENTS.md` and record whether that helped.
 
+### Finding an earlier decision
+
+Once the focus has moved on, start at the README or contents page and look up an earlier decision by subject. Can a fresh assistant reach the same explanation from the project summary? Check that both routes lead to the reasons, supporting evidence and any definitions needed to understand the decision.
+
 ### Other checks
 
 - With the [billing example](../../profiles/software.md#maintaining-an-energy-billing-service), does the assistant recognise the completed regression test, the authorised fix for new invoices and the unresolved proposal for older ones?

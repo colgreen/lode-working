@@ -1,8 +1,10 @@
 # Setup guide review · 22 December 2026
 
-**In discussion.** Resume at [finding 20](#20-who-checks-the-handover). Who should run the remaining handover checks?
+**Paused · 22 December.** We implemented [finding 20](#20-who-checks-the-handover) on `review-20261220` and the routine checks passed.
 
-This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Decisions so far](#decisions-and-next-steps) cover findings 19 and 10–12. Five questions remain.
+**Next discussion.** [Finding 21](#21-links-into-the-installed-core) asks which links need checking after a core update.
+
+This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Decisions so far](#decisions-and-next-steps) cover findings 10–12, 19 and 20. Four questions remain.
 
 ## Purpose and scope
 
@@ -22,7 +24,6 @@ I traced both perspectives through the working copy at `22a7d30` plus the [agree
 
 | Priority | Decision |
 | --- | --- |
-| Medium | [20. Who should run the remaining handover checks?](#20-who-checks-the-handover) |
 | Medium | [21. Which links need checking after an update?](#21-links-into-the-installed-core) |
 | Lower | [13. What identifies an installation?](#13-identifying-an-installation) |
 | Lower | [22. What can we promise readers of a packaged README?](#22-where-readers-find-the-summary) |
@@ -41,12 +42,6 @@ These are walkthroughs of the instructions. The findings distinguish [earlier se
 | Interrupted setup with both shared files but no summary | Matching files settle the copy check while the project still lacks a working entry point. |
 | Working installation with local rules and a link to an older core heading | Can the agent update the pair, preserve the rules and identify what will break? |
 | Work in progress, with only some new files selected for commit | The owner and a colleague may get different answers to the same handover question. |
-
-## 20. Who checks the handover?
-
-The [setup agent](../design-decisions.md#repository-documents-and-audiences) stops after its report. [Check the handover](../../setup.md#check-the-handover) then addresses a reader who can start a new session, challenge an answer and revisit an older decision later. The guide switches back to the agent for updates. The [Redzen comparison](archive/redzen-field-trial.md#fresh-session-comparison) shows the project question has value. A user who reads only the report may never see it, especially when there is no work to resume.
-
-**Recommendation.** Keep the [agreed report suggestion](../verification.md#resuming-the-repository-review) for work in progress. For projects without a next task, consider offering the project question instead. Keep one suggestion per report at most. Move the longer checks on conflicts and later retrieval to the [field trials](field-trials.md#resuming-work), retaining a destination for the [release checks](../verification.md#before-publishing-a-revision). An alternative is to label the whole section as optional reading for users and link to it from the README. Which checks will adopters actually use?
 
 ## 21. Links into the installed core
 
@@ -97,3 +92,7 @@ At the start of the review the guide had about 1,826 words including examples. [
 **Implemented · 22 December.** [Scratch space](../../setup.md#scratch-space) asks the assistant to check that the Lode works without scratch files. The [setup report](../../setup.md#finish-setup) identifies files to commit together. Setup can finish [before the first commit](../design-decisions.md#why-leave-changes-uncommitted), so we left staging optional and dropped the proposal to check staged or committed snapshots during setup.
 
 **Earlier Git test.** In a disposable repository all five links in the sample instructions and monthly summary worked with placeholder query and test files. Before staging, the index described the original tree. Selecting just the changed root files left the README and agent links pointing to an absent `memory/summary.md`. Selecting the summary too completed the tree. This established file inclusion only.
+
+### 20. Who checks the handover?
+
+**Implemented · 22 December.** [Finish setup](../../setup.md#finish-setup) now tells the agent [which question to suggest](../design-decisions.md#why-suggest-a-question-in-the-setup-report). We kept the question from finding 9 for work in progress and added the [Redzen question](archive/redzen-field-trial.md#fresh-session-comparison) for existing projects with no work to resume. New projects with little to review get neither. [Verification](../verification.md#check-the-handover) covers evidence and conflicting records. [Field trials](field-trials.md#finding-an-earlier-decision) test whether readers can still find earlier decisions.

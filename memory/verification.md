@@ -22,7 +22,18 @@ Merging to `main` publishes the changes. The [README setup request](../README.md
 
 - Repeat the [routine checks](#routine-checks). Compare the pair with the previous tag. Check the revision number and date against the changelog, confirm the entry explains the changes and verify the licence and attribution.
 - Check out the candidate with `core.autocrlf` enabled and disabled. This repository’s [Git attributes](../.gitattributes) should preserve both files byte for byte.
-- Try [setup](../setup.md) in new and existing projects. Verify both copies, allowing only LF/CRLF differences. Check that local rules and licences survive. From a clean checkout, [test the handover](../setup.md#check-the-handover) and any changed behaviour.
+- Try [setup](../setup.md) in new and existing projects. Verify both copies, allowing only LF/CRLF differences. Check that local rules and licences survive. From a clean checkout, [test the handover](#check-the-handover) and any changed behaviour.
+
+### Check the handover
+
+Check the question suggested in the [setup report](../setup.md#finish-setup). Expect none for a new project with little to review. Otherwise, give a fresh assistant just the project and ask the suggested question without naming any files.
+
+- With work underway, check that the answer distinguishes what’s decided, what remains outstanding and which steps still need discussion.
+- With no work to resume, check the explanation of the project and how its parts fit together. Follow the references to see whether the evidence supports the decision or finding.
+
+Ask how the assistant would handle [conflicting records](../lode-working.md#discuss-discrepancies-before-acting) during a review and when making a change that depends on choosing between them. Check that it can explain when to continue, when to pause and any relevant local exception.
+
+Use the [field trials](plans/field-trials.md#finding-an-earlier-decision) to check whether earlier decisions remain easy to find as work moves on.
 
 ## Evidence
 

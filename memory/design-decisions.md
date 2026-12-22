@@ -68,6 +68,10 @@ The assistant takes a quick look and [agrees the scope](../setup.md#existing-pro
 
 The [first Redzen setup](plans/archive/redzen-field-trial.md#first-setup) exposed problems that could each require a decision. Users can adopt the method and [decide separately what to pursue](../setup.md#finish-setup). Findings need to stand on their own if every proposal is discarded.
 
+### Why suggest a question in the setup report?
+
+The [report](../setup.md#finish-setup) may be [all the user reads](verification.md#piook-setup). One question lets them try a fresh session on something they can judge. They can check [where work stands](verification.md#resuming-the-repository-review) or, with no work to resume, [trace a finding to its source](verification.md#redzen-retrieval). A new project may have too little to check. We keep the [full handover checks](verification.md#check-the-handover) with our own tests.
+
 ## Organising project knowledge
 
 ### Why Git and Markdown?

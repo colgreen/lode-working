@@ -4,7 +4,7 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 
 ## Plans
 
-- **Current focus.** Resume the [setup guide review](plans/setup-review-2026-12-22.md#discussion-order) at [finding 20](plans/setup-review-2026-12-22.md#20-who-checks-the-handover). Who should run the remaining handover checks? Then return to [findings 16 and 18](plans/review-2026-12-20.md#discussion-order).
+- **Current focus.** We paused the [setup guide review](plans/setup-review-2026-12-22.md) after finding 20. Next, discuss [finding 21](plans/setup-review-2026-12-22.md#21-links-into-the-installed-core) on links after a core update. Return to [findings 16 and 18](plans/review-2026-12-20.md#discussion-order) once the setup review is complete.
 - **Publication.** [Revision 1](../CHANGELOG.md) is on `main` ([tag](https://github.com/colgreen/lode-working/tree/revision-1) at `00daecb`, 19 December 2026). The shorter core under review on `review-20261220` still carries that number. Advance it before merging.
 - **Proposed trials.** Decide whether to use the [railway exercise](plans/field-trials.md#railway-history) to compare upkeep and [reading costs](verification.md#reading-costs). The [Redzen discussion](plans/field-trials.md#redzen-design-discussion) depends on Colin choosing to explore a library split.
 
