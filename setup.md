@@ -6,7 +6,7 @@ If the project already uses Lode Working, go to [Updating the core](#updating-th
 
 Keep the Lode alongside the work in the project’s Git repository. Clarify the project boundaries with the user if necessary. If the project doesn’t use Git, initialise a repository in the project root. Use [scratch space](#scratch-space) only when needed.
 
-When the user identifies a related repository, check its `AGENTS.md`, README and other usual entry points for a Lode or other project knowledge. Consult relevant entries and link to useful sources. Respect limits on what you may read or change. If the audiences differ, raise concerns with the user before recording sensitive information.
+When the user identifies a related repository, check its `AGENTS.md`, README and other usual entry points for a Lode or other project knowledge. Within the scope of the investigation, consult relevant entries and link to useful sources. Respect limits on what you may read or change. If the audiences differ, raise concerns with the user before recording sensitive information.
 
 Choose the [new project](#new-project) route when starting from scratch. If there’s already work to understand, follow the [existing project](#existing-project) route, even if you’ve just initialised Git.
 
