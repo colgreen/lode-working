@@ -1,6 +1,6 @@
 # Reading costs, evidence and upkeep · 22 December 2026
 
-**For discussion.** Findings 11–13 are medium priority and 14–16 are lower priority. All are open. The [discussion order](review-2026-12-22.md#discussion-order) covers both plans. These proposals can be decided individually.
+**In discussion.** The [discussion order](review-2026-12-22.md#discussion-order) lists the remaining findings and their priorities across both plans.
 
 ## Review basis
 
@@ -14,7 +14,9 @@ The [README request](../../README.md#getting-started) names `main`. Local `main`
 
 ## 11. Recurring reading cost
 
-At the start of a session the [core](../../lode-working.md#start-with-the-lode) asks readers to consult three files even for a small question. Here is the cost before reading a plan, a separate map, evidence or the work itself.
+**Implemented · 22 December 2026.** The [project instructions](../../setup.md#what-to-customise) already direct agents to the core. The [core](../../lode-working.md#start-with-the-lode) now points straight to the named summary. This removes a circular instruction. All [27 Codex sessions](../verification.md#startup-reads-in-codex) reread the preloaded `AGENTS.md`. The nine using the shorter opening did so after reading the summary.
+
+The estimates below count each file once at `1f47ccf`, using LF endings and [four characters per token](../verification.md#reading-costs). They exclude rereads, tool overhead and caching.
 
 | Starting material | Local instructions | Core | Summary | Total characters | Approx. tokens |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -23,15 +25,7 @@ At the start of a session the [core](../../lode-working.md#start-with-the-lode) 
 | [Railway](../../profiles/research.md#writing-a-railway-history) | 492 | 10,678 | 682 | 11,852 | 2,963 |
 | Maintainers before this review | 897 | 10,678 | 3,150 | 14,725 | 3,681 |
 
-I counted each file once, including the final newline, using LF and the repository’s [four characters per token](../verification.md#reading-costs). For the examples I used the contents of the fenced blocks, with the default instructions for the report. Estimates describe text, excluding any rereads, tool output overhead or caching. They cannot establish net savings. The [railway comparison](../railway-comparison.md#reading-and-upkeep) used a slightly earlier core. The change at `9deaeb0` added 18 characters.
-
-The core accounts for 90–94% of the example startup text. Cutting their summaries in half would save little. Moving closure, periodic reviews and handovers out would save at most about 495 tokens per read before adding directions to find them. It would introduce the [discovery and update costs](../design-decisions.md#why-one-core) already identified.
-
-In this review the session supplied `AGENTS.md` and I fetched the identical text again, about 224 extra tokens by this estimate. The [second Redzen reader](archive/redzen-field-trial.md#trial-02) also reported reading its summary twice. The motive for that reread is unknown.
-
-**Recommendation.** Keep one core. Make clear that complete, current instructions already supplied in context count towards the startup reading. If further cuts are warranted, try compressing the repeated discussion and discrepancy directions in [periodic review](../../lode-working.md#review-the-lode-periodically) and the overlapping definition and checklist in [handovers](../../lode-working.md#handovers). Preserve the scope check, neglected topics and the actual handover test. Judge any cuts against what readers miss or have to rediscover.
-
-**Check.** Compare a quick question and a substantive review with and without preloaded instructions. Count repeated reads and check whether the reader still honours local exceptions, knows when to pause and leaves a usable starting point. A summary of a file or an older copy is insufficient.
+The core accounted for 90–94% of the example startup text. We kept [one core](../design-decisions.md#why-one-core). Moving plan closure, periodic reviews and handovers elsewhere would save at most about 495 tokens per read and make those rules harder to find and update.
 
 ## 12. Testing cognitive ownership
 
