@@ -78,6 +78,10 @@ The assistant takes a quick look and [agrees the scope](../setup.md#existing-pro
 
 The [first Redzen setup](plans/archive/redzen-field-trial.md#first-setup) exposed problems that could each require a decision. Users can adopt the method and [decide separately what to pursue](../setup.md#report-to-the-user). Findings need to stand on their own if every proposal is discarded.
 
+### Why rely on automatic discovery?
+
+We chose `AGENTS.md` because automatic discovery is widespread. On 22 December 2026 we checked the defaults. [Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md), [Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions) and [OpenCode](https://opencode.ai/docs/instructions/) look for it automatically. [Gemini CLI](https://geminicli.com/docs/cli/gemini-md/) defaults to `GEMINI.md`. [Claude Code](https://code.claude.com/docs/en/memory) normally gives a project’s `CLAUDE.md` precedence and skips `AGENTS.md`.
+
 ### Why suggest a question in the setup report?
 
 The [report](../setup.md#report-to-the-user) may be [all the user reads](verification.md#piook-setup). One question lets them try a fresh session on something they can judge. They can check [where work stands](verification.md#resuming-the-repository-review) or, with no work to resume, [trace a finding to its source](verification.md#redzen-retrieval). A new project may have too little to check. We keep the [full handover checks](verification.md#check-the-handover) with our own tests.
