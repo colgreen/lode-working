@@ -109,7 +109,7 @@ Split out one part at a time. For example, when the map grows long, move it to `
 
 Create [scratch space](lode-working.md#decide-what-to-keep) only when needed. If you use `tmp/` at the project root, add `/tmp/` to the root `.gitignore` so Git still sees directories named `tmp/` elsewhere in the project.
 
-Check that someone with a clean checkout can resume the work and find the evidence for a decision without access to your scratch files.
+Check that the Lode contains everything needed to resume work and verify findings without access to scratch files.
 
 ## Finish setup
 
@@ -123,7 +123,7 @@ Check that `AGENTS.md`, the README, the local core, its licence, the Lode and an
 
 Assume the user may read only the final report. **Lead with any serious risks**, even if you flagged them earlier. Explain what could go wrong and under what conditions. Include any immediate precautions the evidence supports. If adding a [warning](lode-working.md#keep-the-lode-current-as-you-work) to existing instructions needs the user’s agreement, recommend where to put it and leave the instructions unchanged.
 
-Keep the report brief. Summarise what you covered and any important gaps. Explain why the main findings matter and link to the evidence and any proposed plans. Say what changed, what you staged or committed, what you verified and what remains uncertain.
+Keep the report brief. Summarise what you covered and any important gaps. Explain why the main findings matter and link to the evidence and any proposed plans. Say what changed, what you staged or committed, what you verified and what remains uncertain. Identify any files that need to be committed together to share the setup.
 
 If work is underway, suggest in the report that the user start a fresh session and ask “Where were we up to?” They can then check that the assistant understands what’s been decided, what remains outstanding and which steps still need discussion.
 

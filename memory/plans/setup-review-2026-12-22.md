@@ -1,8 +1,8 @@
 # Setup guide review · 22 December 2026
 
-**In discussion.** Resume at [finding 12](#12-sharing-the-result). How can the owner tell whether a colleague can use the Lode from a fresh checkout?
+**In discussion.** Resume at [finding 20](#20-who-checks-the-handover). Who should run the remaining handover checks?
 
-This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Decisions so far](#decisions-and-next-steps) cover findings 19, 10 and 11. Six questions remain.
+This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Decisions so far](#decisions-and-next-steps) cover findings 19 and 10–12. Five questions remain.
 
 ## Purpose and scope
 
@@ -22,7 +22,6 @@ I traced both perspectives through the working copy at `22a7d30` plus the [agree
 
 | Priority | Decision |
 | --- | --- |
-| Medium | [12. What can a colleague check out?](#12-sharing-the-result) |
 | Medium | [20. Who should run the remaining handover checks?](#20-who-checks-the-handover) |
 | Medium | [21. Which links need checking after an update?](#21-links-into-the-installed-core) |
 | Lower | [13. What identifies an installation?](#13-identifying-an-installation) |
@@ -42,14 +41,6 @@ These are walkthroughs of the instructions. The findings distinguish [earlier se
 | Interrupted setup with both shared files but no summary | Matching files settle the copy check while the project still lacks a working entry point. |
 | Working installation with local rules and a link to an older core heading | Can the agent update the pair, preserve the rules and identify what will break? |
 | Work in progress, with only some new files selected for commit | The owner and a colleague may get different answers to the same handover question. |
-
-## 12. Sharing the result
-
-[Scratch space](../../setup.md#scratch-space) asks whether someone can resume from a clean checkout. [Finish setup](../../setup.md#finish-setup) permits untracked files and leaves committing to the user. A first setup may have no commit at all. Even a tracked summary can point to an untracked entry.
-
-**Earlier Git test.** In a disposable repository all five links in the sample instructions and monthly summary worked with placeholder query and test files. Before staging, the index described the original tree. Selecting just the changed root files left the README and agent links pointing to an absent `memory/summary.md`. Selecting the summary too completed the tree. This established file inclusion only.
-
-**Recommendation.** Keep staging optional and preserve the user’s selections. First check that the local files work without scratch material. Check the selected or committed snapshot when available. Say which was checked and identify files to review and share together. Can the owner tell whether a colleague could use that checkout today?
 
 ## 20. Who checks the handover?
 
@@ -79,7 +70,7 @@ The [revision](../verification.md#publishing-a-revision) identifies the core and
 
 ## 23. Order and length
 
-At the start of the review the guide had about 1,826 words including examples. [Finish setup](../../setup.md#finish-setup) accounted for 366 and served several purposes. An agent following the opening links directly to a route and then to the finish can miss [customisation](../../setup.md#what-to-customise) and the checkout check under [scratch space](../../setup.md#scratch-space). An agent reading straight through meets the instruction to [copy both files](../../setup.md#what-to-copy) before the instruction to compare an existing copy. There is no recorded overwrite.
+At the start of the review the guide had about 1,826 words including examples. [Finish setup](../../setup.md#finish-setup) accounted for 366 and served several purposes. An agent following the opening links directly to a route and then to the finish can miss [customisation](../../setup.md#what-to-customise) and the check for dependencies on [scratch files](../../setup.md#scratch-space). An agent reading straight through meets the instruction to [copy both files](../../setup.md#what-to-copy) before the instruction to compare an existing copy. There is no recorded overwrite.
 
 **Recommendation.** Use the opening to choose a route. Make the copy table a reference and put the comparison before the first instruction to write. Group shared completion steps by what to verify, what to tell the owner and where to stop. [Build the initial Lode](../../setup.md#build-the-initial-lode) already covers recording findings, so the final check can simply ask whether readers can find them without the proposals. Keep occasional tasks such as [splitting the map](../../setup.md#from-one-file-to-several) available by link. Try following just the indicated route for an empty folder and for an existing project with local changes.
 
@@ -100,3 +91,9 @@ At the start of the review the guide had about 1,826 words including examples. [
 ### 11. The cost of initial investigation
 
 **Implemented · 22 December.** [What to expect](../../README.md#what-to-expect) explains the choice. After a [preliminary look](../../setup.md#existing-project), the assistant recommends an approach and agrees the scope with the owner unless already specified. A brief overview can support a [proposed plan](../../setup.md#finish-setup) for later sessions. The [trials](../design-decisions.md#why-investigate-during-setup-and-stop-at-a-report) gave us no basis for prescribing a fixed depth. The report identifies important gaps.
+
+### 12. Sharing the result
+
+**Implemented · 22 December.** [Scratch space](../../setup.md#scratch-space) asks the assistant to check that the Lode works without scratch files. The [setup report](../../setup.md#finish-setup) identifies files to commit together. Setup can finish [before the first commit](../design-decisions.md#why-leave-changes-uncommitted), so we left staging optional and dropped the proposal to check staged or committed snapshots during setup.
+
+**Earlier Git test.** In a disposable repository all five links in the sample instructions and monthly summary worked with placeholder query and test files. Before staging, the index described the original tree. Selecting just the changed root files left the README and agent links pointing to an absent `memory/summary.md`. Selecting the summary too completed the tree. This established file inclusion only.

@@ -106,6 +106,8 @@ The summary reaches assistants and the README reaches people exploring a project
 
 The user can review the work before it enters project history. Staging can help without disturbing existing selections. A commit requires a request or explicit delegation.
 
+Setup may finish before the first commit. The assistant [checks that the Lode works without scratch files](../setup.md#scratch-space) and [reports which files to commit together](../setup.md#finish-setup). For example, a README link may work locally while the new summary it points to is still untracked.
+
 ### Why protect uncommitted work?
 
 Git can show a deleted file’s last committed version while hiding the loss of a newly added paragraph. The [safeguard](../lode-working.md#protect-uncommitted-work) covers edits and whole files. An assistant can undo its own changes from the current task when it can isolate them safely.
