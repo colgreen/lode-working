@@ -113,7 +113,7 @@ Check that the Lode contains everything needed to resume work and verify finding
 
 ## Finish setup
 
-Link to the project summary from the README and explain what readers will find there. Check the link wherever the README appears. If a package includes the README without the Lode, link to the summary in the source repository or give its path in plain text.
+Link to the project summary from the README and explain what readers will find there. Check that the link works wherever the README appears.
 
 For an existing project, record the findings in the wider Lode first so readers can find and understand them even if they skip every proposal. If further investigation would help or the findings are significant or complex, you may [draft a plan](lode-working.md#working-with-plans) without asking. Link to the findings, highlight any serious risk and explain any suggested priorities. Mark each draft **Proposed** in both the plan and the summary.
 

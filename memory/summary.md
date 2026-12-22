@@ -4,7 +4,7 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 
 ## Plans
 
-- **Current focus.** We closed [finding 21](plans/setup-review-2026-12-22.md#21-links-into-the-installed-core) without changing the setup guide. Resume the review with [finding 13](plans/setup-review-2026-12-22.md#13-identifying-an-installation) on identifying an installation. Return to [findings 16 and 18](plans/review-2026-12-20.md#discussion-order) once the setup review is complete.
+- **Current focus.** We closed [finding 22](plans/setup-review-2026-12-22.md#22-where-readers-find-the-summary). The last question in the setup guide review is [finding 23](plans/setup-review-2026-12-22.md#23-order-and-length) on the guide’s order and length. Then return to [findings 16 and 18](plans/review-2026-12-20.md#discussion-order).
 - **Publication.** [Revision 1](../CHANGELOG.md) is on `main` ([tag](https://github.com/colgreen/lode-working/tree/revision-1) at `00daecb`, 19 December 2026). The shorter core under review on `review-20261220` still carries that number. Advance it before merging.
 - **Proposed trials.** Decide whether to use the [railway exercise](plans/field-trials.md#railway-history) to compare upkeep and [reading costs](verification.md#reading-costs). The [Redzen discussion](plans/field-trials.md#redzen-design-discussion) depends on Colin choosing to explore a library split.
 

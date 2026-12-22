@@ -84,7 +84,9 @@ Markdown works with ordinary text tools. When another format serves the material
 
 ### Why link to the Lode from the README?
 
-People browsing a project need a route to its decisions and evidence. [Both Redzen trials](plans/archive/trial-adoption.md#3-redzen) included the README in a package that omitted the Lode. A link to the source repository or a plain path there works for readers of the package too.
+People browsing a project need a route to its decisions and evidence. [Setup](../setup.md#finish-setup) asks the assistant to check the link wherever the README appears. How a project distributes its documentation is a local choice.
+
+In [both Redzen trials](plans/archive/trial-adoption.md#3-redzen), the relative link worked in the repository but failed in the NuGet package, which omitted the Lode. Redzen gave the source path in plain text and kept the link in `AGENTS.md`. We kept that example here to explain why the check matters.
 
 ### Why a short summary and familiar names?
 

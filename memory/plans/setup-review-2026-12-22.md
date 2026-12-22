@@ -1,10 +1,10 @@
 # Setup guide review · 22 December 2026
 
-**Paused · 22 December.** We closed [finding 21](#21-links-into-the-installed-core) without changing the guide.
+**Paused · 22 December.** We closed [finding 22](#22-where-readers-find-the-summary) by simplifying the README link check.
 
-**Next discussion.** [Finding 13](#13-identifying-an-installation) asks how to identify the files used for an installation.
+**Next discussion.** [Finding 23](#23-order-and-length) asks how to organise the setup steps and keep the guide concise.
 
-This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Decisions so far](#decisions-and-next-steps) cover findings 10–12 and 19–21. Three questions remain.
+This is a sub-plan of the [repository review](review-2026-12-20.md#discussion-order). Findings 10–13 moved here. The review added findings 19–23. [Decisions so far](#decisions-and-next-steps) cover findings 10–13 and 19–22. One question remains.
 
 ## Purpose and scope
 
@@ -22,11 +22,7 @@ I traced both perspectives through the working copy at `22a7d30` plus the [agree
 
 ## Discussion order
 
-| Priority | Decision |
-| --- | --- |
-| Lower | [13. What identifies an installation?](#13-identifying-an-installation) |
-| Lower | [22. What can we promise readers of a packaged README?](#22-where-readers-find-the-summary) |
-| Lower | [23. Which instructions belong on the main path?](#23-order-and-length) |
+Discuss [which instructions belong on the main path](#23-order-and-length), then return to [findings 16 and 18](review-2026-12-20.md#discussion-order) in the repository review.
 
 ## Scenarios examined
 
@@ -42,18 +38,6 @@ These are walkthroughs of the instructions. The findings distinguish [earlier se
 | Working installation with local rules and a link to an older core heading | Can the agent update the pair, preserve the rules and identify what will break? |
 | Work in progress, with only some new files selected for commit | The owner and a colleague may get different answers to the same handover question. |
 
-## 13. Identifying an installation
-
-The [revision](../verification.md#publishing-a-revision) identifies the core and licence. The guide and profiles can change independently. Only the guide differed among the supplied files in the [cartpole setups](../verification.md#cartpole-physics-setup), yet only the second found the related Lode. Two runs cannot establish why. The candidate and published core still say Revision 1, while the [README request](../../README.md#getting-started) points to `main`. A comparison could use the wrong guide or pair.
-
-**Recommendation.** Keep pair numbering and compare both files even when numbers match. For candidate tests use a local checkout and record its commit and any relevant uncommitted differences. Check how local overrides interact with a proposed update and preserve deliberate exceptions. Can the adopter explain which commit policy will apply afterwards?
-
-## 22. Where readers find the summary
-
-[What to expect](../../README.md#what-to-expect) promises a README link. [Finish setup](../../setup.md#finish-setup) also permits a plain path when the README ships without the Lode. [Redzen](archive/trial-adoption.md#3-redzen) used that exception after a relative link worked in the repository but failed in the package. Someone following the README alone could mistake that successful setup for an omission.
-
-**Recommendation.** Keep the exception. Consider describing the outcome in the README as showing readers where to find the summary. Leave the choice of link or path in the guide. Confirm a reader of the distributed README can locate the record in the source project.
-
 ## 23. Order and length
 
 At the start of the review the guide had about 1,826 words including examples. [Finish setup](../../setup.md#finish-setup) accounted for 366 and served several purposes. An agent following the opening links directly to a route and then to the finish can miss [customisation](../../setup.md#what-to-customise) and the check for dependencies on [scratch files](../../setup.md#scratch-space). An agent reading straight through meets the instruction to [copy both files](../../setup.md#what-to-copy) before the instruction to compare an existing copy. There is no recorded overwrite.
@@ -64,7 +48,7 @@ At the start of the review the guide had about 1,826 words including examples. [
 
 **Agreed.** Review the guide separately from implementation. [Earlier decisions](review-2026-12-20.md#decisions-so-far) cover the owner’s control of existing records, early warnings, protection of uncommitted work and the fresh-session question.
 
-**Pending.** Discuss the [findings in order](#discussion-order) before editing guidance. Record each outcome and reason here, preserve lasting decisions in the [maintainer Lode](../summary.md#map) and verify agreed changes against the relevant scenarios. Include the two sample layouts and the [monthly report](../../setup.md#build-the-initial-lode), where setup can finish with a disagreement still open. Return to [findings 16 and 18](review-2026-12-20.md#discussion-order) after this review.
+**Pending.** Discuss [finding 23](#23-order-and-length) before editing guidance. Record the outcome and reason here, preserve lasting decisions in the [maintainer Lode](../summary.md#map) and verify agreed changes against the relevant scenarios. Include the two sample layouts and the [monthly report](../../setup.md#build-the-initial-lode), where setup can finish with a disagreement still open.
 
 ### 19. Who chooses which records the assistant maintains?
 
@@ -91,3 +75,13 @@ At the start of the review the guide had about 1,826 words including examples. [
 ### 21. Links into the installed core
 
 **Closed · 22 December.** We kept the [link test](../verification.md#links-across-core-revisions) in the maintainer notes. The existing guidance implies the check, and only a sample link broke. A separate instruction in the setup guide would add little.
+
+### 13. Identifying an installation
+
+**Closed · 22 December.** We kept one [revision number](../verification.md#publishing-a-revision) for the core and licence. Projects keep their own rules in `AGENTS.md`, and [updates](../../setup.md#updating-the-core) already require comparing both files even when the numbers match. To reproduce a trial, we also need to know which guide and profiles we used. We clarified [what maintainers record](../verification.md#record-trial-versions) and left the setup guide unchanged.
+
+### 22. Where readers find the summary
+
+**Implemented · 22 December.** [Finish setup](../../setup.md#finish-setup) now asks the assistant to check that the summary link works wherever the README appears. This matches [What to expect](../../README.md#what-to-expect). We removed the packaging exception because the [Redzen example](../design-decisions.md#why-link-to-the-lode-from-the-readme) illustrates a choice for individual projects.
+
+**Redzen follow-up · 22 December.** At `edd7e19` the repository README and the copy in the local Release package matched. Both include installation steps, three runnable examples and one line pointing to the summary in the source checkout. [NuGet.org](https://www.nuget.org/packages/Redzen) still showed the earlier catalogue for 16.0.0.

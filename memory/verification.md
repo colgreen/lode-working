@@ -24,6 +24,10 @@ Merging to `main` publishes the changes. The [README setup request](../README.md
 - Check out the candidate with `core.autocrlf` enabled and disabled. This repository’s [Git attributes](../.gitattributes) should preserve both files byte for byte.
 - Try [setup](../setup.md) in new and existing projects. Verify both copies, allowing only LF/CRLF differences. Check that local rules and licences survive. From a clean checkout, [test the handover](#check-the-handover) and any changed behaviour.
 
+### Record trial versions
+
+Use local checkouts when comparing versions. For each trial, record the exact Lode Working commit and any relevant uncommitted changes. The guide and profiles can change between numbered revisions. In the [cartpole trials](#cartpole-physics-setup), only the guide differed among the files we supplied.
+
 ### Check the handover
 
 Check the question suggested in the [setup report](../setup.md#finish-setup). Expect none for a new project with little to review. Otherwise, give a fresh assistant just the project and ask the suggested question without naming any files.
