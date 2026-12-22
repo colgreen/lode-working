@@ -20,7 +20,9 @@ Starting from a short summary, the assistant can follow links to decisions relev
 
 On an established project with little documentation, the [initial investigation](setup.md#build-the-initial-lode) can be valuable in its own right. The assistant pieces together how the project works, identifies gaps in understanding and establishes a foundation for future work.
 
-For a one-off task, setting up a Lode may take more time than it saves. Lode Working comes into its own on living, breathing projects. Each investigation, decision and correction can benefit future work across sessions, assistants and contributors.
+Think of a decision you might have to revisit. Could a colleague or a new assistant find out why you made it, check the evidence and tell whether the reasons still apply?
+
+If you frequently have to explain the same background or repeat earlier investigations, maintaining a Lode may be worthwhile. If your existing documentation already serves you well, the benefits may be modest. For a one-off task, setup may take more time than it saves.
 
 ## How it works in practice
 
