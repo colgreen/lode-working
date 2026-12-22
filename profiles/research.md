@@ -24,9 +24,9 @@ Then read the [project summary](memory/summary.md) for context and any work in p
 Project-specific rules in this file take precedence.
 
 Keep the map organised by town and explain railway terms as they arise.
-Keep a source reference in the chapter notes for each date used in the
-manuscript. When we change a date, check the timeline and any chapters
-that use it.
+Cite sources in the chapter notes for dates and other factual claims.
+Omit unsupported details. When a date changes, check the timeline and
+affected chapters.
 ```
 
 The author can resume this investigation directly from `memory/summary.md`. The next step is to check a source before using a date.
