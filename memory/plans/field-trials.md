@@ -30,7 +30,7 @@ At a natural break, try [resuming](#resuming-work). Repeat during implementation
 
 ## Resuming work
 
-Privately note what is settled, what is open and the next useful action. End without requesting a handover. Give a fresh assistant just the project and ask “Where were we up to?” Save its first answer and what it relied on. If it struggles, try the [prompt naming `AGENTS.md`](../../setup.md#check-the-handover) and record whether that helped. This tests [finding 9](review-2026-12-20.md#9-the-first-session).
+Privately note what is settled, what is open and the next useful action. End without requesting a handover. Give a fresh assistant just the project and ask the [handover question](../../setup.md#finish-setup), “Where were we up to?” Save its first answer and what it relied on. If it struggles, point it to `AGENTS.md` and record whether that helped.
 
 ### Other checks
 

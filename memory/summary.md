@@ -4,7 +4,7 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 
 ## Plans
 
-- **Current focus.** Resume the [repository review](plans/review-2026-12-20.md#discussion-order) at [finding 9](plans/review-2026-12-20.md#9-the-first-session). Can a fresh assistant find the project instructions unaided?
+- **Current focus.** Discuss the [setup guide review](plans/setup-review-2026-12-22.md#discussion-order), starting with [finding 19](plans/setup-review-2026-12-22.md#19-who-chooses-which-records-the-assistant-maintains). When may the assistant take over existing records? Then return to [findings 16 and 18](plans/review-2026-12-20.md#discussion-order).
 - **Publication.** [Revision 1](../CHANGELOG.md) is on `main` ([tag](https://github.com/colgreen/lode-working/tree/revision-1) at `00daecb`, 19 December 2026). The shorter core under review on `review-20261220` still carries that number. Advance it before merging.
 - **Proposed trials.** Decide whether to use the [railway exercise](plans/field-trials.md#railway-history) to compare upkeep and [reading costs](verification.md#reading-costs). The [Redzen discussion](plans/field-trials.md#redzen-design-discussion) depends on Colin choosing to explore a library split.
 

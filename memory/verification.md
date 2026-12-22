@@ -59,6 +59,26 @@ In temporary checkouts of Revision 1, the shared files matched byte for byte wit
 
 In a separate adopting repository, `core.autocrlf=true` converted both copies to CRLF on checkout. The [setup comparison](../setup.md#finish-setup) normalised only CRLF to LF. It accepted the checkout and caught changed wording, trailing spaces and a missing final newline. In the same test, `git diff --no-index --ignore-cr-at-eol` missed the lost final newline.
 
+### Links across core revisions
+
+On 22 December 2026 I compared the Revision 1 core at `00daecb` with the candidate at `22a7d30`. Both still carried the same revision line. Three heading targets had disappeared from the candidate.
+
+| Revision 1 target | Where to check the meaning now |
+| --- | --- |
+| `#start-from-the-project-record` | [Start with the Lode](../lode-working.md#start-with-the-lode) |
+| `#explain-the-subject` | [Explain the topic](../lode-working.md#explain-the-topic) |
+| `#let-plans-evolve` | [Working with plans](../lode-working.md#working-with-plans) and [Close plans](../lode-working.md#close-plans) |
+
+I took both sample `AGENTS.md` blocks from the [working guide](../setup.md#new-repository). In memory, I gave `memory/summary.md` a link to `../lode-working.md#let-plans-evolve`. For the [alternative layout](../setup.md#existing-repository), `docs/handover.md` linked to `lode-working.md#let-plans-evolve`. Both startup links and the added link resolved in each layout with Revision 1. Substituting the candidate core broke only the added link in each case.
+
+The example links were synthetic. The Revision 1 guide itself used the old plans heading, but adopting projects copy only the core and licence. Whether any installed project needs a link repaired remains unknown.
+
+### Resuming the repository review
+
+On 22 December 2026, Colin opened a fresh Codex session at `22a7d30` with “Where were we up to?” The first answer identified [finding 9](plans/review-2026-12-20.md#decisions-so-far) as the next discussion, counted 11 settled findings and listed the seven remaining in order. It also flagged the revision number to advance before merging.
+
+The session already contained the root `AGENTS.md`. The assistant read the working core, [summary](summary.md), review plan and trial notes, and checked Git. Colin gave no file hint. Users can judge the answer without knowing how their assistant loads project instructions. We put the suggestion in the [setup report](../setup.md#finish-setup) so it reaches users who read only that report, as Colin did in the [piook trial](#piook-setup).
+
 ### Redzen retrieval
 
 Two fresh assistants recovered useful evidence without a hint. Both had the host workspace’s instructions in context. One exchange per setup tells us little about long-term upkeep or time savings.
