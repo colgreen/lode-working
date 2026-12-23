@@ -31,18 +31,11 @@ The core accounted for 90–94% of the example startup text. We kept [one core](
 
 **Implemented · 22 December 2026.** The [railway exercise](../railway-evidence.md#6-retrieving-the-decision) tested whether an assistant could recover a decision and its rationale. The [optional newcomer trial](field-trials.md#first-time-adoption) now asks a person to reassess the importer decision when North Street sends its first version 2 file. The exercise remains untried.
 
-## 13. Evidence that changes under a link
+## 13. Verification after a revision
 
-Two links that pass a mechanical check illustrate why timing matters.
+**Implemented with [finding 15](#15-procedures-and-trial-results) · 22 December 2026.** Earlier [setup checks](../verification.md#setup-examples) covered an older guide. We now try affected routes with the local guide even between revisions. The [release checks](../verification.md#before-publishing-a-revision) include an upgrade from the previous tag with a local exception and a link to a changed heading where possible.
 
-- [Resuming the repository review](../verification.md#resuming-the-repository-review) describes 11 settled findings and seven remaining. Its link now opens [final decisions](archive/review-2026-12-20.md#decisions) for a review that grew to 23. The list at `22a7d30` confirms the next seven were 9, 16, 18, 12, 10, 11 and 13, in that order. A reader following the link cannot check the restart against that earlier list.
-- The [setup evidence](../verification.md#setup-examples) reports six successful temporary projects and links to the current monthly example. The six-project result was already recorded in `memory/summary.md` at `cc90ec1` on 19 December. The [guide was reorganised](archive/setup-review-2026-12-22.md#23-order-and-length) later. The earlier record establishes when the result was known. It does not identify the exact files exercised or demonstrate six runs of today’s guide.
-
-The [railway inputs](../railway-evidence.md#starting-files) and [reading accounts](../railway-evidence.md#reported-reading) let me reproduce the first task’s reading estimates of 16,006 and 14,043 characters, including the reported rereads. Later edited files are only partly reproduced, so I did not independently reconstruct the other sessions.
-
-**Recommendation.** Keep links to current explanations for ordinary navigation. Where a result depends on a past state, give the small decisive fact alongside it or point to the exact snapshot. Here, retain the seven-item order with the restart check and mark the six-project result as historical, with the precise inputs unknown unless recovered. Apply the [existing version rule](../verification.md#record-trial-versions) to future runs. There is no need to freeze entire plans.
-
-**Check.** From the evidence entry alone, can a reader tell what counted as a correct answer at the time and which candidate still needs testing?
+In [two simulated upgrades](../verification.md#links-across-core-revisions) the startup links worked while all three links to retired headings broke in each layout. Repairing them left the local rules, project licence and plan intact. [Unaided adoption](field-trials.md#first-time-adoption) remains untested.
 
 ## 14. The maintainer summary
 
@@ -54,11 +47,9 @@ At the review baseline the [map](../summary.md#map) occupied 1,806 of the summar
 
 ## 15. Procedures and trial results
 
-[Verification](../verification.md) spans 18,022 UTF-8 bytes with LF endings, beyond the [suggested point for reconsidering the layout](../../lode-working.md#organise-the-lode-as-it-grows). The routine checks occupy 764 characters. Of 17,982 characters overall, 12,539 are evidence, including historical observations about other projects. Following the heading directly is cheap. Reading the whole file for a small edit costs roughly 4,496 tokens, more than the three mandatory startup files combined.
+**Implemented · 22 December 2026.** We shortened [verification.md](../verification.md) by about half and kept every section linked from elsewhere. The [routine checks](../verification.md#routine-checks) remain directly accessible. Splitting the file would have left the historical detail to maintain.
 
-**Recommendation.** Keep reusable checks and publication steps in `verification.md`. Move the evidence section as a unit to a linked topic file and update incoming references. Preserve the detailed observations. Keeping the file together would also work if readers reliably open just the relevant section. I favour one split because maintainers can then add trial results without increasing the cost of reading the procedures.
-
-**Check.** A maintainer should reach the complete routine procedure directly from `AGENTS.md`. A reader looking for the basis of a claim about setup or reading costs should reach the specific evidence without traversing the release procedure.
+Routine results go to the user and release results stay with the release work. [Brief evidence](../verification.md#evidence) explains current checks, decisions and risks. For example, the [restart result](../verification.md#resuming-the-repository-review) now gives the seven findings in order because the plan later changed.
 
 ## 16. Links from closed plans
 
