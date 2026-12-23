@@ -59,6 +59,16 @@ Separate the effects of the method, local rules and assistant where possible. A 
 
 Keep only brief notes that explain a current check, decision or risk. Give versions and limits. If the source can change, record the decisive fact or link to the exact version.
 
+### Revision 2 rehearsal
+
+On 23 December 2026 we tested `0f7002d` against `revision-1` (`00daecb`). The core differed despite the matching revision numbers. The licence and attribution were unchanged. With `core.autocrlf` on and off, clean checkouts preserved both files byte for byte.
+
+In each mode we tested local setup in an empty folder, a [monthly report](../setup.md#monthly-report-example) project with an existing handover and a research project using the eight [railway files](railway-evidence.md#starting-files).
+
+We upgraded disposable [billing](../profiles/software.md#maintaining-an-energy-billing-service) and `docs/` projects from the tag. Startup links worked, but the three test links to [retired headings](#links-across-core-revisions) in each `CONTRIBUTING.md` broke. After repair, all local links resolved in fresh exports of the Git indexes. The installed pair matched apart from line endings. Host licences, local exceptions, records and plans survived.
+
+Run the [full checks](#before-publishing-a-revision) on the numbered candidate. Handover and behaviour tests with a fresh assistant remain outstanding.
+
 ### Reading costs
 
 The core shrank by 1,972 characters from Revision 1 to `870eb5c`, about 493 tokens at four characters per token with LF endings. The [railway comparison](railway-comparison.md#reading-and-upkeep) estimates file reading. Actual costs remain unmeasured.
