@@ -10,12 +10,11 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 
 ## Map
 
-- When editing guidance, check the [purpose and audience of each document](design-decisions.md#repository-documents-and-audiences) and [how we choose examples](design-decisions.md#example-selection).
-- [Design decisions](design-decisions.md) explain [why we share one core](design-decisions.md#why-one-core), [when to pause](design-decisions.md#when-does-a-discrepancy-require-a-pause) and [why handover details stay with the work](design-decisions.md#why-keep-handover-details-with-the-work).
-- [Setup](../setup.md) covers adoption. The [setup review](plans/archive/setup-review-2026-12-22.md) records the scenarios and decisions behind the guide. The [billing service](../profiles/software.md#maintaining-an-energy-billing-service) and [railway history](../profiles/research.md#writing-a-railway-history) show the method in use.
-- See [routine checks](verification.md#routine-checks) for edits, [publishing a revision](verification.md#publishing-a-revision) for releases and [evidence](verification.md#evidence) for setup tests and trial results.
-- The [20 December review](plans/archive/review-2026-12-20.md) explains why we kept the shorter core and [named objectives alongside decisions](plans/archive/review-2026-12-20.md#18-recording-project-strategy). In the [railway comparison](railway-comparison.md) both versions preserved the evidence and the author’s decision across sessions. Longer-term upkeep remains unmeasured.
-- **Background.** The [early reviews](plans/archive/repository-review-plan.md) explain rejected proposals. The [adoption record](plans/archive/trial-adoption.md#current-position) explains which Lodes cartpole-physics, piook and Redzen kept locally. The [Redzen comparison](plans/archive/redzen-field-trial.md#fresh-session-comparison) links to both original answers.
+- The [design notes](design-decisions.md) explain who each document serves, how we choose examples, [why we share one core](design-decisions.md#why-one-core), when to pause and what to leave for the next session.
+- The [setup guide](../setup.md) covers adoption. The [billing service](../profiles/software.md#maintaining-an-energy-billing-service) and [railway history](../profiles/research.md#writing-a-railway-history) show the method in use.
+- [Verification](verification.md) covers routine checks, releases and trial results.
+- The [early reviews](plans/archive/repository-review-plan.md) explain rejected proposals. The [20 December review](plans/archive/review-2026-12-20.md#16-testing-the-method-over-time) explains why we kept the shorter core and made project objectives explicit. The [setup review](plans/archive/setup-review-2026-12-22.md) explains the guide’s structure.
+- The [adoption record](plans/archive/trial-adoption.md#current-position) explains which Lodes cartpole-physics, piook and Redzen kept. The [Redzen](plans/archive/redzen-field-trial.md#fresh-session-comparison) and [railway](railway-comparison.md) comparisons show what fresh sessions recovered. Longer-term upkeep remains unmeasured.
 
 ## Terminology
 

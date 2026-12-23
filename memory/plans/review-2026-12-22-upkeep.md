@@ -39,11 +39,9 @@ In [two simulated upgrades](../verification.md#links-across-core-revisions) the 
 
 ## 14. The maintainer summary
 
-At the review baseline the [map](../summary.md#map) occupied 1,806 of the summary’s 3,150 characters, about 57%. It included 19 local links, six into archives. The summary was still a reasonable 324 words. The strain came from the density of destinations. For example, a maintainer looking for design guidance sees six links to the same document in the first two bullets. The [routine checks](../verification.md#routine-checks) already have a direct link in [AGENTS.md](../../AGENTS.md).
+**Implemented · 23 December 2026.** We shortened the [map](../summary.md#map) in place so readers can still find all 11 documents directly from the summary. Grouping related links reduced the map from 19 links to 12 and the summary from 350 words at `cc6e35f` to 315.
 
-**Recommendation.** First shorten the map in place. Keep the current focus prominent, group design questions under a single useful route and describe the archive by the questions it answers. Keep the direct links that save a real search. If further reviews make this hard to scan, move the annotated map intact to `memory/map.md` with a clear pointer. Moving it immediately could trade up to about 452 tokens of automatic reading for another lookup whenever a reader needs the map.
-
-**Check.** From the summary, try to resume this review, find the reason for one core and recover the evidence behind a past adoption choice. Reject a shorter version that loses any route or increases typical reading.
+The [review plan](review-2026-12-22.md) still identifies the next decision. We kept direct links to [why we share one core](../design-decisions.md#why-one-core) and the [evidence behind the Redzen choice](archive/redzen-field-trial.md#fresh-session-comparison). Readers can reach the routine checks from [AGENTS.md](../../AGENTS.md).
 
 ## 15. Procedures and trial results
 
