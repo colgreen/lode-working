@@ -1,8 +1,8 @@
 # Railway comparison · 22 December 2026
 
-**Result.** Both versions supported the same decisions in this exercise. The candidate reduced the initial reading by 14% across the core, local instructions and summary. I recommend keeping it for the next revision. We have one run per version and no measure of total effort.
+**Result.** Both versions supported the same decisions in this exercise. The candidate reduced the initial reading by 14% across the core, local instructions and summary. On 22 December 2026 we chose the shorter core for the next revision. We have one run per version and no measure of total effort.
 
-[Prompts, first replies and starting files](railway-evidence.md) · [Review decision](plans/archive/review-2026-12-20.md#16-testing-the-method-over-time)
+[Prompts, first replies and starting files](railway-evidence.md) · [Why one core?](design-decisions.md#why-one-core)
 
 ## What happened
 
@@ -61,4 +61,4 @@ The finished summaries and two town notes totalled 353 words for Revision 1 and 
 
 The project’s own instructions already require a map by town, references for dates and checks on affected passages. The prompt also explicitly left Sunday service open. Neither version had to discover those requirements unaided. The trial tested whether later readers could use the resulting record and whether the assistant handled a disputed change without a reminder.
 
-Keep the shorter wording on this evidence. To assess longer-term value, watch for repeated explanations, stale decisions and avoidable corrections during ordinary work. A [newcomer exercise](plans/field-trials.md#first-time-adoption) or a [comparison with ordinary documentation](plans/field-trials.md#comparison-with-ordinary-documentation) would answer different questions. We have yet to measure how well a human owner can challenge the work or how much maintenance costs over time.
+Both versions preserved the author’s reasoning through a change of subject and a fresh start. That gave us enough confidence to keep the shorter wording. To assess longer-term value, watch for repeated explanations, stale decisions and avoidable corrections during ordinary work. A [newcomer exercise](plans/field-trials.md#first-time-adoption) or a [comparison with ordinary documentation](plans/field-trials.md#comparison-with-ordinary-documentation) would answer different questions. We have yet to measure how well a human owner can challenge the work or how much maintenance costs over time.

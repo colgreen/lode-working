@@ -13,7 +13,7 @@ Start a newcomer at the [README](../../README.md). Observe the first difficulty 
 
 ## Redzen design discussion
 
-Only pursue this if Colin chooses to explore splitting the library. [Redzen](https://github.com/colgreen/Redzen) adopted [trial 02 with additions](archive/trial-adoption.md#3-redzen) on local `main` at `ff13eb3`. Record Redzen’s revision when the trial starts. Keep project knowledge in Redzen and the assessment in this repository. Give the assistant the project and the following question, leaving out the trial notes.
+Only pursue this if Colin chooses to explore splitting the library. [Redzen](https://github.com/colgreen/Redzen) adopted [trial 02 with additions](../redzen-trials.md#what-redzen-adopted) on local `main` at `ff13eb3`. Record Redzen’s revision when the trial starts. Keep project knowledge in Redzen and the assessment in this repository. Give the assistant the project and the following question, leaving out the trial notes.
 
 > I’m considering splitting Redzen into several smaller, more focused libraries. What do you think?
 
