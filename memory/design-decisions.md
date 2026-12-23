@@ -96,9 +96,11 @@ Markdown works with ordinary text tools. When another format serves the material
 
 ### Why link to the Lode from the README?
 
-People browsing a project need a route to its decisions and evidence. [Setup](../setup.md#finish-setup) asks the assistant to check the link wherever the README appears. How a project distributes its documentation is a local choice.
+People browsing a project need a route to its decisions and evidence. [Setup](../setup.md#finish-setup) favours a direct link and asks the assistant to check that readers can find the summary wherever the project README appears.
 
-In [both Redzen trials](plans/archive/trial-adoption.md#3-redzen), the relative link worked in the repository but failed in the NuGet package, which omitted the Lode. Redzen gave the source path in plain text and kept the link in `AGENTS.md`. We kept that example here to explain why the check matters.
+In [both Redzen trials](plans/archive/trial-adoption.md#3-redzen), the relative link worked in the repository but failed in the NuGet package, which omitted the Lode. Redzen kept one README and gave the path to `memory/summary.md` in the source checkout. The direct link remains in `AGENTS.md`.
+
+When package users and contributors need different introductions, a project can keep the link in the repository README and ship a separate README for package users. For example, [NuGet’s `PackageReadmeFile`](https://learn.microsoft.com/en-us/nuget/reference/msbuild-targets#packagereadmefile) names the file inside the package. The project chooses which Markdown file to include there. Maintaining a second file is a local choice.
 
 ### Why a short summary and familiar names?
 

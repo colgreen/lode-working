@@ -71,7 +71,7 @@ The assistant creates or updates a short summary of your project, including its 
 
 For an existing project, agree with your assistant how much investigation to undertake during setup. On a large project, you might prefer a brief initial overview and a plan for a more detailed investigation over subsequent sessions.
 
-The assistant copies the Lode Working instructions and their licence into your project. It creates or updates `AGENTS.md` so your assistant can find the instructions and project summary in future sessions. It also adds a link to the summary in your project’s README.
+The assistant copies the Lode Working instructions and their licence into your project. It creates or updates `AGENTS.md` so your assistant can find the instructions and project summary in future sessions. In your project’s README, it explains what the summary covers and where to find it, usually with a link.
 
 Setup concludes with a brief report highlighting the main findings and any serious risks. You decide which findings to pursue. Changes are left uncommitted for your review by default.
 

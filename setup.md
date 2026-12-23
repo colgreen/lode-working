@@ -83,11 +83,11 @@ Then [finish setup](#finish-setup).
 
 ## Finish setup
 
-Link to the project summary from the README and explain what readers will find there.
+In the README, explain what the project summary covers and where to find it. Prefer a link.
 
 ### Verify the setup
 
-- Check that the link to the summary works wherever the README appears.
+- Check that readers can locate the summary wherever the README appears.
 - Compare both copies with their originals, disregarding only differences between LF and CRLF line endings.
 - Using only the target project, follow links from `AGENTS.md` to the core and summary, then to findings and any plans.
 - Check that readers can understand the findings without opening any proposals.
