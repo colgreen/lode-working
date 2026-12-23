@@ -66,9 +66,11 @@ These walkthroughs drew on [earlier setup trials](../../verification.md#setup-ex
 
 ### 22. Where readers find the summary
 
-**Implemented · 22 December.** [Finish setup](../../../setup.md#finish-setup) now asks the assistant to check that the summary link works wherever the README appears. This matches [What to expect](../../../README.md#what-to-expect). We removed the packaging exception because the [Redzen example](../../design-decisions.md#why-link-to-the-lode-from-the-readme) illustrates a choice for individual projects.
+**Implemented · 22 December.** We required a working summary link wherever the README appeared. We removed the packaging exception because the [Redzen example](../../design-decisions.md#why-link-to-the-lode-from-the-readme) illustrates a choice for individual projects.
 
 **Redzen follow-up · 22 December.** At `edd7e19` the repository README and the copy in the local Release package matched. Both include installation steps, three runnable examples and one line pointing to the summary in the source checkout. [NuGet.org](https://www.nuget.org/packages/Redzen) still showed the earlier catalogue for 16.0.0.
+
+**Revised · 23 December.** The [independent review](review-2026-12-22.md#10-a-readme-with-several-audiences) found that the link requirement ruled out Redzen’s own solution. [Finish setup](../../../setup.md#finish-setup) and [What to expect](../../../README.md#what-to-expect) now prefer a link and allow a source path.
 
 ### 23. Order and length
 
