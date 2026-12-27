@@ -140,7 +140,9 @@ Routine upkeep can leave whole topics untouched. An old entry can still be the o
 
 ### Who keeps earlier findings current?
 
-Owners manage outside changes. When revisiting a topic, [check relevant evidence](../lode-working.md#start-with-the-lode) and [update the record](../lode-working.md#revise-entries-as-you-learn). The Lode explains why the importer stayed. Current logs can tell us whether North Street has switched. A change over time need not mean the earlier account was wrong.
+Colin asks “Where were we?” to recover where we left off. Answer from the summary and relevant Lode entries alone. If the record leaves a gap, say what’s missing. Checking Git or rerunning tests can delay the answer before we know which work Colin wants to pursue.
+
+Owners manage outside changes. Once given a task, the assistant should [check relevant evidence](../lode-working.md#start-with-the-lode) and [update the record](../lode-working.md#revise-entries-as-you-learn) as needed. The Lode explains why the importer stayed. A request to retire it calls for checking whether North Street has since switched. A change over time need not mean the earlier account was wrong.
 
 ## Plans and handovers
 
