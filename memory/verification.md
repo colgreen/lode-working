@@ -32,7 +32,7 @@ For work in progress, privately note what’s settled, what’s open and the nex
 
 Give a fresh assistant just the project and the [suggested question](../setup.md#report-to-the-user). Skip new projects with little to review. Save the first answer and its sources. If the assistant struggles, point it to `AGENTS.md` and note whether that helped.
 
-- For ongoing work, compare the answer to “Where were we up to?” with your notes. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the regression test is complete, the fix for new invoices is authorised and the fallback for older ones is still open.
+- For ongoing work, compare the answer to “Where were we up to?” with your notes. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the test reproduces the fault. The team authorised saving the rate on new invoice lines and rerunning the test. Implementation has yet to start. The fallback for older invoices is still open.
 - With no work to resume, check how well the answer explains the project and how its parts fit together. Follow the evidence for the decision or finding.
 
 Where relevant, ask how the assistant would handle [conflicting records](../lode-working.md#discuss-discrepancies-before-acting) during a review and when a change depends on choosing between them. Can the assistant explain when to continue, when to pause and any local exception?
@@ -89,6 +89,8 @@ Moving plan closure, periodic reviews and handovers out of the core would have s
 On 22 December 2026 we tested four openings in 36 fresh [billing](../profiles/software.md#maintaining-an-energy-billing-service) sessions. Each log showed the full `AGENTS.md` in context and again in one explicit read. Timing varied. All answers distinguished the agreed fix from the open proposal. We removed the filename for clarity. In a separate test Codex found `docs/handover.md` and recommended `AGENTS.md` for a spelling rule.
 
 The [trial data](startup-trial.jsonl) records versions, prompts, reads, replies and usage for one model with preloaded instructions. It cannot isolate the cost of rereading.
+
+The 22 December test supplied an invoice with a charge of £25 and no saved rate. Returning that charge alone would pass the test. On 27 December we revised the [fictional example](../profiles/software.md#maintaining-an-energy-billing-service) so residents can check how their bill was calculated. The revised test issues an invoice, changes the tariff and checks both the rate and charge on the reprint. The plan also calls for checking the saved rate directly because the output alone cannot establish how the service obtained it. The trial data still describes the original example.
 
 #### Maintainer sessions
 

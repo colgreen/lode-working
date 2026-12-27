@@ -28,22 +28,24 @@ Once the tests pass, update `docs/billing-rules.md` with the reason for
 the rule and the name of the test that covers it.
 ```
 
-The team has agreed how to handle new invoices and is still considering older ones. The summary in `memory/summary.md` points to the work in progress.
+The summary in `memory/summary.md` points to the work in progress.
 
 ```markdown
 The service bills residents for their energy use. Our current focus is
-[invoice reprints](plans/invoice-reprints.md). Work on new invoices is
-underway. Reprints of older invoices are still under discussion.
+[invoice reprints](plans/invoice-reprints.md). The agreed fix covers
+new invoices only. Reprints of older invoices are still under discussion.
 
 ## Map
 
 - The [billing guide](../docs/billing-rules.md) explains the rules for
-  issuing and reprinting invoices.
+  issuing and reprinting invoices. Residents need to see how we calculated
+  their original bill. We agreed to save the tariff rate on each new
+  invoice line so reprints show the original rate and charge.
 - [Calculation tests](../tests/test_billing.py) check charges, including
   the £25 charge for 100 kWh at 25 p/kWh.
-- The [reprint test](../tests/test_invoices.py) shows a £25 invoice
-  reprinting at £30 after a tariff increase. We agreed to save the rate
-  on each new invoice line so reprints preserve the original charge.
+- The [reprint test](../tests/test_invoices.py) issues an invoice for
+  100 kWh at 25 p/kWh, raises the tariff to 30 p/kWh and reprints the
+  invoice. It expects 25 p/kWh and £25. The reprint currently shows £30.
 
 ## Terminology
 
@@ -56,8 +58,12 @@ The plan in `memory/plans/invoice-reprints.md` gives the next session enough con
 ```markdown
 # Invoice reprints
 
-The team asked us to implement the [agreed fix](../summary.md#map)
-for new invoices and rerun the reprint test.
+The regression test reproduces the [reprint fault](../summary.md#map).
+Implementation has not started.
+
+The team authorised saving the tariff rate on each new invoice line
+and rerunning the test. Check that the issued invoice line stores the
+original rate and that the reprint shows both the rate and the charge.
 
 For older invoices, one proposal is to recover the original charge
 from archived copies. Check with the team before implementing a fallback.
