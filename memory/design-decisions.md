@@ -122,7 +122,9 @@ A clean checkout must work without [scratch files](../setup.md#scratch-space). W
 
 We rejected automatic corrections even when the evidence looked conclusive. A test can show what happens and still leave open what should happen. Preserve both accounts and continue independent work. [Pause work that depends on the choice](../lode-working.md#discuss-discrepancies-before-acting) unless the user has decided or delegated it. Check the scope of any temporary delegation when resuming work.
 
-Agreeing on a remedy and authorising work are separate decisions. The [billing team](../profiles/software.md#maintaining-an-energy-billing-service) authorised the fix for new invoices only. Keeping the test and remedy in the summary lets them outlive the plan.
+Agreeing on a remedy and authorising work are separate decisions. The [billing team](../profiles/software.md#maintaining-an-energy-billing-service) authorised saving the tariff rate on new invoice lines only. The summary preserves the test and remedy after the plan closes.
+
+Record [limits on authority](../lode-working.md#leave-the-next-session-a-starting-point) with the permission. A link to the “agreed fix” can still work after someone replaces the proposal. Naming the approved action or linking to a [specific revision](../profiles/research.md) lets the next session proceed within scope without asking again.
 
 ### Where should serious warnings appear?
 
