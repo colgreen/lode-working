@@ -18,6 +18,8 @@ A well-maintained Lode gives the assistant a head start. It preserves knowledge 
 
 Starting from a short summary, the assistant can follow links to decisions relevant to the current task and check the evidence at its source.
 
+Your assistant keeps the Lode up to date as you work. Your role is to review important changes, question interpretations and correct misunderstandings.
+
 On an established project with little documentation, the [initial investigation](setup.md#build-the-initial-lode) can be valuable in its own right. The assistant pieces together how the project works, identifies gaps in understanding and establishes a foundation for future work.
 
 Think of a decision you might have to revisit. Could a colleague or a new assistant find out why you made it, check the evidence and tell whether the reasons still apply?

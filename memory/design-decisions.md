@@ -14,6 +14,8 @@ The [original Lode Coding prompt](https://github.com/fjzeit/lode/blob/main/promp
 
 The README helps readers decide whether to adopt the method. One test is to try recovering the reason for a past decision. If the existing records already answer that question, a Lode may add little. Leave operating instructions to the core and setup guide.
 
+The [suitability section](../README.md#would-lode-working-help-your-project) explains who maintains the record and what the owner needs to review. Readers can infer that reading and updating the Lode consumes tokens. Keep [reading estimates](verification.md#reading-costs) here for maintainers.
+
 ### Example selection
 
 Use a few accessible fictional examples where an earlier decision or source matters when work resumes. Keep setup snippets general and put specialised examples in the profiles. The [monthly report](../lode-working.md#explain-the-topic) illustrates a rule and its rationale in one entry.
@@ -134,7 +136,7 @@ In [piook](verification.md#piook-setup), someone following a link straight to th
 
 Two [Redzen setups](redzen-trials.md#second-setup) interpreted “under version control” differently. One assistant staged the changes and the other committed them. Leaving changes uncommitted gives the user a chance to review them. Staging is optional. Committing requires a request or explicit delegation.
 
-A README link can work locally while the new summary is [missing from a checkout](verification.md#what-reaches-a-checkout). Setup can finish before staging, so the assistant checks visibility in Git and [reports which files belong together](../setup.md#report-to-the-user).
+A README link can work locally while the new summary is [missing from a checkout](verification.md#what-reaches-a-checkout). Setup can finish before staging, so the assistant checks visibility in Git and [reports which files to commit together](../setup.md#report-to-the-user). That project-specific advice makes a general reminder in the [README](../README.md#what-to-expect) unnecessary.
 
 ### Why protect uncommitted work?
 
