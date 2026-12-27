@@ -48,6 +48,8 @@ Put brief warnings about serious risks where people and agents need them, such a
 
 What might someone misunderstand, have to rediscover or need to ask again if you left this out of the Lode?
 
+Give priority to knowledge that would be costly to rediscover or whose absence could lead to mistakes. Where a good explanation already exists, consider whether a link would suffice.
+
 Keep lessons from failed attempts. Omit routine steps from the record unless they teach something useful.
 
 The user decides what sensitive information belongs in the Lode. Consider the project’s purpose and raise concerns before recording it.

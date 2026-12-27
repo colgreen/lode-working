@@ -110,6 +110,10 @@ In [Redzen](redzen-trials.md#the-readme-in-the-nuget-package) the relative link 
 
 Projects can also ship a separate README for package users. [NuGet’s `PackageReadmeFile`](https://learn.microsoft.com/en-us/nuget/reference/msbuild-targets#packagereadmefile) names the file inside the package. The project chooses which Markdown file to include.
 
+### When does a link suffice?
+
+Copying a good explanation gives readers a second version to keep current. [Keep a separate entry](../lode-working.md#decide-what-to-keep) when it adds something important. The [longer Redzen Lode](redzen-trials.md#second-setup) recorded how a failed operation could empty an existing file. A link to the constructor alone would leave readers to rediscover that risk.
+
 ### Why a short summary and familiar names?
 
 A previous summary led straight to the next trial while the reason for [one core](#why-one-core) was buried in a retired review. Resuming work can succeed even when earlier decisions are hard to find. A [map](../lode-working.md#start-with-the-lode) gives readers a route by subject. Familiar names help across projects. [Split the summary](../setup.md#from-one-file-to-several) when it becomes hard to scan.
