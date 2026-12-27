@@ -80,7 +80,9 @@ The [first Redzen setup](redzen-trials.md#first-setup) exposed problems that cou
 
 We chose `AGENTS.md` because automatic discovery is widespread. On 22 December 2026 we checked the defaults. [Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md), [Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions) and [OpenCode](https://opencode.ai/docs/instructions/) look for it automatically. [Gemini CLI](https://geminicli.com/docs/cli/gemini-md/) defaults to `GEMINI.md`. [Claude Code](https://code.claude.com/docs/en/memory) normally gives a project’s `CLAUDE.md` precedence and skips `AGENTS.md`.
 
-The [restart tests](verification.md#resuming-the-repository-review) began with instructions in context. They tell us little about discovery. A [Gemini CLI user](https://github.com/google-gemini/gemini-cli/issues/28227) reported a missed file on v0.49.0. Reconsider adding a fallback if a newcomer misses known work and pointing the assistant to `AGENTS.md` recovers it.
+The [restart tests](verification.md#resuming-the-repository-review) began with instructions in context. They tell us little about discovery. A [Gemini CLI user](https://github.com/google-gemini/gemini-cli/issues/28227) reported a missed file on v0.49.0.
+
+The [README](../README.md#what-to-expect) makes the dependency on automatic loading explicit. The [setup report](../setup.md#report-to-the-user) already suggests an unaided restart. A poor answer alone cannot tell us whether the assistant missed the instructions or the Lode lacked the information. Reconsider adding troubleshooting advice if a newcomer misses known work and pointing the assistant to `AGENTS.md` recovers it.
 
 ### Why suggest a question in the setup report?
 

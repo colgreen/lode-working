@@ -50,7 +50,7 @@ Start your AI assistant in your project folder. For a new project, this can be a
 
 If your project isn’t already under Git version control, your assistant will initialise a Git repository during setup.
 
-Your assistant needs to be able to read the setup guide, follow links and edit local files.
+Your assistant needs to be able to read the setup guide, follow links, edit local files and use Git.
 
 Give your assistant the following request.
 
@@ -75,7 +75,7 @@ The assistant copies the Lode Working instructions and their licence into your p
 
 Setup concludes with a brief report highlighting the main findings and any serious risks. You decide which findings to pursue. Changes are left uncommitted for your review by default.
 
-In future sessions, give your assistant tasks as you normally would. It should consult and maintain the Lode without prompting.
+In future sessions, give your assistant tasks as you normally would. If it loads `AGENTS.md` automatically, it should consult and maintain the Lode without prompting.
 
 [Setup guide](setup.md) · [Local rules and profiles](setup.md#what-to-customise) · [Updating Lode Working](setup.md#updating-the-core)
 
