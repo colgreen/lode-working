@@ -20,6 +20,8 @@ Use a few accessible fictional examples where an earlier decision or source matt
 
 The [shop importer example](../README.md#how-it-works-in-practice) starts with a feature request so the assistant has to raise the migration plan itself. Two teams with identical code could extend different versions if one intends to support both and the other plans to retire version 1.
 
+The owner demonstrates cognitive ownership by explaining why the deadline justifies maintaining the feature twice. The [core](../lode-working.md#explore-consequential-choices-before-acting) already asks assistants to discuss trade-offs while the owner can influence the decision. Revisit that guidance if ordinary use shows owners struggling to explain or challenge earlier choices.
+
 Recording [objectives alongside decisions](../lode-working.md#explain-the-topic) explains why both versions gained a feature and why the team still plans to retire version 1. The [newcomer exercise](plans/field-trials.md#first-time-adoption) asks a person to reassess that decision when new evidence arrives.
 
 ## Shared instructions and revisions

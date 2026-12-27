@@ -36,7 +36,7 @@ The assistant finds the following entry in the Lode.
 
 **Assistant** — “I’d suggest adding delivery dates to version 2 only, given our plans to retire version 1. I’ve checked the import logs and North Street is still using version 1. Will they need to supply delivery dates before they switch?”
 
-**You** — “Yes, unfortunately their migration has been postponed by six months. We’ll need to support delivery dates in both versions.”
+**You** — “Their migration has been postponed by six months, and we need delivery dates next month. We’ll have to support both versions for now, even though that means maintaining the feature twice.”
 
 The assistant updates both importers and the Lode.
 
