@@ -121,7 +121,11 @@ Copying a good explanation creates another version to maintain. [Write an entry]
 
 Our summary once led straight to the next trial while the reason for [one core](#why-one-core) was buried in a retired review. A map provides a route by topic. Familiar names help across projects. [Split the summary](../setup.md#from-one-file-to-several) when it becomes hard to scan.
 
-We keep [verification procedures and evidence](verification.md) together because `AGENTS.md` links straight to routine checks. Readers can consult the results as needed.
+### Why keep verification in one file?
+
+The 22 December review proposed a split (`303fcff`, finding 15). Moving evidence would leave the same history to maintain. We cut 20.6 KB to 9.9 KB, keeping all 17 sections linked from elsewhere (`4689f2e`).
+
+We reconsidered on 28 December (`d58cbc0`, `73196bb`). `AGENTS.md` already led to routine checks. In a later trial both layouts preserved direct links from the [summary](summary.md). We kept the [checklist](verification.md#before-publishing-a-revision) beside its three evidence sections. Revisit if whole-file reads prove costly.
 
 ### Why keep scratch space separate?
 

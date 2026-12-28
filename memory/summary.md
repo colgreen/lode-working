@@ -4,7 +4,7 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 
 ## Plans
 
-**December review.** We added the [repository checker](verification.md#routine-checks) for item 2. The [remaining items](plans/review-follow-up.md) are proposals. No next item has been chosen.
+**December review.** We added a checker and [kept verification in one file](design-decisions.md#why-keep-verification-in-one-file). [Items 1, 4 and 5](plans/review-follow-up.md) remain proposals.
 
 **Publication pending.** On `review-20261220` the core still says Revision 1 but differs from the `revision-1` tag. Before merging to `main`, [prepare Revision 2](verification.md#publishing-a-revision).
 
@@ -17,7 +17,7 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 
 - [Design decisions](design-decisions.md) explain [why one core](design-decisions.md#why-one-core), when to pause and what to preserve. The [archived README review](plans/archive/shorten-readme.md) compares section lengths.
 - [Setup](../setup.md) covers installation and updates. [Billing](../profiles/software.md#maintaining-an-energy-billing-service) uses a plan. [Railway history](../profiles/research.md#writing-a-railway-history) resumes from a summary.
-- [Verification](verification.md#routine-checks) covers checks, [upgrade links](verification.md#links-across-core-revisions) and [trial adoptions](verification.md#trial-adoptions) in cartpole-physics, piook and Redzen.
+- [Verification](verification.md#routine-checks) covers the checker, [upgrade links](verification.md#links-across-core-revisions) and [trial adoptions](verification.md#trial-adoptions) in cartpole-physics, piook and Redzen.
 - The [Redzen trials](redzen-trials.md) and [railway comparison](railway-comparison.md) show what fresh sessions recovered and where they went wrong.
 
 ## Terminology

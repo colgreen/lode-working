@@ -1,6 +1,6 @@
 # Follow-up to the December review
 
-**28 December 2026.** [Item 2](#2-keep-a-small-repository-checker) is complete. The other items remain proposals. The review at `f8858a6` reduced [startup reading](../verification.md#reading-costs) by 13–17%.
+**28 December 2026.** [Item 2](#2-keep-a-small-repository-checker) and [item 3](#3-reconsider-splitting-the-verification-notes) are complete. The other items remain proposals. The review at `f8858a6` reduced [startup reading](../verification.md#reading-costs) by 13–17%.
 
 ## 1. Compare behaviour in fresh sessions
 
@@ -22,9 +22,11 @@ On Windows with Python 3.15, clean Git exports with `core.autocrlf` on and off p
 
 ## 3. Reconsider splitting the verification notes
 
-At `f8858a6`, the [procedures and introduction](../verification.md#procedures) took 5.3 KB and the [evidence](../verification.md#evidence) 10.0 KB with LF endings. Five files, including the README, contained 18 links to evidence headings. We [kept the sections together](../design-decisions.md#why-a-short-summary-and-familiar-names) because `AGENTS.md` already leads straight to routine checks.
+**Completed · 28 December.** We [kept one file](../design-decisions.md#why-keep-verification-in-one-file). In both layouts the summary linked directly to [what to check before publication](../verification.md#before-publishing-a-revision) and [why upgrades need checks outside `AGENTS.md`](../verification.md#links-across-core-revisions).
 
-Compare both layouts on two questions. What must we check before publication? Why check upgrade links outside `AGENTS.md`? Keep the direct routes to both answers. Run the [repository checker](../verification.md#routine-checks) for incoming links.
+In a disposable copy of `df3ed17` we moved the [evidence](../verification.md#evidence) to `memory/verification-evidence.md`. The [checker](../verification.md#routine-checks) caught 25 broken links from six other files and seven within the original file. All passed after repair. At `f8858a6`, 18 links from five files pointed to evidence headings.
+
+With LF endings and navigation included, the 16.0 KB file became 5.8 KB of procedures and 10.6 KB of evidence. Loading just the procedures saved 10.2 KB. Actual reading time remains unmeasured.
 
 ## 4. Test further cuts to the core
 

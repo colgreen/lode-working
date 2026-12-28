@@ -25,9 +25,9 @@ Merging to `main` publishes the changes because the [setup request](../README.md
 
 #### Before publishing a revision
 
-- Repeat the [routine checks](#routine-checks). Compare the pair with the previous tag. Check the changelog, licence and attribution. Compare [startup reading](#reading-costs).
+- Repeat the [routine checks](#routine-checks). Compare the [core and licence](../setup.md#what-to-copy) with the previous tag. Check the changelog, licence and attribution. Compare [startup reading](#reading-costs).
 - Check out the candidate with `core.autocrlf` on and off. [Git attributes](../.gitattributes) should preserve both shared files byte for byte.
-- Try the candidate’s [local guide](../setup.md) in new and existing projects. [Upgrade](../setup.md#updating-the-core) from the previous tag with a local exception. Include a link to any [retired heading](#links-across-core-revisions) outside `AGENTS.md` and check that you detect and repair it.
+- Try the candidate’s [local guide](../setup.md) in new and existing projects. [Upgrade](../setup.md#updating-the-core) from the previous tag with a local exception. Include a link from outside `AGENTS.md` to a [retired heading](#links-across-core-revisions). Detect and repair it.
 - Compare both installed files with the source, allowing only [LF/CRLF differences](#line-endings). Verify that local rules, licences, records and plans survived. From a clean checkout, [test the handover](#check-the-handover) and changed behaviour.
 
 ### Check the handover
@@ -116,15 +116,17 @@ An adopting project converted both Revision 1 files to CRLF. The [setup comparis
 
 ### Links across core revisions
 
+On 23 December we upgraded the billing and `docs/` projects from `revision-1` to `0f7002d`. The startup links in `AGENTS.md` worked. All three test links in each `CONTRIBUTING.md` broke.
+
+On 22 December we had left the check implicit after seeing only a broken example link. [Setup](../setup.md#updating-the-core) now covers links throughout the project.
+
 | Revision 1 target | Current section |
 | --- | --- |
 | `#start-from-the-project-record` | [Start with the Lode](../lode-working.md#start-with-the-lode) |
 | `#explain-the-subject` | [Explain the topic](../lode-working.md#explain-the-topic) |
 | `#let-plans-evolve` | [Working with plans](../lode-working.md#working-with-plans) or [Close plans](../lode-working.md#close-plans) |
 
-On 22 December we left the check implicit because we had seen only a broken example link. In the [23 December rehearsal](#revision-2-rehearsal), startup links worked while all three links in each test `CONTRIBUTING.md` broke. [Setup](../setup.md#updating-the-core) now explicitly covers links from elsewhere in the project.
-
-On 27 December we reproduced this in the default, `docs/` and billing layouts (`revision-1` to `73151df`). All links resolved after repair. A link about retiring a plan needed [Close plans](../lode-working.md#close-plans).
+The 27 December tests (`revision-1` to `73151df`) and the [28 December rehearsal](#revision-2-rehearsal) reproduced the failures in the default, `docs/` and billing layouts. All links resolved after repair. A link about retiring a plan needed [Close plans](../lode-working.md#close-plans).
 
 ### Resuming the repository review
 
