@@ -4,7 +4,7 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 
 ## Plans
 
-**Next.** Start with [review item 2, the repository checker](plans/review-follow-up.md#2-keep-a-small-repository-checker). The plan records what the temporary checks covered and what still needs deciding.
+**December review.** We added the [repository checker](verification.md#routine-checks) for item 2. The [remaining items](plans/review-follow-up.md) are proposals. No next item has been chosen.
 
 **Publication pending.** On `review-20261220` the core still says Revision 1 but differs from the `revision-1` tag. Before merging to `main`, [prepare Revision 2](verification.md#publishing-a-revision).
 

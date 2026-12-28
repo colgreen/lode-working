@@ -8,8 +8,10 @@
 
 Choose the checks that apply. Report results and gaps.
 
-- Review the diff, new files and whitespace. Check local links and headings, including incoming links to moved material. Follow changed links to see whether the destination answers the question implied by the label.
-- Compare the [README](../README.md), [guide](../setup.md) and [core](../lode-working.md). Check the [software](../profiles/software.md) and [research](../profiles/research.md) examples against the [sample `AGENTS.md`](../setup.md#what-to-customise). Resolve example paths from the files they illustrate.
+- From the root with Git and Python 3.10+, install [dependencies](../tools/requirements.txt) once with `python -m pip install -r tools/requirements.txt`.
+- Run [`python -B tools/check_repository.py`](../tools/check_repository.py) for local links, headings, startup lines and example paths. After checker changes, run [`python -B -m unittest discover -s tools`](../tools/test_check_repository.py).
+- Review the diff, new files and whitespace. [Check by hand](design-decisions.md#why-a-repository-checker) that changed links, including links to moved material, answer the reader’s question.
+- Compare the [README](../README.md), [guide](../setup.md) and [core](../lode-working.md). Check the [software](../profiles/software.md) and [research](../profiles/research.md) examples against the [sample `AGENTS.md`](../setup.md#what-to-customise).
 - Test a changed rule where it matters. For example, can an agent repair a link during a review while leaving a disputed claim open?
 - When setup changes, try the affected routes with the local guide, even between revisions.
 

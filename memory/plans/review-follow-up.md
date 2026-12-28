@@ -1,6 +1,6 @@
 # Follow-up to the December review
 
-**Next · 28 December 2026.** Colin chose [item 2](#2-keep-a-small-repository-checker) first. The other items remain proposals. The review at `f8858a6` reduced [startup reading](../verification.md#reading-costs) by 13–17%.
+**28 December 2026.** [Item 2](#2-keep-a-small-repository-checker) is complete. The other items remain proposals. The review at `f8858a6` reduced [startup reading](../verification.md#reading-costs) by 13–17%.
 
 ## 1. Compare behaviour in fresh sessions
 
@@ -16,25 +16,15 @@ Optional local references in the review worktree include the older billing runs 
 
 ## 2. Keep a small repository checker
 
-**Starting point.** Decide which [routine checks](../verification.md#routine-checks) justify a permanent tool for maintainers. The review used disposable Python scripts. No implementation or language has been agreed. Adopting projects should need no extra tooling.
+**Completed · 28 December.** See the [routine checks](../verification.md#routine-checks) and [design and limits](../design-decisions.md#why-a-repository-checker). The [tests](../../tools/test_check_repository.py) cover retired headings, startup drift and example paths. The [setup and upgrade rehearsal](../verification.md#revision-2-rehearsal) stays separate.
 
-Start with the checks that can run locally without changing the checkout.
-
-1. Resolve local links and heading fragments from the referring file. Report the file, line and failing target. Check links from across the project, including [links to retired headings](../verification.md#links-across-core-revisions).
-2. Compare the [startup template](../../setup.md#what-to-customise) with this repository’s `AGENTS.md` and both profiles. Check the startup lines alone so local rules can differ.
-3. Check examples in the projects they illustrate. The [monthly report](../../setup.md#monthly-report-example) query resolves from `memory/summary.md` to `reports/demand.sql`. The [billing plan](../../profiles/software.md#maintaining-an-energy-billing-service) links back from `memory/plans/invoice-reprints.md` to `../summary.md#map`.
-
-**Cases to repeat.** The reconstructed checks caught a retired heading in `CONTRIBUTING.md`, altered startup instructions in the research profile and a missing report query. All three passed after repair. The startup mismatch named the profile but gave no line or differing text. Use that case to improve diagnostics. Reviewers still need to judge whether a link answers the reader’s question.
-
-The [setup and upgrade rehearsal](../verification.md#revision-2-rehearsal) supplies further cases. Keep it separate from quick checks unless its extra work proves worthwhile. The original audit approximated Markdown headings and assumed a fixed file count. Neither is a reliable test of future edits.
-
-Reconstructed examples are available locally in `tmp/checker-handover/` in the review worktree. They are optional, ignored by Git and absent from clean checkouts.
+On Windows with Python 3.15, clean Git exports with `core.autocrlf` on and off passed without scratch files. We introduced six faults in each export. The checker reported all six together, including an ignored target, a deleted image and a query missing from the example but present in the repository. Both exports passed after repair. Checks left files and Git metadata unchanged.
 
 ## 3. Reconsider splitting the verification notes
 
 At `f8858a6`, the [procedures and introduction](../verification.md#procedures) took 5.3 KB and the [evidence](../verification.md#evidence) 10.0 KB with LF endings. Five files, including the README, contained 18 links to evidence headings. We [kept the sections together](../design-decisions.md#why-a-short-summary-and-familiar-names) because `AGENTS.md` already leads straight to routine checks.
 
-Compare both layouts on two questions. What must we check before publication? Why check upgrade links outside `AGENTS.md`? Keep the direct routes to both answers. Use item 2 to check incoming links if the checker is available.
+Compare both layouts on two questions. What must we check before publication? Why check upgrade links outside `AGENTS.md`? Keep the direct routes to both answers. Run the [repository checker](../verification.md#routine-checks) for incoming links.
 
 ## 4. Test further cuts to the core
 

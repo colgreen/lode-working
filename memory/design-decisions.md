@@ -103,6 +103,12 @@ Colin hesitated to ask colleagues to adopt Lode Coding’s `lode/` name. [`memor
 
 Git lets people review the work and its rationale together and recover earlier versions. Decisions should still make sense without Git history. Markdown works with ordinary text tools. [Link to other formats](../lode-working.md#explain-the-topic) when useful, such as CSV for filtering a large table.
 
+### Why a repository checker?
+
+[Upgrades broke links](verification.md#links-across-core-revisions) outside `AGENTS.md`. The [checker](verification.md#routine-checks) scans tracked and visible untracked Markdown offline. It skips symlinks and external URLs. Review unusual anchors and link meaning by hand.
+
+In tests the reconstructed audit missed a broken reference link and accepted startup text in the wrong block. We now parse each example in a separate in-memory project. The parser’s anchors plugin handles GitHub-style headings. `github-slugger` 0.0.3 failed to import on Python 3.15. Adopters need no extra tools.
+
 ### Why link to the Lode from the README?
 
 People browsing a project need a route to its decisions and evidence. [Setup](../setup.md#finish-setup) prefers a link. In [Redzen](redzen-trials.md#the-readme-in-the-nuget-package), the package omitted the Lode, breaking a link that worked in the checkout. A source path served both audiences. Projects can also [package a separate README](https://learn.microsoft.com/en-us/nuget/reference/msbuild-targets#packagereadmefile).
