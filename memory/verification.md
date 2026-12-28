@@ -75,50 +75,38 @@ The core shrank by 1,972 characters from Revision 1 to `870eb5c`, about 493 toke
 
 The [railway evidence](railway-evidence.md#starting-files) and the cited revisions reproduce the 14% reduction in initial reading. Recalculating later estimates would require intermediate files preserved only in extracts here. We kept the reported figures because the comparison explains how they were estimated and rounding would leave that limitation unchanged.
 
-Startup totals count the core, local instructions and summary once each, in characters with LF endings. They exclude further reading, tool overhead, caching and upkeep. At `4dbd968` the core accounted for 90–94% of the three examples and 78% of the maintainer total.
+For the startup baseline at `4dbd968`, we counted the core, local instructions and summary once each, in characters with LF endings. Totals exclude further reading, tool overhead, caching and upkeep.
 
 | Project | Core | Local instructions | Summary | Total characters | Approximate tokens |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **`1f47ccf`** | | | | | |
-| Monthly report | 10,678 | 221 | 447 | 11,346 | 2,837 |
-| Billing | 10,678 | 522 | 572 | 11,772 | 2,943 |
-| Railway | 10,678 | 492 | 682 | 11,852 | 2,963 |
-| Maintainers | 10,678 | 897 | 3,150 | 14,725 | 3,681 |
-| **`4dbd968`** | | | | | |
 | [Monthly report](../setup.md#monthly-report-example) | 10,755 | 221 | 447 | 11,423 | 2,856 |
 | [Billing](../profiles/software.md#maintaining-an-energy-billing-service) | 10,755 | 522 | 781 | 12,058 | 3,015 |
 | [Railway](../profiles/research.md#writing-a-railway-history) | 10,755 | 496 | 682 | 11,933 | 2,983 |
 | Maintainers | 10,755 | 897 | 2,161 | 13,813 | 3,453 |
-| **`e664a6c`** | | | | | |
-| Maintainers | 11,126 | 897 | 2,494 | 14,517 | 3,629 |
 
 At `1f47ccf`, moving plan closure, periodic reviews and handovers out of the core would have saved at most about 495 tokens per read. We kept [one core](design-decisions.md#why-one-core) so those rules remain easy to find and update.
 
 #### Startup reads in Codex
 
-On 22 December 2026 we tested four openings in 36 fresh [billing](../profiles/software.md#maintaining-an-energy-billing-service) sessions. Each log showed the full `AGENTS.md` in context and again in one explicit read. Timing varied. All answers distinguished the agreed fix from the open proposal. We removed the filename for clarity. In a separate test Codex found `docs/handover.md` and recommended `AGENTS.md` for a spelling rule.
+On 22 December 2026 we tested four versions of the core’s opening in 36 fresh billing sessions. Codex reread the preloaded `AGENTS.md` every time. All replies distinguished the agreed fix from the open proposal. For clarity, we left the filename to [setup](../setup.md#what-to-customise).
 
-Of 12 replies to “Where were we up to?”, 11 reported rerunning tests and one reported being unable to run them. Median elapsed time was about 50 seconds. Of 24 replies that also covered updating the billing guide, 19 reported running tests and one reported being unable to. The [trial data](startup-trial.jsonl) covers one model with preloaded instructions. It cannot tell us how much time rereading took or whether the instructions prompted the test runs.
+Of 12 replies to “Where were we up to?”, 11 reported rerunning tests and one reported being unable to. The [trial data](startup-trial.jsonl) covers one model with preloaded instructions. It cannot establish how much time rereading took or whether the instructions prompted the test runs.
 
-Runs 14, 16 and 25 noticed that the test supplied an invoice with a charge of £25 and no saved rate. Returning that charge alone would pass the test. On 27 December we revised the [fictional example](../profiles/software.md#maintaining-an-energy-billing-service) so residents can check how their bill was calculated. The revised test issues an invoice, changes the tariff and checks both the rate and charge on the reprint. The plan also calls for checking the saved rate directly because the output alone cannot establish how the service obtained it. The trial data still describes the original example.
+Runs 14, 16 and 25 flagged that the original test supplied the £25 charge. Returning it would pass without saving the rate. On 27 December we revised the [billing example](../profiles/software.md#maintaining-an-energy-billing-service) so residents could check how their bill was calculated. The plan calls for checking the saved rate directly because a correct reprint alone cannot prove it was saved.
 
 #### Maintainer sessions
 
-In December 2026 we shortened the summary by moving detail to subject entries. [Full adoption](design-decisions.md#why-use-the-working-copy-here) then added the core to startup reading. Grouping related links in the map between `cc6e35f` and `e077853` cut the summary from 350 to 315 words. The map went from 19 links to 12 while retaining all 11 destinations. We could still resume the review, find the reason for one core and check the Redzen decision.
-
-**Cost of links to proposals.** At `e077853`, simulating removal of the entire field trials file broke 14 links in ten documents, including six links from five archived plans. Removing one proposal at a time broke at most one archived link. Those counts tell us little about repair time. We kept [useful direct links](design-decisions.md#why-keep-some-plans).
+Grouping related links at `e077853` shortened the summary while keeping all 11 files in the map. We could still resume the review, find why we kept one core and check what Redzen adopted.
 
 ### Setup examples
 
-By 19 December 2026 (`cc90ec1`), six temporary projects had passed file, licence and link checks in clean checkouts. Two kept local rules and used `docs/handover.md`. We lack the exact inputs. The guide has since changed and [unaided adoption](plans/field-trials.md#first-time-adoption) remains untested.
-
-On 22 December 2026 we traced the guide from an empty folder and from a project with an existing handover. We tried an update in memory. Comparing file contents exposed a local rule despite a matching revision number. With simulated approval we moved that rule to `AGENTS.md` and checked that the handover and project licence survived. A separate check caught a link to a missing scratch file.
+In a simulated [upgrade](../setup.md#updating-the-core) on 22 December 2026, the revision numbers matched, but comparing the files revealed a local rule. A separate check caught a link to a missing scratch file. [Unaided adoption](plans/field-trials.md#first-time-adoption) remains untested.
 
 #### What reaches a checkout?
 
-A link can work locally even when its target is missing from the Git index. With the [monthly report](../setup.md#monthly-report-example) and stand-in files, staging only the root files omitted the summary. Adding the summary made the handover reachable. In another disposable project we deliberately ignored `/reports/` and `*.local.md`. Staging all visible files still left the report query out of an export of the index. Ordinary Git status also missed `memory/notes.local.md`.
+In the [monthly report](../setup.md#monthly-report-example) trial, staging only the root files omitted the summary. In another trial, staging all visible files still omitted an ignored report query.
 
-These tests showed what Git included. We had no evidence of assistants overlooking ignored sources in adopting projects. We kept the [setup checks](../setup.md#verify-the-setup) and [reporting of files to commit together](../setup.md#report-to-the-user). Requiring a staged snapshot or an access check on every reference would add work without a demonstrated benefit.
+We kept the [Git visibility checks](../setup.md#verify-the-setup) and [advice on which files to commit together](../setup.md#report-to-the-user). We found no evidence that requiring a staged snapshot or checking access to every reference would justify the extra work.
 
 #### Line endings
 
@@ -126,21 +114,19 @@ Git preserved both Revision 1 files byte for byte here with `core.autocrlf` on a
 
 ### Links across core revisions
 
-In simulated upgrades from `revision-1` to `186b6b3`, both [sample layouts](../setup.md#what-to-customise) retained valid startup links. Three test links in each summary broke. The link about closing plans needed the more specific of two new headings.
-
 | Revision 1 target | Where to check now |
 | --- | --- |
 | `#start-from-the-project-record` | [Start with the Lode](../lode-working.md#start-with-the-lode) |
 | `#explain-the-subject` | [Explain the topic](../lode-working.md#explain-the-topic) |
 | `#let-plans-evolve` | [Working with plans](../lode-working.md#working-with-plans) or [Close plans](../lode-working.md#close-plans) |
 
-On 22 December we left the check implicit in setup because we had only seen a broken example link. The [upgrade rehearsal](#revision-2-rehearsal) showed why that was insufficient. Following links from `AGENTS.md` can miss a contributor guide entirely. The [upgrade instructions](../setup.md#updating-the-core) now explicitly cover links from elsewhere in the project.
+On 22 December we left the link check implicit because we had seen only a broken example link. During the [upgrade rehearsal](#revision-2-rehearsal), startup links worked while three links in each `CONTRIBUTING.md` broke. [Setup](../setup.md#updating-the-core) now explicitly covers links from elsewhere in the project.
 
-On 27 December we repeated the upgrade in memory from `revision-1` to the core at `73151df` in the default, `docs/` and billing layouts. In each layout the startup links worked, the three test links in `CONTRIBUTING.md` broke and all links resolved after repair. The link about retiring a plan now points to [Close plans](../lode-working.md#close-plans).
+On 27 December we reproduced this in the default, `docs/` and billing layouts (`revision-1` to `73151df`). All links resolved after repair. The link about retiring a plan needed [Close plans](../lode-working.md#close-plans).
 
 ### Resuming the repository review
 
-On 22 December 2026, at `22a7d30`, a fresh Codex session answered “Where were we up to?” with 11 findings settled and the seven open topics in order. They concerned startup, long-term use, strategy, file inclusion, setup routes, investigation scope and revisions. Colin gave no file hint. The session already contained `AGENTS.md`, as did the [railway sessions](railway-comparison.md#how-the-comparison-worked). That limits what we can conclude about [automatic discovery](design-decisions.md#why-rely-on-automatic-discovery).
+On 22 December 2026 (`22a7d30`), Colin asked a fresh Codex session “Where were we up to?” without naming any files. It identified 11 settled findings and listed all seven open topics in order. As in the [railway trials](railway-comparison.md#how-the-comparison-worked), `AGENTS.md` was already in context, limiting what we can conclude about [automatic discovery](design-decisions.md#why-rely-on-automatic-discovery).
 
 ### Trial adoptions
 
@@ -153,10 +139,6 @@ On 19 December 2026 three projects adopted [Revision 1](../CHANGELOG.md) on thei
 | [Redzen](redzen-trials.md#what-redzen-adopted) | `160b0ec` → `ff13eb3` | Trial 02 preserved evidence of a truncation risk and left the remedy open. Trial 01 supplied a worked Base64 example. |
 
 **Uncommitted work at adoption.** The first cartpole-physics and Redzen trials still held uncommitted changes in `lode-working-trial`. The second worktrees used `lode-working-trial-02`. Removing worktrees was a separate decision. Recheck their state and [protect any remaining work](../lode-working.md#protect-uncommitted-work) before cleanup.
-
-### Redzen retrieval
-
-With host instructions but no file hint, one fresh assistant used a worked example to explain a stream flush. Another traced a truncation risk from summary to code and left the remedy open. See the [first answers](redzen-trials.md#first-answers) and [how we checked them](redzen-trials.md#fresh-session-comparison).
 
 ### piook setup
 

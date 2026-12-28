@@ -1,6 +1,6 @@
 # Shorten the README
 
-**Closed · 28 December 2026.** The [README](../../../README.md) went from 977 words to 876. We kept the optimisation example and the explanation of the agent’s responsibilities. The original aim was 700–750 words. No further cuts were agreed.
+**Closed · 28 December 2026.** The [README](../../../README.md) went from 977 words to 876 at `e664a6c`. We kept the optimisation example and the explanation of the agent’s responsibilities. The original aim was 700–750 words. No further cuts were agreed.
 
 ## What changed
 
@@ -13,21 +13,9 @@
 | [About this repository](../../../README.md#about-this-repository) and [Licence](../../../README.md#licence) | 34 | 34 |
 | **Total** | **977** | **876** |
 
-Counts include headings and the setup request. The 363 words recorded for Getting started during editing came from an intermediate draft. Both final sections stayed unchanged.
+Readers reached the shop importer dialogue after 373 words, down from 403. We kept the setup request and simplified the offline instructions. The design notes explain the [opening](../../design-decisions.md#how-the-readme-introduces-lode-working), [choice of examples](../../design-decisions.md#example-selection) and [where readers learn about the agent’s authority](../../design-decisions.md#who-chooses-what-the-assistant-maintains).
 
-### Why the introduction grew
-
-The [opening](../../../README.md) now illustrates the [range of knowledge a Lode can hold](../../design-decisions.md#how-the-readme-introduces-lode-working). The optimisation example shows the value of an investigation that leaves the code unchanged. Recording how performance varied with dataset size helps a future reader see when to reconsider the decision. The introduction also explains how writers can trace conclusions back to evidence. The railway history example stays in the [research profile](../../../profiles/research.md).
-
-### How readers decide whether to adopt the method
-
-Four first-person examples help readers recognise problems before they read about the agent’s responsibilities. The section closes by asking readers to consider how well they and their agent already find and use project knowledge.
-
-Readers reach the shop importer dialogue after 373 words, down from 403. The agent consults the Lode unprompted. The updated entry preserves [the owner’s reasoning](../../design-decisions.md#example-selection) about why both versions needed delivery dates and why the team still plans to retire version 1.
-
-### How readers get started
-
-We kept the setup request and simplified the offline instructions. [What to tell your agent](../../../README.md#what-to-tell-your-agent) separates new and existing projects and explains what the [initial investigation](../../../setup.md#build-the-initial-lode) can reveal. [What to expect](../../../README.md#what-to-expect) lists the default files and explains the agent’s authority to reorganise the Lode and delete completed plans.
+To reproduce the counts, split the Markdown source at whitespace and count each item containing a letter or digit. This includes headings and the setup request.
 
 ## Checks
 
