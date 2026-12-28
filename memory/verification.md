@@ -43,7 +43,7 @@ For [conflicts](../lode-working.md#discuss-discrepancies-before-acting), try a r
 
 ### Finding an earlier decision
 
-When focus shifts, trace a decision by topic from the README or contents. Can a fresh agent find the same reasons, evidence and definitions from the summary? Before replacing it, [check what it alone records](core-comparison.md#what-survived-a-change-of-summary).
+When focus shifts, trace a decision by topic from the README or contents. Can a fresh agent find the same reasons, evidence and definitions from the summary without opening an archived plan? Before replacing the summary, [check what it alone records](core-comparison.md#what-survived-a-change-of-summary).
 
 ### Record trial versions
 
@@ -62,6 +62,12 @@ Separate the effects of the method, local rules and agent where possible. One ru
 ## Evidence
 
 Keep findings that explain a check, decision or risk. Include versions and limits. Record decisive facts or link to exact versions of changing sources.
+
+### Repository checker trials
+
+On 28 December 2026 we tested the [checker](../tools/check_repository.py) on Windows with Python 3.15. Clean Git exports with `core.autocrlf` on and off passed without scratch files.
+
+We introduced six faults in each export. The checker reported all six in one pass, including an ignored target, a deleted image and a query missing from the example but present in the repository. Both exports passed after repair. The checker left files and Git metadata unchanged.
 
 ### Revision 2 rehearsal
 
@@ -90,7 +96,9 @@ At `1f47ccf`, separating plan closure, periodic reviews and handovers would have
 
 #### Startup reads in Codex
 
-The [trial data](startup-trial.jsonl) starts with the configuration, prompts and example files from 22 December 2026. Each subsequent line records one session’s reads, timing, token counts and reply. Filter by `question` for billing recaps (`restart`), billing guide questions (`guide`) or the handbook in `docs/` (`layout`, run 37).
+The [trial data](startup-trial.jsonl) starts with the configuration, prompts and example files from 22 December 2026. Each subsequent line records one session’s reads, timing, token counts and reply. Filter by `question` for the 12 billing recaps (`restart`), 24 guide questions (`guide`) or the handbook in `docs/` (`layout`, run 37).
+
+All 37 replies differ. Keeping the 41 KB file lets readers check what each agent said without adding to routine startup reading.
 
 On 28 December we matched the 36 billing projects to the software profile at `e710c10` and the first record’s `extraFiles`. Each core had six guide questions and three recaps. In the data, `current` means `e710c10`, `shorter` means `6bcbd7e` and `noFilename` means `88226d1`. For `proposed`, insert `proposedAddition` after the first sentence under “Start with the Lode” in `e710c10`.
 
@@ -101,6 +109,24 @@ On 28 December we matched the 36 billing projects to the software profile at `e7
 #### Maintainer sessions
 
 At `e077853`, grouping links shortened the summary while keeping all 11 files in the map. To check a shorter summary, try resuming work, finding [why one core](design-decisions.md#why-one-core) and checking [what Redzen adopted](redzen-trials.md#what-redzen-adopted).
+
+### README length
+
+The [README review](design-decisions.md#how-the-readme-introduces-lode-working) closed on 28 December 2026 at `e664a6c` with 876 words. A later edit at `f8858a6` brought it within the original 700–750 word target.
+
+| Words in [README.md](../README.md) | `6ff83eb` | `e664a6c` | `f8858a6` |
+| --- | ---: | ---: | ---: |
+| Introduction | 94 | 202 | 150 |
+| [Would Lode Working help your project?](../README.md#would-lode-working-help-your-project) | 278 | 166 | 119 |
+| [How it works in practice](../README.md#how-it-works-in-practice) | 218 | 216 | 195 |
+| [Getting started](../README.md#getting-started) | 353 | 258 | 258 |
+| [About this repository](../README.md#about-this-repository) and [Licence](../README.md#licence) | 34 | 34 | 24 |
+| **Total** | **977** | **876** | **746** |
+| Words before the shop importer dialogue | 403 | 373 | 274 |
+
+Split the Markdown source at whitespace. Count each item containing a letter or digit, including headings and the setup request. For the last row, stop before the first `**You**`.
+
+We checked both entry points (the introduction and the [setup shortcut](../README.md#getting-started)) against the guide and core, then ran the [routine checks](#routine-checks). The [first-time adoption exercise](plans/field-trials.md#first-time-adoption) remains a separate, optional field trial.
 
 ### Setup examples
 

@@ -21,7 +21,9 @@ The optimisation example shows why [recording a finding](../lode-working.md#revi
 
 The [four first-person examples](../README.md#would-lode-working-help-your-project) help readers recognise their own difficulties. The last illustrates why documenting a decision can be insufficient. Explain how the agent finds it, who keeps it current and what the owner reviews.
 
-Use “AI agent” at entry points, then “agent”. Leave procedures to [setup](../setup.md) and the core, and [reading estimates](verification.md#reading-costs) to maintainers. The [December review](plans/archive/shorten-readme.md) records the original cuts.
+Use “AI agent” at entry points, then “agent”. Leave procedures to [setup](../setup.md) and the core, and [reading estimates](verification.md#reading-costs) to maintainers.
+
+In the [28 December 2026 review](verification.md#readme-length) we kept the optimisation example, the [explanation of the agent’s responsibilities](#who-chooses-what-the-assistant-maintains) and the setup request. We simplified the offline instructions. Despite a longer introduction, the [shop importer dialogue](#example-selection) began 30 words earlier.
 
 ### Example selection
 
@@ -107,7 +109,9 @@ Git lets people review the work and its rationale together and recover earlier v
 
 [Upgrades broke links](verification.md#links-across-core-revisions) outside `AGENTS.md`. The [checker](verification.md#routine-checks) scans tracked and visible untracked Markdown offline. It skips symlinks and external URLs. Review unusual anchors and link meaning by hand.
 
-In tests the reconstructed audit missed a broken reference link and accepted startup text in the wrong block. We now parse each example in a separate in-memory project. The parser’s anchors plugin handles GitHub-style headings. `github-slugger` 0.0.3 failed to import on Python 3.15. Adopters need no extra tools.
+The reconstructed audit missed a broken reference link and accepted startup text in the wrong block. We now parse each example as a separate in-memory project. In the [checker trials](verification.md#repository-checker-trials), a query existed here but was missing from the example.
+
+The parser’s anchors plugin handles GitHub-style headings. `github-slugger` 0.0.3 failed to import on Python 3.15. Adopters need no extra tools.
 
 ### Why link to the Lode from the README?
 
@@ -125,7 +129,11 @@ Our summary once led straight to the next trial while the reason for [one core](
 
 The 22 December review proposed a split (`303fcff`, finding 15). Moving evidence would leave the same history to maintain. We cut 20.6 KB to 9.9 KB, keeping all 17 sections linked from elsewhere (`4689f2e`).
 
-We reconsidered on 28 December (`d58cbc0`, `73196bb`). `AGENTS.md` already led to routine checks. In a later trial both layouts preserved direct links from the [summary](summary.md). We kept the [checklist](verification.md#before-publishing-a-revision) beside its three evidence sections. Revisit if whole-file reads prove costly.
+We reconsidered on 28 December (`d58cbc0`, `73196bb`). At `f8858a6`, five files linked to evidence headings 18 times. In a disposable copy of `df3ed17`, moving the [evidence](verification.md#evidence) to `memory/verification-evidence.md` broke 25 links from six other files and seven within the original. The [checker](verification.md#routine-checks) caught all 32 and passed after repair.
+
+With LF endings and navigation, the 16.0 KB file became 5.8 KB of procedures and 10.6 KB of evidence. Reading only the procedures saved 10.2 KB. We didn’t measure reading time.
+
+In both layouts `AGENTS.md` led to routine checks and the [summary](summary.md) linked directly to [release checks](verification.md#before-publishing-a-revision) and [upgrade evidence](verification.md#links-across-core-revisions). We kept the checklist beside its evidence. Reconsider if reading the whole file proves costly.
 
 ### Why keep scratch space separate?
 
@@ -177,6 +185,8 @@ Our summary once pointed to a discussion after the plan had moved on to a trial.
 
 ### Why keep some plans?
 
-After recording decisions, reasons and results by topic, keep a [closed plan](../lode-working.md#close-plans) only if the whole account still helps. The [README review](plans/archive/shorten-readme.md#what-changed) preserves a section-by-section comparison and distinguishes [completed checks](plans/archive/shorten-readme.md#checks) from a proposed exercise.
+After recording decisions, reasons and results by topic, keep a [closed plan](../lode-working.md#close-plans) only if the whole account still helps. We retired the README plan once the [design notes](#how-the-readme-introduces-lode-working) and [word counts](verification.md#readme-length) covered the review.
+
+The [review of core behaviour and verification](plans/archive/2026-12-28-core-behaviour-and-verification-review.md) still helps readers trace five decisions across several drafts. Its filename includes the date and subject because several reviews can cover the same revision.
 
 When we retired the setup review, we lost the [reason for leaving an upgrade check implicit](verification.md#links-across-core-revisions) and recovered it from Git. [Lasting decisions](../lode-working.md#working-with-plans) include choices to leave things as they are.

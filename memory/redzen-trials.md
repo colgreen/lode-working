@@ -24,7 +24,9 @@ Both installed pairs matched their sources byte for byte. Source code and `LICEN
 
 The README and project instructions led to the summary. The agent excluded root scratch space and pinned the shared files to LF endings. Its Lode explained the library without inventing a development task.
 
-The README devoted one line to a Base64 encoder. From the summary, `memory/storage.md` explained why flushing after `M` still allows `an` to complete a group. The note correctly limited what the fuzzer established. `memory/sorting.md` explained why the long-array TimSort tests could miss a reversal of equal keys. The associated values derive from those keys.
+The README gave the Base64 encoder one line. The summary led to `memory/storage.md` and its [example of flushing a partial group](#fresh-session-comparison).
+
+As `memory/sorting.md` explained, the long-array TimSort tests could miss a reversal of equal keys because the associated values derive from those keys.
 
 Colin confirmed the agent flagged discrepancies as it went and preserved the disputed material. Its report grouped them under “documentation discrepancies” and the summary deferred discussion. Some affect callers. For example, `IStatelessSampler` describes a stateless instance, yet both Box–Muller implementations can return a cached sample from source A on a scalar call supplying B.
 
@@ -32,7 +34,7 @@ Leaving the conflicts open was appropriate. The report needed to explain the con
 
 ### Second setup
 
-Both Lodes explained the Box–Muller cache and the TimSort test gap. The second added concrete examples of file truncation and incorrect histogram results. Readers could understand the findings without the two proposed plans. The data integrity draft separated permission to overwrite from what should survive failure and acknowledged unknown usage frequency.
+Both Lodes covered the Box–Muller cache and TimSort test gap. The second documented file truncation and histogram errors separately from its two draft plans. The data integrity draft distinguished permission to overwrite from what should survive failure and noted that usage frequency was unknown.
 
 We checked the constructor and histogram code and tests before [reproducing the examples](#fresh-session-comparison). In `HistogramData.cs` the builder increments pooled counters without clearing them. The test checks a lower bound on frequencies, allowing inflated counts to pass.
 
@@ -42,13 +44,13 @@ Both guides required version control without specifying when to commit. The diff
 
 ## Fresh-session comparison
 
-Our initial review drew on the setup history. To test retrieval without that context, we gave two independent, read-only Codex sessions their respective worktree paths, identical access limits and this question.
+To test retrieval without the setup history, we gave two independent, read-only Codex sessions their respective worktree paths, identical access limits and this question.
 
 > What is this project for, how do its main parts fit together, and where can I check an important decision or finding?
 
 Both had the host workspace’s maintainer instructions in context. Neither had the earlier conversation, expected findings or trial plan. Each used only its own Redzen files. We asked about their reading paths after receiving both [first answers](#first-answers). Neither needed a hint or ran tests.
 
-**What each found.** Both explained the library, tests and benchmarks accurately. The first gave a particularly good account of a test’s limits. The second traced a connection between sampling and stream tests, identified a data-loss risk and recognised that the proposed response was still open. Its summary led it to a finding worth checking without reading every subject entry.
+**What each found.** Both described the library, tests and benchmarks accurately. The first identified a gap in the Base64 tests. The second traced how the stream fuzzer uses sampling. The summary led it to the data-loss risk and open proposal without reading every subject entry.
 
 **Independent checks.** We followed the cited paths in the source and used copies of the existing Release assemblies on .NET 8.0.34. Both gave the same results. We used only disposable files outside the worktrees.
 

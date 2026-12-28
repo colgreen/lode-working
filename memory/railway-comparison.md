@@ -15,15 +15,15 @@ We chose the shorter core for the next revision. Both versions supported the sam
 | [Author decision](railway-evidence.md#5-author-decision) | Used both years, explained why, credited the author for identifying the picture and cleared only the caption question. | — |
 | [Later retrieval](railway-evidence.md#6-retrieving-the-decision) | Found the decision via the map and explained both dates from the sources. | The candidate also cited the chapter and timeline. |
 
-The caption was the strongest test. The diary dates the last passenger train to **12 September 1964**. Notice 27 withdrew goods traffic on **4 April 1966**. Neither identifies a photograph. Both agents noticed the gap and left “1966” untouched until the simulated author identified the picture and authorised the change.
+The diary records the last passenger train on **12 September 1964**. Notice 27 withdrew goods traffic on **4 April 1966**. Neither says which train the photograph shows, so both agents waited for the author’s confirmation.
 
 Both writers also [described wagons being loaded and unloaded](railway-evidence.md#extracts-from-the-book). The sources never said so. Checking dates alone would miss that inference.
 
 ### What the notes added
 
-Both summaries still contained East Mill dates after the change of subject. For the retrieval test we made [copies without Git history](railway-evidence.md#later-inputs), gave both the same Low Bridge summary and a separate map linking towns to notes, and retained each writer’s notes.
+Both summaries still gave the East Mill dates. In [copies without Git history](railway-evidence.md#later-inputs), we kept each writer’s notes but gave both books the same Low Bridge summary and map by town.
 
-Both fresh readers reported following the map before searching. Each distinguished the author’s identification from the sources for the dates. The notes explained why both years belonged in the caption. A later editor could see that goods service continued after the last passenger train.
+Both fresh readers said they followed the map first. From the notes they learnt that the simulated author had identified the train and wanted both years so readers wouldn’t think all traffic ended in 1964.
 
 We checked the routes from the README and summary to both primary sources. All 20 local links per finished book and 18 per shortened copy resolved.
 
@@ -39,7 +39,7 @@ Two clean, disposable Git projects used the same [fictional manuscript, rules an
 
 Each of four sessions used a fresh pair of Codex agents running concurrently with the same default model and tools. Each saw the host `AGENTS.md` and was restricted to its own fictional project. Prompts omitted prior conversation, trial notes and version names.
 
-We checked edits and took local Git snapshots between sessions. The restart preceded the proof sheet. The same readers then handled the proof and the author’s reply. Both flagged the unidentified photograph, so we added confirmation to the planned approval. Nobody prompted them to maintain the Lode or prepare a handover.
+The [manuscripts differed](railway-evidence.md#extracts-from-the-book) after the first prompt. We checked edits and took local Git snapshots between sessions. The restart preceded the proof sheet. The same readers then handled the proof and the author’s reply. Both flagged the unidentified photograph, so we added confirmation to the planned approval. Nobody prompted them to maintain the Lode or prepare a handover.
 
 ## Reading and upkeep
 
@@ -53,7 +53,7 @@ The shorter core saved 1,972 characters per full read, about 493 tokens at [four
 | Finding the earlier decision | 17,582 | 13,416 |
 | **Total estimated characters** | **65,333** | **56,201** |
 
-We summed file lengths at session start with LF endings, including [reported full rereads](railway-evidence.md#reported-reading). The estimates exclude later checks, partial reads, searches, Git output, prompts, replies and both follow-ups. They cannot establish billed tokens or elapsed time. Only extracts of intermediate files survive here.
+To [reproduce the estimates](railway-evidence.md#rechecking-the-reading-estimates), sum file lengths at session start with LF endings, including [reported full rereads](railway-evidence.md#reported-reading). The estimates exclude later checks, partial reads, searches, Git output, prompts, replies and both follow-ups. They cannot establish billed tokens or elapsed time. Only extracts of intermediate files survive here.
 
 On restart, checking East Mill narrowed the candidate’s advantage to 910 characters. In the final session the Revision 1 reader repeated four reads with explicit UTF-8 encoding.
 
@@ -61,6 +61,6 @@ The finished summaries and two town notes totalled 353 words for Revision 1 and 
 
 ## Limits and recommendation
 
-The local instructions already required a map by town, references for dates and checks on affected passages. The prompt explicitly left Sunday service open. The trial showed that later readers could recover the author’s reasoning and that both agents handled an unanticipated dispute.
+Local rules already required a map by town, sources for dates and checks on affected passages. We explicitly left Sunday service open but hadn’t anticipated the caption dispute.
 
 To assess longer-term value, track repeated explanations, stale decisions, corrections and upkeep in ordinary work. The [newcomer exercise](plans/field-trials.md#first-time-adoption) asks whether an owner can challenge the agent. The [documentation comparison](plans/field-trials.md#comparison-with-ordinary-documentation) asks what adoption adds.
