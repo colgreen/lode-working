@@ -89,6 +89,8 @@ Startup totals count the core, local instructions and summary once each, in char
 | [Billing](../profiles/software.md#maintaining-an-energy-billing-service) | 10,755 | 522 | 781 | 12,058 | 3,015 |
 | [Railway](../profiles/research.md#writing-a-railway-history) | 10,755 | 496 | 682 | 11,933 | 2,983 |
 | Maintainers | 10,755 | 897 | 2,161 | 13,813 | 3,453 |
+| **`e664a6c`** | | | | | |
+| Maintainers | 11,126 | 897 | 2,494 | 14,517 | 3,629 |
 
 At `1f47ccf`, moving plan closure, periodic reviews and handovers out of the core would have saved at most about 495 tokens per read. We kept [one core](design-decisions.md#why-one-core) so those rules remain easy to find and update.
 
