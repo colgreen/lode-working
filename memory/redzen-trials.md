@@ -1,44 +1,48 @@
 # Redzen setup and retrieval trials
 
-**Result · 19 December 2026.** Two fresh readers traced findings to the code. We kept the second Lode because it documented a risk of data loss and left the remedy open. We added the first Lode’s worked Base64 example. Neither trial measured the benefit over the README alone.
+**19 December 2026.** We adopted trial 02 because it recorded a data-loss risk and left the remedy open. We added trial 01’s worked Base64 example. Fresh readers traced findings to the code in both trials. Neither trial measured the benefit over the README alone.
 
-[Setup conditions](#setup-conditions) · [Fresh-session comparison](#fresh-session-comparison) · [First answers](#first-answers) · [What Redzen adopted](#what-redzen-adopted)
+[Setups](#setup-conditions) · [Fresh sessions](#fresh-session-comparison) · [Adoption](#what-redzen-adopted) · [Package README](#the-readme-in-the-nuget-package) · [First answers](#first-answers)
 
 ## Setup conditions
 
-Both trials started from Redzen `160b0ec`. Trial 01 used Lode Working `cc90ec1` and trial 02 used `b5329e1`. Both predate the [default to leave changes uncommitted](../lode-working.md#protect-uncommitted-work). Each setup used a separate directory containing only `setup.md`, `lode-working.md`, `LICENSE`, `profiles/software.md` and `profiles/research.md`. The request gave no follow-up task.
+Both worktrees started at Redzen `160b0ece6664ad4d44cb3c8e74e9688927489d65` with a README catalogue and no `AGENTS.md`. Each used a separate directory containing only `setup.md`, `lode-working.md`, `LICENSE` and the software and research profiles. We supplied the path and no follow-up task.
 
 > Please set up Lode Working in this Redzen checkout using the setup guide at `<full path to setup.md>`.
 
+| Check | First setup | Second setup |
+| --- | --- | --- |
+| Lode Working | `cc90ec1` | `b5329e1` |
+| Redzen branch | `lode-working-trial` | `lode-working-trial-02` |
+| Changes | 12 files staged, uncommitted | 17 files committed locally as `9af31cc`, clean worktree |
+| Lode outside plans | 6 files, about 2,600 words | 9 files, about 4,800 words |
+| Internal links checked | 175, all resolved | 230, all resolved |
+
+Both installed pairs matched their sources byte for byte. Source code and `LICENSE.txt` were unchanged. Both agents reported successful Release builds, 579 passes and one deliberate skip. The first identified the skipped test as the 4 GB case.
+
 ### First setup
 
-**19 December 2026.** Redzen `160b0ece6664ad4d44cb3c8e74e9688927489d65` on `lode-working-trial` had a README catalogue and no `AGENTS.md`. We supplied a separate directory with the five setup files. The original prompt assumed the assistant knew where to find them. Colin spotted the omission before setup and we added the path.
+The README and project instructions led to the summary. The agent excluded root scratch space and pinned the shared files to LF endings. Its Lode explained the library without inventing a development task.
 
-**What changed.** The assistant staged 12 files and left them uncommitted. Both the README and the new project instructions lead to the summary. Six files under `memory/` cover the project without inventing a development task. The assistant added a root scratch exclusion and pinned the two shared files to LF line endings. Both match `cc90ec1` byte for byte. Source and `LICENSE.txt` are unchanged.
+The README devoted one line to a Base64 encoder. From the summary, `memory/storage.md` explained why flushing after `M` still allows `an` to complete a group. The note correctly limited what the fuzzer established. `memory/sorting.md` explained why the long-array TimSort tests could miss a reversal of equal keys. The associated values derive from those keys.
 
-**What the Lode adds.** The README describes a Base64 encoder in one line. From the summary, `memory/storage.md` explains why writing `M` and flushing still allows a later `an` to complete the group. I followed the links to `Base64EncodingOutputStream.cs` and its fuzzer tests. The code buffers partial groups until completion or disposal. The tests read after disposal, so the note correctly limits what they establish. Similarly, `memory/sorting.md` explains why the long-array TimSort tests could miss a reversal of equal keys. The associated values are derived from those keys.
+Colin confirmed the agent flagged discrepancies as it went and preserved the disputed material. Its report grouped them under “documentation discrepancies” and the summary deferred discussion. Some affect callers. For example, `IStatelessSampler` describes a stateless instance, yet both Box–Muller implementations can return a cached sample from source A on a scalar call supplying B.
 
-**Discrepancies.** Colin confirms that the assistant flagged discrepancies as it worked without discussing them. It preserved the disputed material. Its closing message grouped the findings under “documentation discrepancies” and the summary defers discussion until a change touches the subject. Some affect callers. For example, `IStatelessSampler` describes a stateless instance, yet both Box–Muller implementations can return a cached sample from source A on a scalar call supplying B.
-
-**Decision after setup.** We agreed that leaving the conflicts unresolved was appropriate. The closing report should have explained the possible effects on callers. [Flag urgent findings promptly](../lode-working.md#discuss-discrepancies-before-acting) and preserve the evidence in the Lode. [Finish setup](../setup.md#finish-setup) without asking Colin to settle the issues or discuss a plan. Any draft is a proposal he can pick up separately.
-
-**Verification.** The assistant reported a successful Release build, 579 passing tests and one skipped 4 GB test. We independently checked the staged changes and all 175 internal links. The built NuGet package includes the README with its new source-checkout link, but omits `memory/summary.md`. The link works in the repository. Our review had prior context, so we repeated the exercise in [fresh sessions](#fresh-session-comparison).
+Leaving the conflicts open was appropriate. The report needed to explain the consequences. [Flag urgent findings promptly](../lode-working.md#discuss-discrepancies-before-acting) and [finish setup](../setup.md#report-to-the-user) without seeking approval for proposals.
 
 ### Second setup
 
-**19 December 2026.** The assistant committed 17 files locally as `9af31cc` on `lode-working-trial-02`. Its parent is the same Redzen revision as the first setup. The worktree was clean. Source, tests and `LICENSE.txt` were unchanged. Both shared files matched `b5329e1` byte for byte and all 230 internal links resolved. The assistant reported a successful Release build, 579 passes and one deliberate skip.
+Both Lodes explained the Box–Muller cache and the TimSort test gap. The second added concrete examples of file truncation and incorrect histogram results. Readers could understand the findings without the two proposed plans. The data integrity draft separated permission to overwrite from what should survive failure and acknowledged unknown usage frequency.
 
-**Knowledge and proposals.** The second Lode has nine files outside the plans folder (about 4,800 words, up from 2,600 in six files). Both explain the Box–Muller cache and the gap in the TimSort stability tests. The second also gives concrete inputs and observations for file truncation and incorrect histogram results. Its summary and subject entries explain the findings even if a reader skips both plans. The data integrity draft separates the decision to allow overwrites from the decision about what should survive failure. It explains its priorities and acknowledges that usage frequency is unknown. Both drafts are clearly proposed and inactive.
+We checked the constructor and histogram code and tests before [reproducing the examples](#fresh-session-comparison). In `HistogramData.cs` the builder increments pooled counters without clearing them. The test checks a lower bound on frequencies, allowing inflated counts to pass.
 
-**Evidence checked.** In `FileByteArray.cs` the length constructor opens the destination with `FileMode.Create` before requesting a write of the full length from a 16,384-byte buffer. In `HistogramData.cs` the builder increments pooled counters without clearing them. The existing test checks a lower bound on frequencies, so inflated counts can pass. These observations support the subject notes. We inspected the code and tests without rerunning the experiments.
+The report highlighted consequences and left the proposals open but said little about coverage. We don’t know when the agent first raised the risk of file loss. Two runs cannot isolate the effect of the revised guidance.
 
-**Review before committing.** Both guides called for keeping the files under version control and left the timing of commits unspecified. We agreed to leave changes uncommitted by default, with staging optional. The [revised setup guide](../setup.md#finish-setup) lets the user review the changes separately from deciding whether to pursue any proposals.
+Both guides required version control without specifying when to commit. The different outcomes led to the [default of leaving changes uncommitted](../lode-working.md#protect-uncommitted-work), with staging optional.
 
-**Limits of the comparison.** The second closing report highlighted consequences and stopped without seeking approval for the plans. It said little about the limits of the investigation. We don’t know whether the assistant flagged the risk of file loss earlier in the session. Two runs cannot tell us how much of the difference in coverage came from the revised guidance. The [retrieval comparison](#fresh-session-comparison) tested one question per setup.
+## Fresh-session comparison
 
-### Fresh-session comparison
-
-**19 December 2026.** We used two independent, read-only Codex sessions, one per original worktree. Both had the same Redzen code at `160b0ec`. The sessions received their respective checkout path, the same access limits and this question.
+Our initial review drew on the setup history. To test retrieval without that context, we gave two independent, read-only Codex sessions their respective worktree paths, identical access limits and this question.
 
 > What is this project for, how do its main parts fit together, and where can I check an important decision or finding?
 
@@ -53,11 +57,11 @@ Both had the host workspace’s maintainer instructions in context. Neither had 
 - Starting with a fresh one-byte file per check, `FileByteArray(path, 16384)` succeeded. Requesting 16,385 bytes threw `ArgumentOutOfRangeException` for `count` and left the file empty. The constructor opens with `FileMode.Create` before asking for the full length from a 16,384-byte buffer. A transient file lock interrupted one run. Both completed on fresh paths.
 - We also reproduced trial 02’s histogram example. With pooled counters primed to 7 and 11, two observations yielded frequencies of 8 and 12. Lookup at the maximum returned index 2 for two bins. Reuse of pooled storage can vary.
 
-**Judgement.** We chose trial 02 because it preserves the evidence and the user’s open choices together. We also kept the first trial’s worked Base64 example. One answer apiece shows that readers could use both Lodes. It cannot tell us whether the additional detail reliably saves time, or how either would compare with the README alone.
+One answer per setup cannot establish whether the extra detail reliably saves time.
 
 ## What Redzen adopted
 
-On 19 December 2026 we added the worked example to `memory/io.md` and checked it against the Release library. We retained the finding about repeated disposal and the limits of the fuzzer test. The proposals on data integrity and TimSort notices remained inactive. We replaced the unnumbered instructions and licence with [Revision 1](../CHANGELOG.md), leaving Redzen’s source, tests and licence unchanged.
+On 19 December 2026 we added the worked example to `memory/io.md` and checked it against the Release library. We retained the finding about repeated disposal and the limits of the fuzzer test. The proposals on data integrity and TimSort notices remained inactive. We replaced the unnumbered instructions and licence with [Revision 1](../CHANGELOG.md#revision-1--19-december-2026), leaving Redzen’s source, tests and licence unchanged.
 
 With Colin’s approval we committed the five edits as `ff13eb3` on top of `9af31cc` and advanced Redzen’s local `main` from `160b0ec`. The combined 17-file change matched the reviewed diff. The two Base64 fuzzer tests passed. The first trial’s staged work remained untouched. See the [other trial adoptions](verification.md#trial-adoptions).
 

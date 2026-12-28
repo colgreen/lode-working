@@ -1,6 +1,17 @@
 # Lode Working changelog
 
-The revision number at the top of [`lode-working.md`](lode-working.md) identifies the shared instructions and their [licence](LICENSE) as a pair. Each project chooses [when to update](setup.md#updating-the-core).
+Each numbered revision pairs the [shared instructions](lode-working.md) with their [licence](LICENSE). Projects choose [when to update](setup.md#updating-the-core).
+
+## Unreleased
+
+The working copy still carries the Revision 1 label. Compare both files when updating, even if the numbers match.
+
+- A recap uses the Lode alone. When you give the agent a task, it checks for relevant changes.
+- The agent records what you authorised, any limits and what still needs agreement so the next session can resume safely.
+- The agent puts serious warnings where readers need them and raises concerns before recording sensitive information.
+- Setup treats existing records as references until you agree which ones the agent may maintain.
+
+When updating, check links to the core throughout your project. The sections on [startup](lode-working.md#start-with-the-lode), [explaining topics](lode-working.md#explain-the-topic) and [plans](lode-working.md#working-with-plans) have new headings.
 
 ## Revision 1 · 19 December 2026
 

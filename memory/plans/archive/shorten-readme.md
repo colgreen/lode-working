@@ -1,10 +1,10 @@
 # Shorten the README
 
-**Closed · 28 December 2026.** The [README](../../../README.md) went from 977 words to 876 at `e664a6c`. We kept the optimisation example and the explanation of the agent’s responsibilities. The original aim was 700–750 words. No further cuts were agreed.
+**Closed · 28 December 2026.** The [README](../../../README.md) went from 977 to 876 words in this review. We retained the optimisation example and the agent’s responsibilities. We stopped short of the 700–750 word target. Counts refer to the two commits below.
 
 ## What changed
 
-| Section | Words at `6ff83eb` | Words after review |
+| Section | Words at `6ff83eb` | Words at `e664a6c` |
 | --- | ---: | ---: |
 | Introduction | 94 | 202 |
 | [Would Lode Working help your project?](../../../README.md#would-lode-working-help-your-project) | 278 | 166 |
@@ -19,4 +19,4 @@ To reproduce the counts, split the Markdown source at whitespace and count each 
 
 ## Checks
 
-We read the draft from the top and from the setup shortcut, compared both routes with the local setup guide and core, and ran the relevant [routine checks](../../verification.md#routine-checks). The [first-time adoption exercise](../field-trials.md#first-time-adoption) remains a separate, optional field trial.
+We compared both entry points (introduction and setup shortcut) with the guide and core, then ran the relevant [routine checks](../../verification.md#routine-checks). The [first-time adoption exercise](../field-trials.md#first-time-adoption) remains a separate, optional field trial.

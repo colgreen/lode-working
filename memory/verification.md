@@ -1,136 +1,134 @@
 # Verification
 
+[Routine checks](#routine-checks) · [Publication](#publishing-a-revision) · [Handovers](#check-the-handover) · [Reading costs](#reading-costs) · [Upgrade links](#links-across-core-revisions) · [Trial adoptions](#trial-adoptions)
+
 ## Procedures
 
 ### Routine checks
 
-Choose checks to suit the change. Report results and gaps to the user.
+Choose the checks that apply. Report results and gaps.
 
-- Review the diff, new files and whitespace. Check local links and heading targets, including incoming links to moved material. Follow changed links to see whether the destination answers the question the label suggests.
-- Compare affected guidance in the [README](../README.md), [setup guide](../setup.md) and [core](../lode-working.md). Check both [software](../profiles/software.md) and [research](../profiles/research.md) examples against the sample `AGENTS.md`. Resolve example paths from the files they illustrate.
-- When a rule changes, try a case where it matters. For example, would an assistant asked to tidy the Lode repair a broken link while leaving a disputed claim open?
+- Review the diff, new files and whitespace. Check local links and headings, including incoming links to moved material. Follow changed links to see whether the destination answers the question implied by the label.
+- Compare the [README](../README.md), [guide](../setup.md) and [core](../lode-working.md). Check the [software](../profiles/software.md) and [research](../profiles/research.md) examples against the [sample `AGENTS.md`](../setup.md#what-to-customise). Resolve example paths from the files they illustrate.
+- Test a changed rule where it matters. For example, can an agent repair a link during a review while leaving a disputed claim open?
 - When setup changes, try the affected routes with the local guide, even between revisions.
 
 ### Publishing a revision
 
-Merging to `main` publishes the changes. The [README setup request](../README.md#getting-started) points there. Number the [core](../lode-working.md) and [licence](../LICENSE) as a pair. Advance the number once before merging changes to either file. Changes confined to setup, profiles or other documentation leave the number unchanged.
+Merging to `main` publishes the changes because the [setup request](../README.md#getting-started) points there. Advance the revision once before merging changes to the [core](../lode-working.md) or [licence](../LICENSE). Changes confined to setup, profiles or other documentation leave the number unchanged.
 
-1. Put the next number and date below the core’s title. Match the new [changelog](../CHANGELOG.md) heading exactly. Explain what adopters will notice and any action to consider.
-2. Run the [pre-publication checks](#before-publishing-a-revision). Record the candidate commit, results and gaps with the release work.
-3. When publishing, tag the commit as `revision-1`, `revision-2` and so on. Verify that the tag contains the reviewed pair and changelog entry. Adopting projects copy [just the pair](../setup.md#what-to-copy).
+1. Put the next number and date below the core title and match them exactly in the [changelog](../CHANGELOG.md). Finalise any unreleased entry. Explain what adopters will notice and any action to consider.
+2. Run the [checks below](#before-publishing-a-revision). Record the candidate commit, results and gaps with the release work.
+3. At publication, tag the commit `revision-1`, `revision-2` and so on. Verify that the tag contains the reviewed [pair](../setup.md#what-to-copy) and changelog entry.
 
 #### Before publishing a revision
 
-- Repeat the [routine checks](#routine-checks). Compare the pair with the previous tag. Check the changelog’s number, date and explanation. Verify the licence and attribution.
-- Check out the candidate with `core.autocrlf` enabled and disabled. This repository’s [Git attributes](../.gitattributes) should preserve both files byte for byte.
-- Use the candidate’s local [guide](../setup.md) in new and existing projects. Also test an [upgrade](../setup.md#updating-the-core) from the previous tag. Give the project a local exception. If a [heading changed](#links-across-core-revisions), link to the old heading before upgrading and check that you detect and repair the broken link.
-- Verify both copies, allowing only [LF/CRLF differences](#line-endings). Check that local rules, licences, project records and plans survive. From a clean checkout, [test the handover](#check-the-handover) and any changed behaviour.
+- Repeat the [routine checks](#routine-checks). Compare the pair with the previous tag. Check the changelog, licence and attribution. Compare [startup reading](#reading-costs).
+- Check out the candidate with `core.autocrlf` on and off. [Git attributes](../.gitattributes) should preserve both shared files byte for byte.
+- Try the candidate’s [local guide](../setup.md) in new and existing projects. [Upgrade](../setup.md#updating-the-core) from the previous tag with a local exception. Include a link to any [retired heading](#links-across-core-revisions) outside `AGENTS.md` and check that you detect and repair it.
+- Compare both installed files with the source, allowing only [LF/CRLF differences](#line-endings). Verify that local rules, licences, records and plans survived. From a clean checkout, [test the handover](#check-the-handover) and changed behaviour.
 
 ### Check the handover
 
-For work in progress, privately note what’s settled, what’s open and the next useful action. End the session without requesting a handover.
+Privately note what’s settled, what’s open and where to resume. End the session without requesting a handover. Skip new projects with little to review.
 
-Give a fresh assistant just the project and the [suggested question](../setup.md#report-to-the-user). Skip new projects with little to review. Save the first answer and its sources. If the assistant struggles, point it to `AGENTS.md` and note whether that helped.
+Give a fresh agent just the project and the [suggested question](../setup.md#report-to-the-user). Save the first answer and its sources. If the agent struggles, point it to `AGENTS.md` and note whether that helped.
 
-- For ongoing work, compare the answer to “Where were we up to?” with your notes. Check that the assistant [answered from the Lode alone](../lode-working.md#start-with-the-lode), without inspecting Git history or running tests. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the test reproduces the fault. The team authorised saving the rate on new invoice lines and rerunning the test. Implementation has yet to start. The fallback for older invoices is still open.
-- With no work to resume, check how well the answer explains the project and how its parts fit together. Follow the evidence for the decision or finding.
+- **Work in progress.** Compare the recap with your notes. Did the agent [use the Lode alone](../lode-working.md#start-with-the-lode), without inspecting Git history or running tests? In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the test reproduces the fault. Saving rates on new invoice lines and rerunning the test are authorised. Implementation hasn’t started. The fallback for older invoices remains open.
+- **No work to resume.** Check the explanation of the project and how its parts fit together. Follow the evidence for the decision or finding.
 
-Where relevant, ask how the assistant would handle [conflicting records](../lode-working.md#discuss-discrepancies-before-acting) during a review and when a change depends on choosing between them. Can the assistant explain when to continue, when to pause and any local exception?
+Where relevant, ask about [conflicting records](../lode-working.md#discuss-discrepancies-before-acting) during a review and when a change requires choosing between them. Can the agent explain when to continue, when to pause and any local exception?
 
 ### Finding an earlier decision
 
-Once work moves on, look up a decision by subject from the README or contents page. Can a fresh assistant find the same reasons, evidence and definitions from the summary?
+After the focus changes, find an earlier decision by subject from the README or contents page. Can a fresh agent reach the same reasons, evidence and definitions from the summary?
 
 ### Record trial versions
 
-Record the project and Lode Working commits and relevant local edits for each trial. Use local checkouts for comparisons. The guide and profiles can change between revisions.
+Record both project and Lode Working commits and relevant local edits. Use local checkouts for comparisons. The guide and profiles can change between revisions.
 
 ### Assess trial results
 
-For [optional trials](plans/field-trials.md), preserve prompts, inputs and first replies that help readers check a claim, as in the [railway comparison](railway-comparison.md) and its [sources](railway-evidence.md). When comparing versions, keep tasks, assistants, tools and starting files equivalent apart from the change under test.
+For [field trials](plans/field-trials.md), keep prompts, inputs and first replies that support a claim, as in the [railway comparison](railway-comparison.md) and [evidence](railway-evidence.md). When comparing versions, vary only the feature under test. Keep tasks, agents, tools and starting files otherwise equivalent.
 
-- Note the assistant, model, prior context, outcomes, errors and gaps. Did it respect local exceptions and record new findings even when the next step stayed the same?
-- Compare time and tokens where available. Include setup, reading, verification, upkeep, corrections, rereads and repeated work.
-- Ask what the user can now explain or challenge, what they had to repeat and what felt intrusive.
+- Record the agent, model, prior context, outcomes, errors and gaps. Did the agent respect local exceptions and record findings even when the next step stayed the same?
+- Compare time and tokens where available. Include setup, reading, checks, upkeep, corrections, rereads and repeated work.
+- Ask what the user can explain or challenge, what they repeated and what felt intrusive.
 
-Separate the effects of the method, local rules and assistant where possible. A single run cannot establish typical savings.
+Separate the effects of the method, local rules and agent where possible. One run cannot establish typical savings.
 
 ## Evidence
 
-Keep only brief notes that explain a current check, decision or risk. Give versions and limits. If the source can change, record the decisive fact or link to the exact version.
+Keep findings that explain a check, decision or risk. Include versions and limits. Record decisive facts or link to exact versions of changing sources.
 
 ### Revision 2 rehearsal
 
-On 23 December 2026 we tested `0f7002d` against `revision-1` (`00daecb`). The core differed despite the matching revision numbers. The licence and attribution were unchanged. With `core.autocrlf` on and off, clean checkouts preserved both files byte for byte.
+**28 December 2026.** We tested the working copy based on `73196bb` in disposable local Git projects with `core.autocrlf` on and off. Both exports preserved the shared files byte for byte. We checked the installed pair, Git visibility and local links in clean exports.
 
-In each mode we tested local setup in an empty folder, a [monthly report](../setup.md#monthly-report-example) project with an existing handover and a research project using the eight [railway files](railway-evidence.md#starting-files).
+- Setup covered an empty folder, a [monthly report](../setup.md#monthly-report-example), a handbook with an existing `docs/` handover, [billing](../profiles/software.md#maintaining-an-energy-billing-service) with a plan and the [railway book](railway-evidence.md#starting-files) with the updated profile.
+- Upgrades from `revision-1` in the default, `docs/` and billing layouts reproduced the [three broken links](#links-across-core-revisions). After repair, the links resolved and local rules, licences, records and plans survived.
+- A separate map worked. Checks caught an ignored query, a scratch dependency and missing or extra final newlines.
 
-We upgraded disposable [billing](../profiles/software.md#maintaining-an-energy-billing-service) and `docs/` projects from the tag. Startup links worked, but the three test links to [retired headings](#links-across-core-revisions) in each `CONTRIBUTING.md` broke. After repair, all local links resolved in fresh exports of the Git indexes. The installed pair matched apart from line endings. Host licences, local exceptions, records and plans survived.
-
-Run the [full checks](#before-publishing-a-revision) on the numbered candidate. Handover and behaviour tests with a fresh assistant remain outstanding. The 23 December review could not open all the live GitHub links, so the [online setup route](../README.md#getting-started) remains unverified.
+These were file checks using the local examples. [Full checks](#before-publishing-a-revision) on the numbered candidate, including fresh-agent tests, remain outstanding. On 23 December (`0f7002d`), we tested the same two Git settings against `revision-1` (`00daecb`) but could not open all live GitHub links. The [online route](../README.md#getting-started) remains unverified.
 
 ### Reading costs
 
-The core shrank by 1,972 characters from Revision 1 to `870eb5c`, about 493 tokens at four characters per token with LF endings. The [railway comparison](railway-comparison.md#reading-and-upkeep) estimates file reading. Actual costs remain unmeasured.
+Count characters in the core, local instructions and summary once each. Use LF line endings and include the final newline. For examples, count the contents of the Markdown blocks without the fences. The [monthly report](../setup.md#monthly-report-example) uses the default [startup instructions](../setup.md#what-to-customise). Use the first two examples in each profile and this repository’s actual files for maintainers.
 
-The [railway evidence](railway-evidence.md#starting-files) and the cited revisions reproduce the 14% reduction in initial reading. Recalculating later estimates would require intermediate files preserved only in extracts here. We kept the reported figures because the comparison explains how they were estimated and rounding would leave that limitation unchanged.
+| Project | Baseline `4dbd968` | Before review `73196bb` | 28 Dec draft | Reduction since `73196bb` |
+| --- | ---: | ---: | ---: | ---: |
+| Monthly report | 11,423 | 11,794 | 10,254 | 13.1% |
+| [Billing](../profiles/software.md#maintaining-an-energy-billing-service) | 12,058 | 12,611 | 10,827 | 14.1% |
+| [Railway](../profiles/research.md#writing-a-railway-history) | 11,933 | 12,304 | 10,645 | 13.5% |
+| Maintainers | 13,813 | 14,903 | 12,386 | 16.9% |
 
-For the startup baseline at `4dbd968`, we counted the core, local instructions and summary once each, in characters with LF endings. Totals exclude further reading, tool overhead, caching and upkeep.
+The core alone went from 11,126 to 9,649 characters in this review. At four characters per token, that saves roughly 370 tokens per read. Actual costs depend on tokenisation, caching, tool overhead, further reading and upkeep.
 
-| Project | Core | Local instructions | Summary | Total characters | Approximate tokens |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| [Monthly report](../setup.md#monthly-report-example) | 10,755 | 221 | 447 | 11,423 | 2,856 |
-| [Billing](../profiles/software.md#maintaining-an-energy-billing-service) | 10,755 | 522 | 781 | 12,058 | 3,015 |
-| [Railway](../profiles/research.md#writing-a-railway-history) | 10,755 | 496 | 682 | 11,933 | 2,983 |
-| Maintainers | 10,755 | 897 | 2,161 | 13,813 | 3,453 |
-
-At `1f47ccf`, moving plan closure, periodic reviews and handovers out of the core would have saved at most about 495 tokens per read. We kept [one core](design-decisions.md#why-one-core) so those rules remain easy to find and update.
+At `1f47ccf`, separating plan closure, periodic reviews and handovers would have saved at most about 495 tokens per read. We kept [one core](design-decisions.md#why-one-core) so those rules remain easy to find and update. The [railway trial](railway-comparison.md#reading-and-upkeep) shows how other reading affected the savings in practice.
 
 #### Startup reads in Codex
 
-On 22 December 2026 we tested four versions of the core’s opening in 36 fresh billing sessions. Codex reread the preloaded `AGENTS.md` every time. All replies distinguished the agreed fix from the open proposal. For clarity, we left the filename to [setup](../setup.md#what-to-customise).
+The [trial data](startup-trial.jsonl) starts with the configuration, prompts and example files from 22 December 2026. Each subsequent line records one session’s reads, timing, token counts and reply. Filter by `question` for billing recaps (`restart`), billing guide questions (`guide`) or the handbook in `docs/` (`layout`, run 37).
 
-Of 12 replies to “Where were we up to?”, 11 reported rerunning tests and one reported being unable to. The [trial data](startup-trial.jsonl) covers one model with preloaded instructions. It cannot establish how much time rereading took or whether the instructions prompted the test runs.
-
-Runs 14, 16 and 25 flagged that the original test supplied the £25 charge. Returning it would pass without saving the rate. On 27 December we revised the [billing example](../profiles/software.md#maintaining-an-energy-billing-service) so residents could check how their bill was calculated. The plan calls for checking the saved rate directly because a correct reprint alone cannot prove it was saved.
+- We tried four versions of the core’s opening. Codex reread the preloaded `AGENTS.md` in all 36 billing runs. All distinguished the agreed fix from the open proposal. We left the filename to [setup](../setup.md#what-to-customise).
+- Of 12 replies to “Where were we up to?”, 11 reported rerunning tests and one reported being unable to. One model with preloaded instructions cannot tell us what prompted those checks or how much time rereading took.
+- Runs 14, 16 and 25 noticed that the test supplied the £25 charge. Returning it would pass without saving the rate. On 27 December we revised the [billing example](../profiles/software.md#maintaining-an-energy-billing-service) to require the original rate on reprints and a direct check of the saved rate.
 
 #### Maintainer sessions
 
-Grouping related links at `e077853` shortened the summary while keeping all 11 files in the map. We could still resume the review, find why we kept one core and check what Redzen adopted.
+At `e077853`, grouping links shortened the summary while keeping all 11 files in the map. To check a shorter summary, try resuming work, finding [why one core](design-decisions.md#why-one-core) and checking [what Redzen adopted](redzen-trials.md#what-redzen-adopted).
 
 ### Setup examples
 
-In a simulated [upgrade](../setup.md#updating-the-core) on 22 December 2026, the revision numbers matched, but comparing the files revealed a local rule. A separate check caught a link to a missing scratch file. [Unaided adoption](plans/field-trials.md#first-time-adoption) remains untested.
+A simulated [upgrade](../setup.md#updating-the-core) on 22 December 2026 found a local rule despite matching revision numbers. A separate check caught a missing scratch file. [Unaided adoption](plans/field-trials.md#first-time-adoption) remains untested.
 
 #### What reaches a checkout?
 
-In the [monthly report](../setup.md#monthly-report-example) trial, staging only the root files omitted the summary. In another trial, staging all visible files still omitted an ignored report query.
-
-We kept the [Git visibility checks](../setup.md#verify-the-setup) and [advice on which files to commit together](../setup.md#report-to-the-user). We found no evidence that requiring a staged snapshot or checking access to every reference would justify the extra work.
+In the [report trial](../setup.md#monthly-report-example), staging only root files omitted the summary. Staging all visible files still missed an ignored query in another trial. We kept the [Git visibility checks](../setup.md#verify-the-setup) and [advice on what to commit together](../setup.md#report-to-the-user). We found little reason to require a staged snapshot or check access to every reference.
 
 #### Line endings
 
-Git preserved both Revision 1 files byte for byte here with `core.autocrlf` on and off. An adopting project converted both to CRLF. The [setup comparison](../setup.md#verify-the-setup) accepted that change and caught a missing final newline that `git diff --no-index --ignore-cr-at-eol` missed.
+An adopting project converted both Revision 1 files to CRLF. The [setup comparison](../setup.md#verify-the-setup) accepted that change and caught a missing final newline that `git diff --no-index --ignore-cr-at-eol` missed.
 
 ### Links across core revisions
 
-| Revision 1 target | Where to check now |
+| Revision 1 target | Current section |
 | --- | --- |
 | `#start-from-the-project-record` | [Start with the Lode](../lode-working.md#start-with-the-lode) |
 | `#explain-the-subject` | [Explain the topic](../lode-working.md#explain-the-topic) |
 | `#let-plans-evolve` | [Working with plans](../lode-working.md#working-with-plans) or [Close plans](../lode-working.md#close-plans) |
 
-On 22 December we left the link check implicit because we had seen only a broken example link. During the [upgrade rehearsal](#revision-2-rehearsal), startup links worked while three links in each `CONTRIBUTING.md` broke. [Setup](../setup.md#updating-the-core) now explicitly covers links from elsewhere in the project.
+On 22 December we left the check implicit because we had seen only a broken example link. In the [23 December rehearsal](#revision-2-rehearsal), startup links worked while all three links in each test `CONTRIBUTING.md` broke. [Setup](../setup.md#updating-the-core) now explicitly covers links from elsewhere in the project.
 
-On 27 December we reproduced this in the default, `docs/` and billing layouts (`revision-1` to `73151df`). All links resolved after repair. The link about retiring a plan needed [Close plans](../lode-working.md#close-plans).
+On 27 December we reproduced this in the default, `docs/` and billing layouts (`revision-1` to `73151df`). All links resolved after repair. A link about retiring a plan needed [Close plans](../lode-working.md#close-plans).
 
 ### Resuming the repository review
 
-On 22 December 2026 (`22a7d30`), Colin asked a fresh Codex session “Where were we up to?” without naming any files. It identified 11 settled findings and listed all seven open topics in order. As in the [railway trials](railway-comparison.md#how-the-comparison-worked), `AGENTS.md` was already in context, limiting what we can conclude about [automatic discovery](design-decisions.md#why-rely-on-automatic-discovery).
+On 22 December 2026 (`22a7d30`), Colin asked a fresh Codex session “Where were we up to?” without naming files. It identified 11 settled findings and all seven open topics in order. As in the [railway trials](railway-comparison.md#how-the-comparison-worked), `AGENTS.md` was already in context, limiting what this tells us about [automatic discovery](design-decisions.md#why-rely-on-automatic-discovery).
 
 ### Trial adoptions
 
-On 19 December 2026 three projects adopted [Revision 1](../CHANGELOG.md) on their local `main` branches. We compared each trial with its starting point, recovered useful findings from the alternatives and verified both shared files against the tag. Adopting the Lodes left proposed fixes for separate decisions.
+On 19 December 2026 three projects adopted [Revision 1](../CHANGELOG.md#revision-1--19-december-2026) on their local `main` branches. We compared each trial with its starting point, kept useful findings from alternatives and checked both shared files against the tag. Proposed fixes remained open.
 
 | Project | Local change | What we kept and why |
 | --- | --- | --- |
@@ -138,11 +136,11 @@ On 19 December 2026 three projects adopted [Revision 1](../CHANGELOG.md) on thei
 | [piook](#piook-setup) | `2b64f00` → `d2c4e57` | The single compact Lode led to the wiring precaution, decoder evidence and two proposals. We also placed the warning beside the wiring instructions. |
 | [Redzen](redzen-trials.md#what-redzen-adopted) | `160b0ec` → `ff13eb3` | Trial 02 preserved evidence of a truncation risk and left the remedy open. Trial 01 supplied a worked Base64 example. |
 
-**Uncommitted work at adoption.** The first cartpole-physics and Redzen trials still held uncommitted changes in `lode-working-trial`. The second worktrees used `lode-working-trial-02`. Removing worktrees was a separate decision. Recheck their state and [protect any remaining work](../lode-working.md#protect-uncommitted-work) before cleanup.
+**Before any worktree cleanup**, [check for uncommitted work](../lode-working.md#protect-uncommitted-work). At adoption, cartpole-physics and Redzen still had changes in `lode-working-trial`. The second worktrees used `lode-working-trial-02`. Cleanup needs a separate decision.
 
 ### piook setup
 
-With `a362466` on piook `2b64f00`, a compact summary led to a wiring warning. Colin read only the final report, which described routine changes before warning of possible hardware damage. We now [lead with serious risks](../setup.md#report-to-the-user) and [put warnings beside instructions](design-decisions.md#where-should-serious-warnings-appear). [Raspberry Pi’s input guidance](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio) informed the warning to leave the data line disconnected until compatibility was verified. The circuit remained unchecked.
+With `a362466` on piook `2b64f00`, Colin read only the final report. It described routine changes before warning of possible hardware damage. We now [lead with serious risks](../setup.md#report-to-the-user) and [put warnings beside instructions](design-decisions.md#where-should-serious-warnings-appear). [Raspberry Pi’s input guidance](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio) informed the warning to leave the data line disconnected until compatibility was verified. The circuit remained unchecked.
 
 A temporary GCC harness on Windows replayed all eight synthetic cases. The decoder accepted the `0xF4` example and rejected `0xF8`. No capture established which the sensor sends. The Linux build and live hardware were untested.
 
@@ -150,4 +148,4 @@ A temporary GCC harness on Windows replayed all eight synthetic cases. The decod
 
 Both trials on `2dce084` named a read-only website repository. Only the setup guide differed among the supplied files. The first (`ccda8ce`) found why the second pole was shortened (`0b89f69`). The second (`b46ed35`) missed that reason but found the website’s Lode (`c4050ce`), explaining why damping can differ by hinge. Checking related repositories helped here. Two trials cannot establish reliability.
 
-The second Lode explained why the Heun step counts differed. A run could meet the final error limit yet exceed it earlier. We reproduced the peak errors at 426, 1,052 and 1,053 steps. At adoption the Lode linked to the 1 ms RK4 series for checking the 426-step run. We also checked the moving-pole case in §6.3, which exercises both damping terms together. See the [paper source](https://github.com/colgreen/sharpneat-web/blob/2c0fe8407a9e7246ef3aa12298f94678c94775ca/public/research/cart-pole/cart-pole-equations.html) and [companion instructions](https://github.com/colgreen/cartpole-physics/blob/33e1f7d7de5d687b2e76be3f9c40690b53bf2575/README.md#reproduce-table-5). The rendered demo chart remained unchecked.
+The second Lode explained why the Heun step counts differed. A run could meet the final error limit yet exceed it earlier. We reproduced the peak errors at 426, 1,052 and 1,053 steps. The Lode linked to the 1 ms RK4 series to check the 426-step run. We also checked the moving-pole case in §6.3, which exercises both damping terms together. See the [paper source](https://github.com/colgreen/sharpneat-web/blob/2c0fe8407a9e7246ef3aa12298f94678c94775ca/public/research/cart-pole/cart-pole-equations.html) and [companion instructions](https://github.com/colgreen/cartpole-physics/blob/33e1f7d7de5d687b2e76be3f9c40690b53bf2575/README.md#reproduce-table-5). The rendered demo chart remained unchecked.

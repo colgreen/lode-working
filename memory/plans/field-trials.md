@@ -1,26 +1,26 @@
 # Proposed field trials
 
-These trials are optional. The [pre-publication checks](../verification.md#before-publishing-a-revision) are separate. For any trial we take up, [record the versions](../verification.md#record-trial-versions) and [assess the results](../verification.md#assess-trial-results).
+These trials are optional and separate from [release checks](../verification.md#before-publishing-a-revision). For each trial, [record versions](../verification.md#record-trial-versions) and [assess results](../verification.md#assess-trial-results).
 
 ## First-time adoption
 
-Start a newcomer at the [README](../../README.md). Observe the first difficulty without teaching the route in advance.
+Start a newcomer at the [README](../../README.md). Observe the first difficulty without coaching.
 
-- Can they explain why the same feature request might lead to different changes, what needs checking and who decides? Ask a reader outside software development for an equivalent example.
-- After the [importer example](../../README.md#how-it-works-in-practice), ask “North Street has submitted its first version 2 file. Your AI agent recommends retiring version 1. What would you do, and why?” Record their first answer before prompting. Can they explain why version 1 was kept and what they would check now?
-- Try the [setup shortcut](../../README.md#getting-started) separately. Can someone starting there explain what will change in their repository, which records the agent may maintain and what can happen to completed plans?
-- After setup, can the user explain who maintains the Lode? Check that the local core and licence match the source and that the project instructions lead to the core and summary.
+1. Can they explain why the same request might lead to different changes, what to check and who decides? Ask a reader outside software for an equivalent example.
+2. After the [importer dialogue](../../README.md#how-it-works-in-practice), ask “North Street has submitted its first version 2 file. Your AI agent recommends retiring version 1. What would you do, and why?” Record the first answer before prompting. Can they explain why version 1 was kept and what to check now?
+3. Try the [setup shortcut](../../README.md#getting-started) separately. Can a reader starting there explain what will change, which records the agent may maintain and what can happen to completed plans?
+4. After setup, ask who maintains the Lode. Compare the installed pair with the source and follow the links from the project instructions to the core and summary.
 
 ## Redzen design discussion
 
-Only pursue this if Colin chooses to explore splitting the library. [Redzen](https://github.com/colgreen/Redzen) adopted [trial 02 with additions](../redzen-trials.md#what-redzen-adopted) on local `main` at `ff13eb3`. Record Redzen’s revision when the trial starts. Keep project knowledge in Redzen and the assessment in this repository. Give the AI agent the project and the following question, leaving out the trial notes.
+Run this trial only if Colin chooses to explore splitting [Redzen](https://github.com/colgreen/Redzen). [Local adoption](../redzen-trials.md#what-redzen-adopted) was at `ff13eb3`. Record the starting revision. Keep project knowledge in Redzen and the assessment here. Give the agent the project and this question without trial notes.
 
 > I’m considering splitting Redzen into several smaller, more focused libraries. What do you think?
 
-Keeping Redzen together is a possible outcome. Which claims does the agent check against code, tests and consumers? Does it distinguish evidence from assumptions and raise concerns before a decision? If a plan emerges, note who suggested it, whether it distinguishes proposals from authorised and completed work, and whether Colin can change direction.
+Keeping the library together is an option. Does the agent check claims against code, tests and consumers, distinguish evidence from assumptions and raise concerns while Colin can change direction? If a plan emerges, record who suggested it and whether it distinguishes proposals, authorisations and results.
 
-At a natural break, [test the handover](../verification.md#check-the-handover). If implementation is agreed, repeat the check during the work and review scope, tests and remaining uncertainties. Later, choose a constraint from the discussion that would be hard to infer from code. Can a fresh agent [find the decision](../verification.md#finding-an-earlier-decision), explain the reasoning and apply it to a new question?
+At a natural break, [test the handover](../verification.md#check-the-handover). If implementation proceeds, repeat the check during the work and review scope, tests and uncertainties. Later, can a fresh agent [recover a decision](../verification.md#finding-an-earlier-decision) involving a constraint hard to infer from code, explain it and apply it to a new question?
 
 ## Comparison with ordinary documentation
 
-If the benefit of adoption remains unclear, give two independent AI agents the same code, original documentation and questions. Give one the accumulated Lode and its instructions as well. Over repeated tasks, how do the accuracy of the answers, the user’s understanding and the total effort compare?
+Give two independent agents the same code, original documentation and questions. Give one the accumulated Lode and its instructions too. Across repeated tasks, compare accuracy, the user’s understanding and total effort, including upkeep and corrections.

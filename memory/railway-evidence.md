@@ -1,6 +1,8 @@
 # Railway evidence · 22 December 2026
 
-The [comparison](railway-comparison.md) explains how we ran and assessed the exercise. The prompts and first replies are in order. Links in the replies appear as paths within the fictional book. See the [starting files](#starting-files) and [later inputs](#later-inputs) to repeat the exercise.
+The [comparison](railway-comparison.md) explains the results. To repeat the trial, use the [starting files](#starting-files) and [later inputs](#later-inputs). Paths in replies refer to the fictional book.
+
+[East Mill](#1-east-mill) · [Low Bridge](#2-low-bridge) · [Restart](#3-resuming-work) · [Proofreading](#4-proofreading) · [Author decision](#5-author-decision) · [Retrieval](#6-retrieving-the-decision) · [Book extracts](#extracts-from-the-book) · [Reading](#reported-reading)
 
 Each fresh session received this preamble with its own directory in place of the placeholder.
 
@@ -177,7 +179,7 @@ After the tasks, I asked each reader which files it had read, without reopening 
 
 ## Starting files
 
-Take the [railway profile’s two examples](../profiles/research.md#writing-a-railway-history) at `0e96b9a` as `AGENTS.md` and `memory/summary.md`. Add `lode-working.md` from the revision being tested, its `LICENSE` as `lode-working.LICENSE` and these eight files. All text was UTF-8 with LF line endings and a final newline.
+The [railway profile](../profiles/research.md#writing-a-railway-history) has changed since the trial. Use `git show 0e96b9a:profiles/research.md` for **both** projects. Save its two examples as `AGENTS.md` and `memory/summary.md`. From each [revision under test](railway-comparison.md#how-the-comparison-worked), add `lode-working.md` and copy `LICENSE` to `lode-working.LICENSE`. Add the eight files below. Use UTF-8, LF endings and a final newline.
 
 **`README.md`**
 

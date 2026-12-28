@@ -1,172 +1,159 @@
 # Design decisions
 
-The [original Lode Coding prompt](https://github.com/fjzeit/lode/blob/main/prompts/SystemPrompt.txt) gives the assistant responsibility for maintaining project knowledge. Lode Working extends [FJ Zeit’s method](https://fjzeit.github.io/lode) to other fields while keeping responsibility for judgement with the user.
+FJ Zeit’s [Lode Coding](https://fjzeit.github.io/lode) gives the agent responsibility for [maintaining project knowledge](https://github.com/fjzeit/lode/blob/main/prompts/SystemPrompt.txt). Lode Working extends the method beyond software. The user retains responsibility for judgement.
+
+[Documents](#repository-documents-and-audiences) · [Core and revisions](#shared-instructions-and-revisions) · [Setup](#adoption-and-setup) · [Organisation](#organising-project-knowledge) · [Decisions and risks](#decisions-risks-and-review) · [Plans](#plans-and-handovers)
 
 ## Repository documents and audiences
 
-| Document | Purpose | Primary audience |
-| --- | --- | --- |
-| [`README.md`](../README.md) | Introduce Lode Working, explain its benefits and limitations, and help readers decide whether to adopt it and how to get started. | Prospective and existing users |
-| [`lode-working.md`](../lode-working.md) | Define the method and how to apply it throughout a project. | Agents in projects using Lode Working |
-| [`setup.md`](../setup.md) | Explain how to introduce Lode Working into a project and update an existing installation. | Agents setting up or updating Lode Working |
-| [`AGENTS.md`](../AGENTS.md) | Set the rules and conventions for maintaining this repository. | Agents maintaining Lode Working |
-| [`memory/`](summary.md) | Preserve project knowledge, design decisions, their rationale, supporting evidence and ongoing plans. | People and agents maintaining Lode Working |
+| Who needs it? | Where the guidance belongs |
+| --- | --- |
+| People considering adoption | [README](../README.md) for the benefits, limits and setup request |
+| Agents working in a project | [Core](../lode-working.md) for standing instructions, supplemented by project rules |
+| Agents installing or updating | [Setup](../setup.md) for the procedure and sample rules, [software](../profiles/software.md) and [research](../profiles/research.md) profiles for examples |
+| Maintainers of Lode Working | [Local rules](../AGENTS.md) for this repository, [Lode](summary.md) for decisions, evidence and plans |
 
 ### How the README introduces Lode Working
 
-The [README](../README.md) opens with shared project knowledge. People need to check evidence and question proposals while decisions are still open. Even a mature library with no roadmap may need [an explanation of how it works](../lode-working.md#explain-the-topic), including the behaviours callers rely on. Using decisions as the only example made the Lode sound like a decision log.
+Lead with shared knowledge. A mature library may have no roadmap but still need an explanation of how it works and what callers can rely on. Leading with decisions alone made the Lode sound like a decision log.
 
-In the optimisation example, the proposed change helps with large datasets and hurts with small ones. [Recording that finding](../lode-working.md#revise-entries-as-you-learn) tells readers when to reconsider the optimisation even though the code stayed the same.
+The optimisation example shows why [recording a finding](../lode-working.md#revise-entries-as-you-learn) matters even if the code stays the same. Knowing which datasets benefit tells us when to reconsider.
 
-The four [first-person examples](../README.md#would-lode-working-help-your-project) let readers recognise problems before judging whether the method would help. The last shows how a documented decision can still go unnoticed. Explain [how the agent finds relevant knowledge](../lode-working.md#start-with-the-lode), who maintains it and what the owner reviews.
+The [four first-person examples](../README.md#would-lode-working-help-your-project) help readers recognise their own difficulties. The last illustrates why documenting a decision can be insufficient. Explain how the agent finds it, who keeps it current and what the owner reviews.
 
-Use “AI agent” at entry points such as the instructions link and the dialogue label. Once the context is clear, “agent” matches the [core](../lode-working.md).
-
-Leave operating instructions to the core and [setup guide](../setup.md#existing-project), including how to reuse existing records and [agree who maintains them](#who-chooses-what-the-assistant-maintains). Keep [reading estimates](verification.md#reading-costs) here for maintainers.
+Use “AI agent” at entry points, then “agent”. Leave procedures to [setup](../setup.md) and the core, and [reading estimates](verification.md#reading-costs) to maintainers. The [December review](plans/archive/shorten-readme.md) records the original cuts.
 
 ### Example selection
 
-Use simple fictional examples where earlier knowledge matters. The [monthly report](../lode-working.md#explain-the-topic) illustrates a rule and its rationale in one entry. Keep setup examples general and specialised examples in the profiles.
+Use simple fictional examples where earlier knowledge changes the answer. The [monthly report](../lode-working.md#explain-the-topic) fits a rule and its reason into one entry. Keep setup general. Both README examples involve software, so the introduction also points writers to the [railway history](../profiles/research.md#writing-a-railway-history).
 
-Both worked examples in the README concern software, so the introduction also shows how writers can trace conclusions to sources. The [research profile](../profiles/research.md#writing-a-railway-history) develops the railway example.
+The [shop importer dialogue](../README.md#how-it-works-in-practice) starts with a feature request. The agent must find and raise the migration plan itself. Teams with identical code might extend different versions if only one plans to retire version 1.
 
-The [shop importer dialogue](../README.md#how-it-works-in-practice) starts with a feature request so the agent has to raise the migration plan itself. Two teams with identical code might extend different versions if only one plans to retire version 1.
-
-The owner demonstrates cognitive ownership by explaining why the deadline justifies maintaining the feature twice. The updated entry stands on its own. It explains why both versions needed delivery dates, names the last shop on version 1 and [records the objective](../lode-working.md#explain-the-topic) of maintaining one importer.
-
-The [newcomer exercise](plans/field-trials.md#first-time-adoption) asks readers to reassess that choice when new evidence arrives. Revisit the core’s [guidance on discussing trade-offs](../lode-working.md#explore-consequential-choices-before-acting) if owners struggle to explain or challenge decisions in practice.
+The owner weighs the cost of maintaining the feature twice against the deadline. The updated entry preserves the objective of one importer, why both versions needed dates and which shop still uses version 1. The [newcomer exercise](plans/field-trials.md#first-time-adoption) tests whether readers can reconsider that choice when the evidence changes.
 
 ## Shared instructions and revisions
 
 ### Why use the working copy here?
 
-Our [local rules](../AGENTS.md) allow agreed edits to the canonical core. Because we read the working copy [at startup](../setup.md#what-to-customise), even unpublished edits affect the next session. An abbreviated copy could hide problems and understate the reading cost.
+[Our local rules](../AGENTS.md) make this repository the exception to leaving the core untouched. Unpublished edits affect the next session. Reading an abbreviated copy could hide problems and understate startup costs.
 
 ### Why one core?
 
-Software and research projects share the same ways of resuming work and keeping knowledge current. A single core avoids duplicating those rules. Profiles explain what to record and verify in each field.
+Software and research share the same ways of resuming work and maintaining knowledge. Profiles supply field-specific checks. Setup runs infrequently, so only its [exception for drafting plans](../lode-working.md#working-with-plans) needs to appear alongside the standing rules.
 
-Every session incurs the [cost of reading the core](verification.md#reading-costs), so we put adoption steps in [setup](../setup.md). The exception for drafting a plan during setup stays beside the [usual permission rule](../lode-working.md#working-with-plans). Reviews, plan closure and handovers recur throughout a project. A separate file for those rules would complicate updates and make them easier to miss.
+Separating reviews, plan closure and handovers would [save some reading](verification.md#reading-costs) but complicate updates and make recurring duties easier to miss.
 
 ### Why a local copy?
 
-The full core works offline. An early setup guide paraphrased it and omitted the duty to record discoveries when the next action stayed the same. We link to the [guide](../setup.md) in the repository because it needs its companion files.
+The full core works offline. An early paraphrase omitted the duty to record discoveries when the next action stayed the same. For setup, point to the guide in its repository so the companion files are available.
 
-Local rules in `AGENTS.md` survive [updates](../setup.md#updating-the-core). An explicit delegation may still apply when a default changes. Compare the files even if the original revision is unavailable. [Matching revision numbers can conceal a local rule](verification.md#setup-examples).
+Keep local rules in `AGENTS.md` so exceptions survive [updates](../setup.md#updating-the-core). An explicit delegation can outlast a change of default. [Matching numbers can hide a local edit](verification.md#setup-examples), so compare the files even if the original revision is unavailable.
 
 ### Why sequential revisions?
 
-We had to compare files to establish that the [Redzen trials](redzen-trials.md#setup-conditions) predated the default to leave changes uncommitted. A number identifies the installed instructions and licence offline and leads to the [changelog](../CHANGELOG.md). Several revisions can share a date. See [publishing a revision](verification.md#publishing-a-revision).
+We needed file comparisons to establish that the [Redzen trials](redzen-trials.md#setup-conditions) predated the default to leave changes uncommitted. A [revision number](verification.md#publishing-a-revision) identifies a published pair offline and leads to the [changelog](../CHANGELOG.md). Several releases could share a date.
 
 ### Why spell out the licence scope?
 
-In the cartpole-physics trial, `lode-working.LICENSE` was the only licence at the repository root. Our [notice](../LICENSE) credits both projects of origin and leaves the host project and its knowledge under their own terms. We checked the [Lode Coding notice](https://github.com/fjzeit/lode/blob/main/LICENSE) on 17 December 2026.
+In cartpole-physics, `lode-working.LICENSE` was the only licence at the repository root. Our [notice](../LICENSE) credits both projects and leaves the host project and its knowledge under their own terms. We checked the [Lode Coding notice](https://github.com/fjzeit/lode/blob/main/LICENSE) on 17 December 2026.
 
 ## Adoption and setup
 
 ### Why two routes through setup?
 
-A [new project](../setup.md#new-project) can start with its purpose and a few constraints. An [existing project](../setup.md#existing-project) needs an agreed scope and a decision about which records the agent may maintain. Only that route includes an initial investigation and permission to draft plans without asking.
+For a first installation, choose the route by the work already present. An empty project can start with a purpose and constraints. A manuscript needs an [initial investigation](../setup.md#build-the-initial-lode) even if setup creates its first Git repository. Only here may the agent draft plans without asking.
 
-Both routes share one [installation sequence](../setup.md#install-the-shared-files) so readers compare files before copying and reach the local rules and scratch file checks. [Updates](../setup.md#updating-the-core) reuse verification without repeating the investigation. Unusual cases such as interrupted installations call for judgement.
+Both routes share [installation](../setup.md#install-the-shared-files) and verification. [Updates](../setup.md#updating-the-core) reuse the checks without repeating the investigation.
 
 ### Who chooses what the assistant maintains?
 
-The owner [chooses which existing records the agent maintains](../setup.md#existing-project). Using [`docs/handover.md` as the summary](../setup.md#what-to-customise) gives no authority to [delete a signed plan](../lode-working.md#close-plans) stored beside it. Permission to update the [billing guide](../profiles/software.md#maintaining-an-energy-billing-service) after tests pass covers that change alone.
+The owner chooses [which records to entrust to the agent](../setup.md#existing-project). Using `docs/handover.md` as the summary gives no authority to delete a signed plan beside it. Permission to update the [billing guide](../profiles/software.md#maintaining-an-energy-billing-service) after tests pass covers that change alone.
 
-[What to tell your agent](../README.md#what-to-tell-your-agent) asks about existing review procedures. Record agreed responsibilities in [`AGENTS.md`](../setup.md#what-to-customise). Both setup routes allow the agent to reorganise the Lode and delete completed plans, so [What to expect](../README.md#what-to-expect) explains this authority and the owner’s option to set exceptions.
+Both setup routes give agents some authority to reorganise the Lode and remove completed plans. [What to expect](../README.md#what-to-expect) alerts owners to this. [Local rules](../setup.md#what-to-customise) preserve agreed responsibilities and review procedures.
 
 ### Who decides what sensitive information to keep?
 
-The user does. Financial records may be the point of a private project. A private interview used in a public history raises a different concern. [Raise such questions](../lode-working.md#decide-what-to-keep) while the user can act.
+The user does. Financial records may be the point of a private project. A private interview for a public history raises a different concern. [Raise concerns](../lode-working.md#decide-what-to-keep) before recording the material.
 
 ### Why investigate during setup and stop at a report?
 
-[An initial investigation](../setup.md#build-the-initial-lode) can make years of work understandable even if nobody acts on the findings. After a preliminary look, [agree the scope](../setup.md#existing-project) unless the owner already specified it. A large project can start with an overview and a proposal for deeper work.
+An investigation can explain years of work even if the owner discards every proposal. [Agree the scope](../setup.md#existing-project) after a preliminary look unless already specified. A large project can start with an overview.
 
-The [second Redzen setup](redzen-trials.md#second-setup) found additional risks. The [second cartpole investigation](verification.md#cartpole-physics-setup) found design decisions in a related repository but missed one the first trial found. Check related repositories early and follow leads within scope.
+The [second Redzen investigation](redzen-trials.md#second-setup) found additional risks. The [second cartpole investigation](verification.md#cartpole-physics-setup) found decisions in a related repository but missed one the first trial found. Check related sources early within scope and report gaps in coverage.
 
-The [first Redzen setup](redzen-trials.md#first-setup) exposed several problems. A report lets owners [decide separately what to pursue](../setup.md#report-to-the-user). Findings must make sense even if the owner discards every proposal.
+The [first Redzen report](redzen-trials.md#first-setup) grouped issues affecting callers under documentation discrepancies. Explain consequences, preserve findings independently of proposals and [let the owner decide what to pursue](../setup.md#report-to-the-user).
 
 ### Why rely on automatic discovery?
 
-We chose `AGENTS.md` because automatic discovery is widespread. On 22 December 2026 we checked the defaults. [Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md), [Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions) and [OpenCode](https://opencode.ai/docs/instructions/) look for it automatically. [Gemini CLI](https://geminicli.com/docs/cli/gemini-md/) defaults to `GEMINI.md`. [Claude Code](https://code.claude.com/docs/en/memory) normally gives a project’s `CLAUDE.md` precedence and skips `AGENTS.md`.
+We chose `AGENTS.md` because several agents load it automatically. Our 22 December 2026 check found that default in [Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md), [Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions) and [OpenCode](https://opencode.ai/docs/instructions/). [Gemini CLI](https://geminicli.com/docs/cli/gemini-md/) and [Claude Code](https://code.claude.com/docs/en/memory) favoured their own filenames.
 
-The [restart tests](verification.md#resuming-the-repository-review) tell us little about discovery because the instructions were already in context. A [Gemini CLI user](https://github.com/google-gemini/gemini-cli/issues/28227) reported a missed file on v0.49.0.
-
-The [README](../README.md#what-to-expect) explains the dependency on automatic loading. A poor answer to the [setup report’s question](../setup.md#report-to-the-user) could also reflect a gap in the Lode. Reconsider troubleshooting advice if a newcomer misses known work and pointing the agent to `AGENTS.md` recovers it.
+The [restart tests](verification.md#resuming-the-repository-review) began with the instructions already in context. When a fresh session misses known work, point it to `AGENTS.md` and see whether the answer improves. This helps distinguish discovery problems from gaps in the Lode.
 
 ### Why suggest a question in the setup report?
 
-The [report](../setup.md#report-to-the-user) may be [all the user reads](verification.md#piook-setup). One question lets them check [where work stands](verification.md#resuming-the-repository-review) or [trace a finding](redzen-trials.md#fresh-session-comparison). A new project may have little to check. We keep [full handover tests](verification.md#check-the-handover) with the maintainer procedures.
+The [report](../setup.md#report-to-the-user) may be [all the user reads](verification.md#piook-setup). One question tests whether a new session can [resume work](verification.md#resuming-the-repository-review) or [trace a finding](redzen-trials.md#fresh-session-comparison). A new project may have little to check. Keep the [full test](verification.md#check-the-handover) with maintainer procedures.
 
 ## Organising project knowledge
 
 ### Why call the folder `memory/`?
 
-Colin hesitated to ask colleagues to adopt Lode Coding’s `lode/` folder name. We chose [`memory/`](../lode-working.md#organise-the-lode-as-it-grows) so the name would make sense to people unfamiliar with the method. Projects can also reuse an [existing handover in `docs/`](../setup.md#what-to-customise).
+Colin hesitated to ask colleagues to adopt Lode Coding’s `lode/` name. [`memory/`](../lode-working.md#organise-the-lode-as-it-grows) makes sense without knowing the method. Projects can also [reuse existing files](../setup.md#existing-project).
 
 ### Why Git and Markdown?
 
-Keeping knowledge alongside the work in Git lets people review changes together and recover earlier versions. Decisions should still make sense without Git history.
-
-The work already present determines the [setup route](../setup.md). A manuscript needs an [existing project investigation](../setup.md#build-the-initial-lode) even if setup just created its first Git repository.
-
-Markdown works with ordinary text tools. When another format helps, such as a CSV for filtering a large table, [link to it and explain it](../lode-working.md#explain-the-topic) to avoid duplication.
+Git lets people review the work and its rationale together and recover earlier versions. Decisions should still make sense without Git history. Markdown works with ordinary text tools. [Link to other formats](../lode-working.md#explain-the-topic) when useful, such as CSV for filtering a large table.
 
 ### Why link to the Lode from the README?
 
-People browsing a project need a route to its decisions and evidence. [Setup](../setup.md#finish-setup) prefers a link and checks that readers can find the summary wherever the README appears. In [Redzen](redzen-trials.md#the-readme-in-the-nuget-package) the link worked in the repository but failed in the package, which omitted the Lode. Giving the source path served both audiences.
-
-Projects can also ship a separate README. The project chooses which Markdown file to include and [NuGet’s `PackageReadmeFile`](https://learn.microsoft.com/en-us/nuget/reference/msbuild-targets#packagereadmefile) names it inside the package.
+People browsing a project need a route to its decisions and evidence. [Setup](../setup.md#finish-setup) prefers a link. In [Redzen](redzen-trials.md#the-readme-in-the-nuget-package), the package omitted the Lode, breaking a link that worked in the checkout. A source path served both audiences. Projects can also [package a separate README](https://learn.microsoft.com/en-us/nuget/reference/msbuild-targets#packagereadmefile).
 
 ### When does a link suffice?
 
-Copying a good explanation gives readers a second version to keep current. [Keep a separate entry](../lode-working.md#decide-what-to-keep) when it adds something important. The [longer Redzen Lode](redzen-trials.md#second-setup) recorded how a failed operation could empty an existing file. A link to the constructor alone would leave readers to rediscover that risk.
+Copying a good explanation creates another version to maintain. [Write an entry](../lode-working.md#explain-the-topic) when it adds important context. Linking to the Redzen constructor alone would leave readers to rediscover [how a failed operation could empty an existing file](redzen-trials.md#fresh-session-comparison).
 
 ### Why a short summary and familiar names?
 
-Our summary once led straight to the next trial while the reason for [one core](#why-one-core) was buried in a retired review. A [map](../lode-working.md#start-with-the-lode) gives readers a route by subject. Familiar names help across projects. [Split the summary](../setup.md#from-one-file-to-several) when it becomes hard to scan.
+Our summary once led straight to the next trial while the reason for [one core](#why-one-core) was buried in a retired review. A map provides a route by topic. Familiar names help across projects. [Split the summary](../setup.md#from-one-file-to-several) when it becomes hard to scan.
 
-Consider how much readers need at once. We kept [verification procedures](verification.md#procedures) and evidence together because [`AGENTS.md`](../AGENTS.md) leads straight to the routine checks and readers can consult the findings as needed.
+We keep [verification procedures and evidence](verification.md) together because `AGENTS.md` links straight to routine checks. Readers can consult the results as needed.
 
 ### Why keep scratch space separate?
 
-A clean checkout must work without [scratch files](../setup.md#scratch-space). We once put a draft of the core among plans and risked losing it when the plan closed. Keep [deliverables](../lode-working.md#decide-what-to-keep) in their usual locations, including drafts under review.
+A clean checkout must work without [scratch files](../setup.md#scratch-space). We once put a draft core among plans and risked losing it when the plan closed. Keep [deliverables](../lode-working.md#decide-what-to-keep), including drafts under review, in their usual locations.
 
 ## Decisions, risks and review
 
 ### When does a discrepancy require a pause?
 
-A test can show what happens and still leave open what should happen. Preserve both accounts and continue independent work. [Pause work that depends on the choice](../lode-working.md#discuss-discrepancies-before-acting) unless the user has decided or explicitly delegated it.
+A test can show what happens while leaving open what should happen. Preserve both accounts and [pause only dependent work](../lode-working.md#discuss-discrepancies-before-acting) unless the user has decided or explicitly delegated the choice.
 
 Agreeing on a remedy and authorising work are separate decisions. The [billing team](../profiles/software.md#maintaining-an-energy-billing-service) authorised saving rates on new invoice lines. A fallback for older invoices remains open.
 
-A link to the “agreed fix” can still work after the proposal changes. Record the [approved action and its limits](../lode-working.md#leave-the-next-session-a-starting-point) or link to the [approved revision](../profiles/research.md). Recheck temporary delegations when resuming work.
+A link to an “agreed fix” can still work after the proposal changes. Record [what was authorised and its limits](../lode-working.md#leave-the-next-session-a-starting-point) or link to the [approved revision](../profiles/research.md#what-to-record-and-check). Recheck temporary delegations when resuming.
 
 ### Where should serious warnings appear?
 
-In [piook](verification.md#piook-setup), someone following a link straight to the wiring instructions could miss a warning in the summary or README introduction. A [brief warning beside the instructions](../lode-working.md#keep-the-lode-current-as-you-work) reaches that reader while the evidence stays in one place.
+In [piook](verification.md#piook-setup), someone going straight to the wiring instructions could miss a warning in the summary or README. A [brief warning beside the instructions](../lode-working.md#keep-the-lode-current-as-you-work) reaches that reader while the evidence stays in one place.
 
 ### Why leave changes uncommitted?
 
-Two [Redzen setups](redzen-trials.md#second-setup) interpreted “under version control” differently. One assistant staged the changes and the other committed them. To give the user time to review, [commits require a request or explicit delegation](../lode-working.md#protect-uncommitted-work). Staging is optional.
+Two [Redzen setups](redzen-trials.md#second-setup) interpreted “under version control” differently. One agent staged changes and the other committed them. To allow review, [commits require a request or explicit delegation](../lode-working.md#protect-uncommitted-work). Staging is optional.
 
-A README link can work locally while the summary is [missing from a checkout](verification.md#what-reaches-a-checkout). Setup can finish before staging, so the agent checks visibility in Git. The [setup report](../setup.md#report-to-the-user) can name the exact files to commit together, making a general [README](../README.md#what-to-expect) reminder unnecessary.
+A working README link can still lead to a file [missing from a checkout](verification.md#what-reaches-a-checkout). Check Git visibility and name the files to commit together in the [setup report](../setup.md#report-to-the-user).
 
 ### Why protect uncommitted work?
 
-Git can show a deleted file’s last committed version while hiding the loss of a newly added paragraph. The [safeguard](../lode-working.md#protect-uncommitted-work) covers edits and whole files. An assistant can undo its own changes from the current task when it can isolate them safely.
+Git can show a deleted file’s last committed version while hiding the loss of a newly added paragraph. The [safeguard](../lode-working.md#protect-uncommitted-work) covers edits and whole files. Agents can undo their own changes from this task if they can isolate them safely.
 
 ### Why suggest periodic reviews?
 
-Routine upkeep can miss whole topics. A [wider review](../lode-working.md#review-the-lode-periodically) should include rarely visited entries, which may hold the only record of a decision. The user can [delegate routine repairs](../lode-working.md#explore-consequential-choices-before-acting). Group non-urgent questions so independent work can continue.
+Routine upkeep can miss rarely visited topics that hold the only record of a decision. [Agree the review scope](../lode-working.md#review-the-lode-periodically) and group non-urgent questions so independent repairs can proceed.
 
 ### Who keeps earlier findings current?
 
-In the [billing trials](verification.md#startup-reads-in-codex), assistants routinely reported rerunning tests when asked for a recap. To keep recaps quick, [answer from the Lode alone](../lode-working.md#start-with-the-lode) and flag gaps.
+In the [billing trials](verification.md#startup-reads-in-codex), agents often reported rerunning tests for a recap. [Use the Lode alone](../lode-working.md#start-with-the-lode) to keep recaps quick and flag gaps.
 
-Owners manage outside changes. When given a task, the assistant [checks relevant evidence](../lode-working.md#start-with-the-lode) and [updates the record](../lode-working.md#revise-entries-as-you-learn). The Lode explains [why the team kept version 1](../README.md#how-it-works-in-practice). Before retiring it, check whether North Street has since switched. A later change can leave the original reasoning sound.
+Owners manage outside changes. For a task, the agent checks relevant evidence and [updates the record](../lode-working.md#revise-entries-as-you-learn). The Lode explains [why the team kept version 1](../README.md#how-it-works-in-practice). Before retiring it, check whether North Street has since switched. The original reasoning may still be sound.
 
 ## Plans and handovers
 
@@ -176,10 +163,10 @@ The need often emerges mid-conversation. [Offering to draft a plan](../lode-work
 
 ### Why keep handover details with the work?
 
-Our summary once pointed to a discussion after the plan had moved on to a trial. When there’s a plan, keep the [next step](../lode-working.md#leave-the-next-session-a-starting-point) there and link to it from the summary. A [handover](../lode-working.md#handovers) checks whether someone else can pick up the work.
+Our summary once pointed to a discussion after the plan had moved on to a trial. Keep the [next step](../lode-working.md#leave-the-next-session-a-starting-point) in the plan when there is one and link from the summary. A [handover](../lode-working.md#handovers) checks whether someone else can pick up the work.
 
 ### Why keep some plans?
 
-Once decisions, reasons and results are recorded by topic, keep a [closed plan](../lode-working.md#close-plans) only if the whole account still helps. The [README review](plans/archive/shorten-readme.md#what-changed) preserves the before-and-after comparison across sections. Its [checks](plans/archive/shorten-readme.md#checks) distinguish completed work from the proposed newcomer exercise. We kept the [original Redzen answers](redzen-trials.md#first-answers) so readers can check our conclusions.
+After recording decisions, reasons and results by topic, keep a [closed plan](../lode-working.md#close-plans) only if the whole account still helps. The [README review](plans/archive/shorten-readme.md#what-changed) preserves a section-by-section comparison and distinguishes [completed checks](plans/archive/shorten-readme.md#checks) from a proposed exercise.
 
-We lost the [reason for leaving an upgrade check implicit](verification.md#links-across-core-revisions) when we retired the setup review. We recovered it from Git. The core’s [guidance on lasting decisions](../lode-working.md#working-with-plans) already covers decisions to leave things as they are.
+When we retired the setup review, we lost the [reason for leaving an upgrade check implicit](verification.md#links-across-core-revisions) and recovered it from Git. [Lasting decisions](../lode-working.md#working-with-plans) include choices to leave things as they are.
