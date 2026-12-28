@@ -2,9 +2,7 @@
 
 Each numbered revision pairs the [shared instructions](lode-working.md) with their [licence](LICENSE). Projects choose [when to update](setup.md#updating-the-core).
 
-## Unreleased
-
-The working copy still carries the Revision 1 label. Compare both files when updating, even if the numbers match.
+## Revision 2 · 28 December 2026
 
 - A recap uses the Lode alone. When you give the agent a task, it checks for relevant changes.
 - When asking you to resolve a discrepancy, the agent spells out any assumption behind its recommendation.
@@ -12,7 +10,7 @@ The working copy still carries the Revision 1 label. Compare both files when upd
 - The agent puts serious warnings where readers need them and raises concerns before recording sensitive information.
 - Setup treats existing records as references until you agree which ones the agent may maintain.
 
-When updating, check links to the core throughout your project. The sections on [startup](lode-working.md#start-with-the-lode), [explaining topics](lode-working.md#explain-the-topic) and [plans](lode-working.md#working-with-plans) have new headings.
+The licence is unchanged. [Compare both files](setup.md#updating-the-core) and check links to the core throughout your project. The sections on [startup](lode-working.md#start-with-the-lode), [explaining topics](lode-working.md#explain-the-topic) and [plans](lode-working.md#working-with-plans) have new headings. For retiring a plan, link to [Close plans](lode-working.md#close-plans).
 
 ## Revision 1 · 19 December 2026
 

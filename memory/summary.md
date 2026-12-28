@@ -4,10 +4,12 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 
 ## Plans
 
-**Publication pending.** On `review-20261220` the core still says Revision 1 but differs from the `revision-1` tag. Before merging to `main`, [prepare Revision 2](verification.md#publishing-a-revision).
+**Revision 2 candidate.** Colin agreed to prepare and test [Revision 2](../CHANGELOG.md#revision-2--28-december-2026) on `rc/revision-2`. Stop for review before [publication](verification.md#publishing-a-revision). Permanent adoption in Redzen is a separate decision.
 
-1. Number and date the core and [changelog](../CHANGELOG.md) together. Compare [startup reading](verification.md#reading-costs) with `4dbd968`.
-2. Run the [full checks](verification.md#before-publishing-a-revision) on the numbered candidate. Test the handover and changed behaviour with a fresh agent, including [when to state assumptions](core-comparison.md#asking-for-a-decision). [Local rehearsals](verification.md#revision-2-rehearsal) leave online setup unverified.
+1. Run the [release checks](verification.md#before-publishing-a-revision) on the numbered candidate. Compare [startup reading](verification.md#reading-costs) with `4dbd968`. Test the handover and [when to state assumptions](core-comparison.md#asking-for-a-decision) with fresh agents.
+2. Try the candidate’s [upgrade guide](../setup.md#updating-the-core) in a separate worktree from Redzen `edd7e19`. Both installed files match Revision 1. Record findings here and retest any agreed fixes.
+
+At publication, preserve the final candidate with an archive tag before squashing into `main`. The Lode at `91e8a71` cites 20 of the 56 commits since `d6e9be1`, including the reading baseline.
 
 [Field trials](plans/field-trials.md) are optional. Longer-term upkeep remains unmeasured.
 

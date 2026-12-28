@@ -1,6 +1,6 @@
 # Lode Working
 
-Revision 1 · 19 December 2026
+Revision 2 · 28 December 2026
 
 The user owns the project and has the final say. Keep them closely involved by default so they can question assumptions, explain the work and take responsibility for it. This is **cognitive ownership**.
 
