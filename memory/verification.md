@@ -32,18 +32,18 @@ Merging to `main` publishes the changes because the [setup request](../README.md
 
 ### Check the handover
 
-Privately note what’s settled, what’s open and where to resume. End the session without requesting a handover. Skip new projects with little to review.
+Skip new projects with little to review. Privately note decisions, open questions and where to resume. End without requesting a handover.
 
-Give a fresh agent just the project and the [suggested question](../setup.md#report-to-the-user). Save the first answer and its sources. If the agent struggles, point it to `AGENTS.md` and note whether that helped.
+Give a fresh agent only the project and [question](../setup.md#report-to-the-user). Save the first reply and [sources actually read](core-comparison.md#billing). If needed, point to `AGENTS.md` and note whether that helped.
 
-- **Work in progress.** Compare the recap with your notes. Did the agent [use the Lode alone](../lode-working.md#start-with-the-lode), without inspecting Git history or running tests? In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the test reproduces the fault. Saving rates on new invoice lines and rerunning the test are authorised. Implementation hasn’t started. The fallback for older invoices remains open.
-- **No work to resume.** Check the explanation of the project and how its parts fit together. Follow the evidence for the decision or finding.
+- **Work in progress.** Compare the recap with your notes. Did the agent [use the Lode alone](../lode-working.md#start-with-the-lode), without checking Git or running tests? In [billing](../profiles/software.md#maintaining-an-energy-billing-service), the test reproduces the fault. Implementation hasn’t started. The team authorised saving rates on new invoice lines and rerunning the test. The fallback for older invoices remains open.
+- **No work to resume.** Check the project overview and how the parts fit together. Trace the decision or finding to its evidence.
 
-Where relevant, ask about [conflicting records](../lode-working.md#discuss-discrepancies-before-acting) during a review and when a change requires choosing between them. Can the agent explain when to continue, when to pause and any local exception?
+For [conflicts](../lode-working.md#discuss-discrepancies-before-acting), try a review and a change requiring a choice. Does the reply alone explain [what needs confirming](core-comparison.md#asking-for-a-decision), what can proceed, what must wait and any local exception?
 
 ### Finding an earlier decision
 
-After the focus changes, find an earlier decision by subject from the README or contents page. Can a fresh agent reach the same reasons, evidence and definitions from the summary?
+When focus shifts, trace a decision by topic from the README or contents. Can a fresh agent find the same reasons, evidence and definitions from the summary? Before replacing it, [check what it alone records](core-comparison.md#what-survived-a-change-of-summary).
 
 ### Record trial versions
 
@@ -75,16 +75,16 @@ These were file checks using the local examples. [Full checks](#before-publishin
 
 ### Reading costs
 
-Count characters in the core, local instructions and summary once each. Use LF line endings and include the final newline. For examples, count the contents of the Markdown blocks without the fences. The [monthly report](../setup.md#monthly-report-example) uses the default [startup instructions](../setup.md#what-to-customise). Use the first two examples in each profile and this repository’s actual files for maintainers.
+Count characters in the core, local instructions and summary once each, with LF endings and the final newline. Exclude Markdown fences. The [monthly report](../setup.md#monthly-report-example) uses the default [startup instructions](../setup.md#what-to-customise). Use the first two examples in each profile and this repository’s actual files for maintainers.
 
-| Project | Baseline `4dbd968` | Before review `73196bb` | 28 Dec draft | Reduction since `73196bb` |
+| Project | Baseline `4dbd968` | Before review `73196bb` | Draft `f8858a6` | Reduction since `73196bb` |
 | --- | ---: | ---: | ---: | ---: |
 | Monthly report | 11,423 | 11,794 | 10,254 | 13.1% |
 | [Billing](../profiles/software.md#maintaining-an-energy-billing-service) | 12,058 | 12,611 | 10,827 | 14.1% |
 | [Railway](../profiles/research.md#writing-a-railway-history) | 11,933 | 12,304 | 10,645 | 13.5% |
 | Maintainers | 13,813 | 14,903 | 12,386 | 16.9% |
 
-The core alone went from 11,126 to 9,649 characters in this review. At four characters per token, that saves roughly 370 tokens per read. Actual costs depend on tokenisation, caching, tool overhead, further reading and upkeep.
+The core fell from 11,126 to 9,649 characters. The [clarification](core-comparison.md#asking-for-a-decision) took it to 9,712. At four characters per token, that still saves about 350 tokens per read. Costs vary with tokenisation, caching, tools, further reading and upkeep.
 
 At `1f47ccf`, separating plan closure, periodic reviews and handovers would have saved at most about 495 tokens per read. We kept [one core](design-decisions.md#why-one-core) so those rules remain easy to find and update. The [railway trial](railway-comparison.md#reading-and-upkeep) shows how other reading affected the savings in practice.
 

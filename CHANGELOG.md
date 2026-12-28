@@ -7,6 +7,7 @@ Each numbered revision pairs the [shared instructions](lode-working.md) with the
 The working copy still carries the Revision 1 label. Compare both files when updating, even if the numbers match.
 
 - A recap uses the Lode alone. When you give the agent a task, it checks for relevant changes.
+- When asking you to resolve a discrepancy, the agent spells out any assumption behind its recommendation.
 - The agent records what you authorised, any limits and what still needs agreement so the next session can resume safely.
 - The agent puts serious warnings where readers need them and raises concerns before recording sensitive information.
 - Setup treats existing records as references until you agree which ones the agent may maintain.

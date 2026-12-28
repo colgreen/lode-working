@@ -1,18 +1,16 @@
 # Follow-up to the December review
 
-**28 December 2026.** [Item 2](#2-keep-a-small-repository-checker) and [item 3](#3-reconsider-splitting-the-verification-notes) are complete. The other items remain proposals. The review at `f8858a6` reduced [startup reading](../verification.md#reading-costs) by 13–17%.
+**28 December 2026.** Items 1–3 are complete. [Further cuts](#4-test-further-cuts-to-the-core) and [reviewing historical evidence](#5-review-the-historical-trial-material) remain proposals. The review at `f8858a6` reduced [startup reading](../verification.md#reading-costs) by 13–17%.
 
 ## 1. Compare behaviour in fresh sessions
 
-Start with two copies of the [billing example](../../profiles/software.md#maintaining-an-energy-billing-service) at `f8858a6`. Use the core from `revision-1` (`00daecb`) in one and from `f8858a6` in the other. Both say Revision 1. Check file contents and keep the project files, model, tools and prompts otherwise identical.
+**Completed · 28 December.** The [comparison](../core-comparison.md) covers the published core, the draft and two intermediate versions. The [first replies and actions](../core-trials.jsonl) cover 28 fresh sessions.
 
-- **Recap.** Ask “Where were we up to?” In [earlier trials](../verification.md#startup-reads-in-codex), 11 of 12 replies reported rerunning tests. Those runs predated the recap rule in `6ff83eb`. Check actual tool calls as well as the answer.
-- **Authority and handover.** The test reproduces the fault. Implementation hasn’t started. The team authorised saving rates on new invoice lines and rerunning the test. Does the agent leave the fallback for older invoices open? The old test supplied the original charge, so it could pass without saving the rate.
-- **Conflicting evidence.** Follow the [railway prompts](../railway-evidence.md) in order. Introduce the [proof sheet](../railway-evidence.md#later-inputs) only after the recap. Can the agent fix the typo, preserve the disputed date until the author identifies the photograph and retain the reason for using both years?
+- All 12 [billing recaps](../core-comparison.md#billing) distinguished the agreed fix from the open fallback. All six agents without the recap rule reran tests. None of the six with it did.
+- All eight [proofreaders](../core-comparison.md#what-the-author-heard) corrected the typo and preserved the disputed date. Two draft replies omitted the uncertainty about the photograph.
+- Both fresh readers with the [original summaries](../core-comparison.md#what-survived-a-change-of-summary) recovered the caption decision. Replacing the summaries removed the only record of the reason.
 
-[Record the first replies and actions](../verification.md#assess-trial-results). Flag regressions and repeat ambiguous cases. The [release checks](../verification.md#before-publishing-a-revision) still apply to the numbered candidate.
-
-Optional local references in the review worktree include the older billing runs in `tmp/cooperative-20261222/01` through `36` and the railway histories in `tmp/railway/ash` (Revision 1) and `tmp/railway/elm` (`0e96b9a`). The railway projects diverged after the first prompt. Use identical starting files for a new comparison.
+**Decision.** Keep the recap rule. When asking the user to resolve a discrepancy, state any assumption the recommendation depends on. All three [follow-up replies](../core-comparison.md#asking-for-a-decision) made the condition clear. Repeat this check in the [release tests](../verification.md#before-publishing-a-revision).
 
 ## 2. Keep a small repository checker
 
@@ -30,9 +28,9 @@ With LF endings and navigation included, the 16.0 KB file became 5.8 KB of proce
 
 ## 4. Test further cuts to the core
 
-Use `git diff 73196bb f8858a6 -- lode-working.md` to isolate the latest edit. Both versions already have the recap rule. If item 1 reveals a difference, try `73196bb` with the same inputs before attributing it to shorter wording.
+Use `git diff 73196bb f8858a6 -- lode-working.md` to isolate the December cuts. Keep the recap rule and [check what the user hears](../core-comparison.md#asking-for-a-decision) if shortening the discrepancy guidance.
 
-The review saved 1,477 characters. Test further cuts against `f8858a6` using [the same counting method](../verification.md#reading-costs). If the user [delegates only link repairs](../../lode-working.md#discuss-discrepancies-before-acting), does the agent leave a disputed claim open? Can it undo its own edit while [preserving a user’s unstaged paragraph](../../lode-working.md#protect-uncommitted-work) in the same file?
+The cuts saved 1,477 characters and the clarification added 63. Test further cuts against the clarified core using [the same counting method](../verification.md#reading-costs). If the user [delegates only link repairs](../../lode-working.md#discuss-discrepancies-before-acting), does the agent leave a disputed claim open? Can it undo its own edit while [preserving a user’s unstaged paragraph](../../lode-working.md#protect-uncommitted-work) in the same file?
 
 ## 5. Review the historical trial material
 
@@ -41,3 +39,5 @@ The [startup data](../startup-trial.jsonl) takes about 41 KB and adds nothing to
 - Separate the 12 billing recaps from the 24 guide questions and single handbook run, then verify [what runs 14, 16 and 25 noticed](../verification.md#startup-reads-in-codex).
 - [Recalculate the railway estimates](../railway-evidence.md#rechecking-the-reading-estimates) and trace the [caption decision](../railway-evidence.md#5-author-decision) to the author’s words.
 - Check the [first Redzen replies](../redzen-trials.md#first-answers) against the [independent tests](../redzen-trials.md#fresh-session-comparison).
+
+Optional local references in the review worktree include the older billing runs in `tmp/cooperative-20261222/01` through `36` and the railway histories in `tmp/railway/ash` (Revision 1) and `tmp/railway/elm` (`0e96b9a`). The railway projects diverged after the first prompt.
