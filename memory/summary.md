@@ -1,6 +1,6 @@
 # Maintainer summary
 
-Lode Working builds on Lode Coding and extends it beyond software development. The assistant maintains the Lode as work proceeds. This shared record gives assistants persistent project memory and lets people check the reasoning behind decisions independently.
+Lode Working builds on Lode Coding and extends it beyond software development. The AI agent maintains the Lode as work proceeds. This shared record gives agents persistent project memory and lets people check the reasoning behind decisions independently.
 
 ## Plans
 
@@ -10,6 +10,7 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 ## Map
 
 - The [design notes](design-decisions.md) explain who each document serves, how we choose examples, [why we share one core](design-decisions.md#why-one-core), when to pause and what to leave for the next session.
+- The [December README review](plans/archive/shorten-readme.md) compares section lengths and records the [checks](plans/archive/shorten-readme.md#checks). The [design notes](design-decisions.md#how-the-readme-introduces-lode-working) explain the editorial choices.
 - The [setup guide](../setup.md) covers adoption. The [billing service](../profiles/software.md#maintaining-an-energy-billing-service) and [railway history](../profiles/research.md#writing-a-railway-history) show the method in use.
 - [Verification](verification.md) covers routine checks, releases and trial results.
 - The [adoption record](verification.md#trial-adoptions) explains which Lodes cartpole-physics, piook and Redzen kept locally. The [Redzen trials](redzen-trials.md) and [railway comparison](railway-comparison.md) show what fresh sessions recovered. Longer-term upkeep remains unmeasured.

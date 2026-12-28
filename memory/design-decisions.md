@@ -12,19 +12,35 @@ The [original Lode Coding prompt](https://github.com/fjzeit/lode/blob/main/promp
 | [`AGENTS.md`](../AGENTS.md) | Set the rules and conventions for maintaining this repository. | Agents maintaining Lode Working |
 | [`memory/`](summary.md) | Preserve project knowledge, design decisions, their rationale, supporting evidence and ongoing plans. | People and agents maintaining Lode Working |
 
-The README helps readers decide whether to adopt the method. One test is to try recovering the reason for a past decision. If the existing records already answer that question, a Lode may add little. Leave operating instructions to the core and setup guide.
+### How the README introduces Lode Working
 
-The [suitability section](../README.md#would-lode-working-help-your-project) explains who maintains the record and what the owner needs to review. Readers can infer that reading and updating the Lode consumes tokens. Keep [reading estimates](verification.md#reading-costs) here for maintainers.
+The [README](../README.md) opens with shared project knowledge. Leading with “pick up where you left off” would overlook how people check evidence and question assumptions while a decision is still open. Even a mature library with no roadmap may need a record of which behaviours callers rely on and why.
+
+Use “AI agent” where readers might start reading or see the words in isolation, such as the link to the instructions and the speaker label in the dialogue. Once the context is clear, “agent” suffices and matches the [core](../lode-working.md).
+
+Using decisions as the only example made the Lode sound like a decision log. The introduction shows how [explanations at different levels of detail](../lode-working.md#explain-the-topic), including a system’s theory of operation, fit alongside specifications, trials, findings and reasons for decisions.
+
+The optimisation example shows why gaining knowledge is valuable in its own right. An investigation can explain why the current approach is worth keeping. The [core asks the agent to record what it learns](../lode-working.md#revise-entries-as-you-learn) even when the next step stays the same.
+
+Leave the details of using existing documentation to the [setup guide](../setup.md#existing-project). The Lode can include or link to existing records. The owner [chooses which documents the agent maintains](#who-chooses-what-the-assistant-maintains).
+
+The [suitability section](../README.md#would-lode-working-help-your-project) helps readers judge how easily they can find and use what they already know. Readers can recognise the problems in the four examples before learning how the agent addresses them. The last example shows how even a well-documented decision can go unnoticed.
+
+An earlier decision can matter months later on a different task. Explaining [how each session starts](../lode-working.md#start-with-the-lode) shows how the agent can draw on that knowledge without reading the whole Lode each time.
+
+Explain who maintains the record and what the owner needs to review. Leave operating instructions to the core and setup guide. Readers can infer that reading and updating the Lode consumes tokens. Keep [reading estimates](verification.md#reading-costs) here for maintainers.
 
 ### Example selection
 
 Use a few accessible fictional examples where an earlier decision or source matters when work resumes. Keep setup snippets general and put specialised examples in the profiles. The [monthly report](../lode-working.md#explain-the-topic) illustrates a rule and its rationale in one entry.
 
-The [shop importer example](../README.md#how-it-works-in-practice) starts with a feature request so the assistant has to raise the migration plan itself. Two teams with identical code could extend different versions if one intends to support both and the other plans to retire version 1.
+Both worked examples in the README concern software. The introduction shows how writers and researchers can trace conclusions back to evidence. Keep the railway history example in the [research profile](../profiles/research.md#writing-a-railway-history).
 
-The owner demonstrates cognitive ownership by explaining why the deadline justifies maintaining the feature twice. The [core](../lode-working.md#explore-consequential-choices-before-acting) already asks assistants to discuss trade-offs while the owner can influence the decision. Revisit that guidance if ordinary use shows owners struggling to explain or challenge earlier choices.
+The [shop importer example](../README.md#how-it-works-in-practice) starts with a feature request so the agent has to raise the migration plan itself. Two teams with identical code could extend different versions if one intends to support both and the other plans to retire version 1.
 
-Recording [objectives alongside decisions](../lode-working.md#explain-the-topic) explains why both versions gained a feature and why the team still plans to retire version 1. The [newcomer exercise](plans/field-trials.md#first-time-adoption) asks a person to reassess that decision when new evidence arrives.
+The owner demonstrates cognitive ownership by explaining why the deadline justifies maintaining the feature twice. The [core](../lode-working.md#explore-consequential-choices-before-acting) already asks agents to discuss trade-offs while the owner can influence the decision. Revisit that guidance if ordinary use shows owners struggling to explain or challenge earlier choices.
+
+The updated entry needs to stand on its own. It preserves the [original objective](../lode-working.md#explain-the-topic) of maintaining one importer, names the last shop on version 1 and explains why both versions needed delivery dates. The [newcomer exercise](plans/field-trials.md#first-time-adoption) asks a person to reassess that decision when new evidence arrives.
 
 ## Shared instructions and revisions
 
@@ -68,6 +84,8 @@ The project owner decides where to keep existing documentation and which records
 
 [Getting started](../README.md#getting-started) asks owners about existing procedures. [Setup](../setup.md#existing-project) calls for agreement on responsibilities and a [record in `AGENTS.md`](../setup.md#what-to-customise). A duty to document a rule after the [billing tests](../profiles/software.md#maintaining-an-energy-billing-service) pass gives no general authority to reorganise the guide.
 
+The agent can reorganise the Lode and delete completed plans in both new and existing projects. [What to expect](../README.md#what-to-expect) explains this authority and the owner’s option to set exceptions where readers on either route will see it.
+
 ### Who decides what sensitive information to keep?
 
 The user does. Financial records may be the point of a private project. A private interview used in a public history raises a different concern. [Raise such questions](../lode-working.md#decide-what-to-keep) while the user can act.
@@ -95,6 +113,10 @@ The [README](../README.md#what-to-expect) makes the dependency on automatic load
 The [report](../setup.md#report-to-the-user) may be [all the user reads](verification.md#piook-setup). One question lets them check [where work stands](verification.md#resuming-the-repository-review) or [trace a finding](verification.md#redzen-retrieval). A new project may have little to check. We keep [full handover tests](verification.md#check-the-handover) with the maintainer procedures.
 
 ## Organising project knowledge
+
+### Why call the folder `memory/`?
+
+When using Lode Coding at work, Colin was reluctant to ask colleagues to adopt its `lode/` folder name. We chose the more generic `memory/` so the name would make sense to people unfamiliar with the method. It’s the [default location](../lode-working.md#organise-the-lode-as-it-grows). A project can also use an [existing handover in `docs/`](../setup.md#what-to-customise).
 
 ### Why Git and Markdown?
 
@@ -170,7 +192,7 @@ Our summary once pointed to a discussion after the plan had moved on to a trial.
 
 ### Why keep some plans?
 
-We dropped the proposal to preserve every plan as first approved. Once decisions, reasons and results are recorded by topic, keep a [closed plan](../lode-working.md#close-plans) only if the whole account still helps. In December 2026 we retired seven plans here. The [Redzen trials](redzen-trials.md) warranted a permanent record because readers can check the original answers.
+We dropped the proposal to preserve every plan as first approved. Once decisions, reasons and results are recorded by topic, keep a [closed plan](../lode-working.md#close-plans) only if the whole account still helps. On 23 December 2026 we retired seven archived plans in `4dbd968`. The [README review](plans/archive/shorten-readme.md#what-changed) preserves the before-and-after comparison across sections. The [Redzen trials](redzen-trials.md) warranted a permanent record because readers can check the original answers.
 
 We lost the [reason for leaving an upgrade check implicit](verification.md#links-across-core-revisions) when we retired the setup review. We recovered it from Git and kept the core unchanged. Its [guidance on lasting decisions](../lode-working.md#working-with-plans) already covers decisions to leave things as they are.
 
