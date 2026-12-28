@@ -60,6 +60,8 @@ A [new project](../setup.md#new-project) can start with its purpose and a few co
 
 Both routes lead to [installation](../setup.md#install-the-shared-files). In the earlier guide, following links could skip local rules and the check for scratch files. Reading straight through could lead to copying before comparison. The guide now puts comparison first. [Updates](../setup.md#updating-the-core) reuse verification without repeating the investigation.
 
+We kept the two routes brief and left unusual cases such as interrupted installations to the assistant’s judgement.
+
 ### Who chooses what the assistant maintains?
 
 The project owner decides where to keep existing documentation and which records the assistant may maintain as part of the Lode. A team can use [`docs/handover.md` as its summary](../setup.md#what-to-customise) while keeping signed plans alongside it as evidence of approval. An assistant that assumes it maintains the whole folder could [delete a signed plan](../lode-working.md#close-plans) when the work ends.
@@ -152,7 +154,7 @@ Routine upkeep can leave whole topics untouched. An old entry can still be the o
 
 ### Who keeps earlier findings current?
 
-Colin asks “Where were we?” to recover where we left off. Answer from the summary and relevant Lode entries alone. If the record leaves a gap, say what’s missing. Checking Git or rerunning tests can delay the answer before we know which work Colin wants to pursue.
+Quick, inexpensive recovery of context is a central benefit of maintaining a Lode. In the [billing trials](verification.md#startup-reads-in-codex), 11 of 12 replies to “Where were we up to?” reported rerunning tests. We made [answering from the Lode alone](../lode-working.md#start-with-the-lode) the shared default for recaps. If the record leaves a gap, say what’s missing. Checking Git history or rerunning tests can wait until a task calls for it.
 
 Owners manage outside changes. Once given a task, the assistant should [check relevant evidence](../lode-working.md#start-with-the-lode) and [update the record](../lode-working.md#revise-entries-as-you-learn) as needed. The Lode explains why the importer stayed. A request to retire it calls for checking whether North Street has since switched. A change over time need not mean the earlier account was wrong.
 
@@ -164,10 +166,12 @@ The need often emerges mid-conversation. [Offering to draft a plan](../lode-work
 
 ### Why keep handover details with the work?
 
-Our summary once pointed to a discussion after the plan had moved on to a trial. Keep the next step in one place. The summary links to the plan or holds the details itself. A [handover](../lode-working.md#handovers) checks whether someone else can pick up the work.
+Our summary once pointed to a discussion after the plan had moved on to a trial. The summary changed in 22 of the 34 commits from `d6e9be1` to `4dbd968`. At `2e9577e` we stopped repeating the next review question in the summary and linked to the plan instead. Keep the next step in one place. A [handover](../lode-working.md#handovers) checks whether someone else can pick up the work.
 
 ### Why keep some plans?
 
 We dropped the proposal to preserve every plan as first approved. Once decisions, reasons and results are recorded by topic, keep a [closed plan](../lode-working.md#close-plans) only if the whole account still helps. In December 2026 we retired seven plans here. The [Redzen trials](redzen-trials.md) warranted a permanent record because readers can check the original answers.
+
+We lost the [reason for leaving an upgrade check implicit](verification.md#links-across-core-revisions) when we retired the setup review. We recovered it from Git and kept the core unchanged. Its [guidance on lasting decisions](../lode-working.md#working-with-plans) already covers decisions to leave things as they are.
 
 A closed plan can still link to an open one. For example, by 23 December 2026 we had written the [newcomer exercise](plans/field-trials.md#first-time-adoption) but had yet to try it. The date preserves that distinction. The link lets readers inspect the exercise. [Update affected links](../lode-working.md#authority-within-the-lode) if it moves.

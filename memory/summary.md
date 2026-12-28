@@ -4,10 +4,7 @@ Lode Working builds on Lode Coding and extends it beyond software development. T
 
 ## Plans
 
-Answer “Where were we?” from this summary and the relevant Lode entries alone. Check for outside changes when a task calls for it.
-
-- **Current discussion.** Work through the [23 December independent review](plans/review-2026-12-23.md) one finding at a time. The plan identifies the next decision.
-- **Publication pending.** The 20 and 22 December reviews are complete on `review-20261220`. We [rehearsed setup and upgrades](verification.md#revision-2-rehearsal) with the changed core, which still carries the [Revision 1](https://github.com/colgreen/lode-working/tree/revision-1) label. Before merging to `main`, [prepare Revision 2](verification.md#publishing-a-revision), update the [changelog](../CHANGELOG.md) and run the full checks on the numbered candidate.
+- **Publication pending.** The December reviews are complete on `review-20261220`. We [rehearsed setup and upgrades](verification.md#revision-2-rehearsal) with the changed core, which still carries the [Revision 1](https://github.com/colgreen/lode-working/tree/revision-1) label. Before merging to `main`, [prepare Revision 2](verification.md#publishing-a-revision), update the [changelog](../CHANGELOG.md) and run the full checks on the numbered candidate.
 - **Optional [field trials](plans/field-trials.md).** We could observe a newcomer trying setup, follow a Redzen design discussion if Colin considers splitting the library, or compare the Lode with ordinary documentation.
 
 ## Map

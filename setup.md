@@ -117,7 +117,7 @@ Compare both local files with the proposed pair, even if the numbers match. Expl
 
 If you’re unsure whether a difference reflects a deliberate local change, discuss it with the user before replacing the file. If the core contains local edits, agree which rules to keep in the project’s own instructions.
 
-Once agreed, replace the [two files](#what-to-copy) together. Keep the Lode and plans in place. Repeat the [file and link checks](#verify-the-setup).
+Once agreed, replace the [two files](#what-to-copy) together. Keep the Lode and plans in place. Repeat the [file and link checks](#verify-the-setup). Check links from elsewhere in the project to the updated files, particularly links to renamed or removed headings.
 
 ## Examples and reference
 

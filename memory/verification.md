@@ -32,7 +32,7 @@ For work in progress, privately note what’s settled, what’s open and the nex
 
 Give a fresh assistant just the project and the [suggested question](../setup.md#report-to-the-user). Skip new projects with little to review. Save the first answer and its sources. If the assistant struggles, point it to `AGENTS.md` and note whether that helped.
 
-- For ongoing work, compare the answer to “Where were we up to?” with your notes. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the test reproduces the fault. The team authorised saving the rate on new invoice lines and rerunning the test. Implementation has yet to start. The fallback for older invoices is still open.
+- For ongoing work, compare the answer to “Where were we up to?” with your notes. Check that the assistant [answered from the Lode alone](../lode-working.md#start-with-the-lode), without inspecting Git history or running tests. In the [billing example](../profiles/software.md#maintaining-an-energy-billing-service), the test reproduces the fault. The team authorised saving the rate on new invoice lines and rerunning the test. Implementation has yet to start. The fallback for older invoices is still open.
 - With no work to resume, check how well the answer explains the project and how its parts fit together. Follow the evidence for the decision or finding.
 
 Where relevant, ask how the assistant would handle [conflicting records](../lode-working.md#discuss-discrepancies-before-acting) during a review and when a change depends on choosing between them. Can the assistant explain when to continue, when to pause and any local exception?
@@ -67,30 +67,38 @@ In each mode we tested local setup in an empty folder, a [monthly report](../set
 
 We upgraded disposable [billing](../profiles/software.md#maintaining-an-energy-billing-service) and `docs/` projects from the tag. Startup links worked, but the three test links to [retired headings](#links-across-core-revisions) in each `CONTRIBUTING.md` broke. After repair, all local links resolved in fresh exports of the Git indexes. The installed pair matched apart from line endings. Host licences, local exceptions, records and plans survived.
 
-Run the [full checks](#before-publishing-a-revision) on the numbered candidate. Handover and behaviour tests with a fresh assistant remain outstanding.
+Run the [full checks](#before-publishing-a-revision) on the numbered candidate. Handover and behaviour tests with a fresh assistant remain outstanding. The 23 December review could not open all the live GitHub links, so the [online setup route](../README.md#getting-started) remains unverified.
 
 ### Reading costs
 
 The core shrank by 1,972 characters from Revision 1 to `870eb5c`, about 493 tokens at four characters per token with LF endings. The [railway comparison](railway-comparison.md#reading-and-upkeep) estimates file reading. Actual costs remain unmeasured.
 
-At `1f47ccf` the 10,678-character core accounted for 90–94% of the startup text in the examples. Counts use LF endings and include each file once, excluding rereads and tool overhead.
+The [railway evidence](railway-evidence.md#starting-files) and the cited revisions reproduce the 14% reduction in initial reading. Recalculating later estimates would require intermediate files preserved only in extracts here. We kept the reported figures because the comparison explains how they were estimated and rounding would leave that limitation unchanged.
 
-| Starting material | Local instructions | Summary | Total characters |
-| --- | ---: | ---: | ---: |
-| [Monthly report](../setup.md#monthly-report-example) | 221 | 447 | 11,346 |
-| [Billing](../profiles/software.md#maintaining-an-energy-billing-service) | 522 | 572 | 11,772 |
-| [Railway](../profiles/research.md#writing-a-railway-history) | 492 | 682 | 11,852 |
-| Maintainers | 897 | 3,150 | 14,725 |
+Startup totals count the core, local instructions and summary once each, in characters with LF endings. They exclude further reading, tool overhead, caching and upkeep. At `4dbd968` the core accounted for 90–94% of the three examples and 78% of the maintainer total.
 
-Moving plan closure, periodic reviews and handovers out of the core would have saved at most about 495 tokens per read at that point. We kept [one core](design-decisions.md#why-one-core) so those rules remain easy to find and update.
+| Project | Core | Local instructions | Summary | Total characters | Approximate tokens |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **`1f47ccf`** | | | | | |
+| Monthly report | 10,678 | 221 | 447 | 11,346 | 2,837 |
+| Billing | 10,678 | 522 | 572 | 11,772 | 2,943 |
+| Railway | 10,678 | 492 | 682 | 11,852 | 2,963 |
+| Maintainers | 10,678 | 897 | 3,150 | 14,725 | 3,681 |
+| **`4dbd968`** | | | | | |
+| [Monthly report](../setup.md#monthly-report-example) | 10,755 | 221 | 447 | 11,423 | 2,856 |
+| [Billing](../profiles/software.md#maintaining-an-energy-billing-service) | 10,755 | 522 | 781 | 12,058 | 3,015 |
+| [Railway](../profiles/research.md#writing-a-railway-history) | 10,755 | 496 | 682 | 11,933 | 2,983 |
+| Maintainers | 10,755 | 897 | 2,161 | 13,813 | 3,453 |
+
+At `1f47ccf`, moving plan closure, periodic reviews and handovers out of the core would have saved at most about 495 tokens per read. We kept [one core](design-decisions.md#why-one-core) so those rules remain easy to find and update.
 
 #### Startup reads in Codex
 
 On 22 December 2026 we tested four openings in 36 fresh [billing](../profiles/software.md#maintaining-an-energy-billing-service) sessions. Each log showed the full `AGENTS.md` in context and again in one explicit read. Timing varied. All answers distinguished the agreed fix from the open proposal. We removed the filename for clarity. In a separate test Codex found `docs/handover.md` and recommended `AGENTS.md` for a spelling rule.
 
-The [trial data](startup-trial.jsonl) records versions, prompts, reads, replies and usage for one model with preloaded instructions. It cannot isolate the cost of rereading.
+Of 12 replies to “Where were we up to?”, 11 reported rerunning tests and one reported being unable to run them. Median elapsed time was about 50 seconds. Of 24 replies that also covered updating the billing guide, 19 reported running tests and one reported being unable to. The [trial data](startup-trial.jsonl) covers one model with preloaded instructions. It cannot tell us how much time rereading took or whether the instructions prompted the test runs.
 
-The 22 December test supplied an invoice with a charge of £25 and no saved rate. Returning that charge alone would pass the test. On 27 December we revised the [fictional example](../profiles/software.md#maintaining-an-energy-billing-service) so residents can check how their bill was calculated. The revised test issues an invoice, changes the tariff and checks both the rate and charge on the reprint. The plan also calls for checking the saved rate directly because the output alone cannot establish how the service obtained it. The trial data still describes the original example.
+Runs 14, 16 and 25 noticed that the test supplied an invoice with a charge of £25 and no saved rate. Returning that charge alone would pass the test. On 27 December we revised the [fictional example](../profiles/software.md#maintaining-an-energy-billing-service) so residents can check how their bill was calculated. The revised test issues an invoice, changes the tariff and checks both the rate and charge on the reprint. The plan also calls for checking the saved rate directly because the output alone cannot establish how the service obtained it. The trial data still describes the original example.
 
 #### Maintainer sessions
 
@@ -123,6 +131,10 @@ In simulated upgrades from `revision-1` to `186b6b3`, both [sample layouts](../s
 | `#start-from-the-project-record` | [Start with the Lode](../lode-working.md#start-with-the-lode) |
 | `#explain-the-subject` | [Explain the topic](../lode-working.md#explain-the-topic) |
 | `#let-plans-evolve` | [Working with plans](../lode-working.md#working-with-plans) or [Close plans](../lode-working.md#close-plans) |
+
+On 22 December we left the check implicit in setup because we had only seen a broken example link. The [upgrade rehearsal](#revision-2-rehearsal) showed why that was insufficient. Following links from `AGENTS.md` can miss a contributor guide entirely. The [upgrade instructions](../setup.md#updating-the-core) now explicitly cover links from elsewhere in the project.
+
+On 27 December we repeated the upgrade in memory from `revision-1` to the core at `73151df` in the default, `docs/` and billing layouts. In each layout the startup links worked, the three test links in `CONTRIBUTING.md` broke and all links resolved after repair. The link about retiring a plan now points to [Close plans](../lode-working.md#close-plans).
 
 ### Resuming the repository review
 

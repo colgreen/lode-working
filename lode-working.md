@@ -12,6 +12,8 @@ Start each session by reading the project summary. Local rules take precedence. 
 
 Consult the Lode before investigating a topic. Use the map to find relevant entries and read the sections and definitions you need. Consult plans where relevant to the user’s request. Read further as needed to check dependencies or evidence.
 
+When asked where work left off, answer from the Lode alone. If the record is incomplete, say so. When given a task, check for changes that could affect it.
+
 Draw on the Lode in your answers.
 
 ## Explore consequential choices before acting
