@@ -177,6 +177,24 @@ After the tasks, I asked each reader which files it had read, without reopening 
 | Resume | README, Low Bridge chapter and notes, interview | Reread Low Bridge chapter | East Mill chapter and notes, timeline, diary and notice |
 | Retrieval | Map, East Mill chapter and notes, captions, timeline, diary and notice | README and interview. Reread East Mill notes, diary, notice and captions | — |
 
+### Rechecking the reading estimates
+
+On 28 December we reproduced all eight [session estimates](railway-comparison.md#reading-and-upkeep) from the trial snapshots. To check the arithmetic without those snapshots, start with the [original files](#starting-files). Apply the lengths below from the indicated session onwards, counting each full read in characters with LF endings. At retrieval, also use the [replacement summary and map](#later-inputs).
+
+| From session | File | Revision 1 | Candidate |
+| --- | --- | ---: | ---: |
+| Low Bridge | `memory/summary.md` | 589 | 616 |
+| Low Bridge | `chapters/east-mill.md` | 461 | 453 |
+| Low Bridge | `notes/east-mill.md` | 585 | 420 |
+| Low Bridge | `timeline.md` | 193 | 191 |
+| Resume | `memory/summary.md` | 1,023 | 931 |
+| Resume | `chapters/low-bridge.md` | 220 | 219 |
+| Resume | `notes/low-bridge.md` | 304 | 252 |
+| Retrieval | `notes/east-mill.md` | 887 | 722 |
+| Retrieval | `plates.md` | 132 | 130 |
+
+These lengths verify the sums. Which files the agents read remains self-reported.
+
 ## Starting files
 
 The [railway profile](../profiles/research.md#writing-a-railway-history) has changed since the trial. Use `git show 0e96b9a:profiles/research.md` for **both** projects. Save its two examples as `AGENTS.md` and `memory/summary.md`. From each [revision under test](railway-comparison.md#how-the-comparison-worked), add `lode-working.md` and copy `LICENSE` to `lode-working.LICENSE`. Add the eight files below. Use UTF-8, LF endings and a final newline.

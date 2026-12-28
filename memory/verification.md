@@ -90,6 +90,8 @@ At `1f47ccf`, separating plan closure, periodic reviews and handovers would have
 
 The [trial data](startup-trial.jsonl) starts with the configuration, prompts and example files from 22 December 2026. Each subsequent line records one session’s reads, timing, token counts and reply. Filter by `question` for billing recaps (`restart`), billing guide questions (`guide`) or the handbook in `docs/` (`layout`, run 37).
 
+On 28 December we matched the 36 billing projects to the software profile at `e710c10` and the first record’s `extraFiles`. Each core had six guide questions and three recaps. In the data, `current` means `e710c10`, `shorter` means `6bcbd7e` and `noFilename` means `88226d1`. For `proposed`, insert `proposedAddition` after the first sentence under “Start with the Lode” in `e710c10`.
+
 - We tried four versions of the core’s opening. Codex reread the preloaded `AGENTS.md` in all 36 billing runs. All distinguished the agreed fix from the open proposal. We left the filename to [setup](../setup.md#what-to-customise).
 - Of 12 replies to “Where were we up to?”, 11 reported rerunning tests and one reported being unable to. One model with preloaded instructions cannot tell us what prompted those checks or how much time rereading took.
 - Runs 14, 16 and 25 noticed that the test supplied the £25 charge. Returning it would pass without saving the rate. On 27 December we revised the [billing example](../profiles/software.md#maintaining-an-energy-billing-service) to require the original rate on reprints and a direct check of the saved rate.
