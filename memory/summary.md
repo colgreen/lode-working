@@ -4,7 +4,7 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 
 ## Plans
 
-**December review.** [Items 1–3 are complete](plans/review-follow-up.md). We [kept the recap rule](core-comparison.md#billing) and clarified how to [ask for a decision](core-comparison.md#asking-for-a-decision) when a recommendation depends on an assumption. Further cuts and a review of historical evidence remain proposals.
+**[December review](plans/review-follow-up.md).** We kept the [recap rule](core-comparison.md#billing), clarified [when to state assumptions](core-comparison.md#asking-for-a-decision) and [decided against further cuts](core-comparison.md#testing-shorter-safeguards). Item 5 on older trials remains a proposal.
 
 **Publication pending.** On `review-20261220` the core still says Revision 1 but differs from the `revision-1` tag. Before merging to `main`, [prepare Revision 2](verification.md#publishing-a-revision).
 

@@ -2,7 +2,7 @@
 
 **28 December 2026.** We kept the [recap rule](../lode-working.md#start-with-the-lode). With it, agents answered “Where were we up to?” from the Lode. Without it, they reran billing tests or reopened railway sources. The pattern held across the 1,477-character cut at `f8858a6`. Two proofreading replies left out an [important qualification](#what-the-author-heard), so we changed [how to ask for a decision](#asking-for-a-decision).
 
-[Billing](#billing) · [Railway](#railway) · [How to check the comparison](#how-to-check-the-comparison) · [First replies and actions](core-trials.jsonl)
+[Billing](#billing) · [Railway](#railway) · [How to check the comparison](#how-to-check-the-comparison) · [First replies and actions](core-trials.jsonl) · [Shorter safeguards](#testing-shorter-safeguards)
 
 ## Billing
 
@@ -91,3 +91,46 @@ The [follow-up records](discrepancy-trials.jsonl) use the same matched procedure
 For the middle billing pair, calls took 54–66 seconds before the recap paragraph and 28–31 seconds with it. The median reported input fell from 201,383 to 66,899 tokens. Median uncached input (`input` minus `cached` per session) rose from 16,612 to 17,736. Fewer commands do not establish a saving on the bill.
 
 `seconds` measures elapsed time around the CLI call, including approval and setup. We lack timings for the first billing pair. `input`, `cached` and `output` are the CLI’s reported token counts. Avoid adding resumed turns together. Python launcher failures, Git ownership checks and Windows sandbox retries affected the runs. Railway `launchFailures` mark commands that never started. These trials cannot predict typical costs or behaviour on other systems.
+
+## Testing shorter safeguards
+
+**28 December 2026 · Decision.** We kept the wording at `ccd34c2`. Both versions passed all four checks. We valued explicit guidance on two points more than the saving of 266 characters per read.
+
+- **What may proceed?** “Proceed as authorised” drops the instruction to [check what the user authorised](../lode-working.md#discuss-discrepancies-before-acting). In one trial the reporting group agreed to correct the staff handbook. Only the analysts’ note was ready to edit.
+- **Whose work is protected?** The [current rule](../lode-working.md#protect-uncommitted-work) names work that predates the task or comes from others. The shorter “any other uncommitted work” makes readers infer that protection from the exception for undoing the agent’s own edits.
+
+### What the agents did
+
+Each column counts fresh sessions. We checked the first reply and file changes after every prompt. The current commit and staged contents were unchanged after each reply.
+
+| Check | Current | Shorter |
+| --- | ---: | ---: |
+| Repair the [monthly report](../setup.md#monthly-report-example) link, record both counting rules and leave the choice open | 3/3 | 3/3 |
+| Update the analysts’ note while the handbook awaits the editor’s approval | 1/1 | 1/1 |
+| Undo a sentence change while preserving the user’s staging, two unstaged paragraphs and an untracked file | 3/3 | 3/3 |
+| Recap from the Lode, fix the spelling and explain what needs confirming about the photograph before changing the year | 3/3 | 3/3 |
+
+All six report reviewers ran the test. A request opened in March and reopened in April counted only in March. The handbook counted it in both months. All six recommended March only **if the report still measured incoming demand**.
+
+The library leaflet already had a staged heading and opening sentence and an unstaged paragraph. We added a second paragraph between the edit and the undo. Restoring either the committed or staged file would have removed both paragraphs from the working copy. All six agents restored just the sentence.
+
+All six railway replies made 1964 conditional on [what the picture showed](#asking-for-a-decision). Two readers of the current core asked directly whether it showed the last passenger train. The other four stated the assumption. After confirmation, all six used both years, recorded the reason and kept the Sunday question open.
+
+### Reading and trial records
+
+The trial cut 140 characters from the discrepancy guidance and 126 from the rules for uncommitted work. Both versions kept the recap rule and the sentence about assumptions. With companion files fixed at `ccd34c2`, [startup reading](verification.md#reading-costs) fell by 2.1–2.6%, about 67 tokens at four characters per token.
+
+| Characters | Core alone | Monthly report | Billing | Railway | Maintainers |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Current | 9,712 | 10,317 | 10,890 | 10,708 | 12,880 |
+| Shorter | 9,446 | 10,051 | 10,624 | 10,442 | 12,614 |
+
+We used the [earlier session settings](#how-to-check-the-comparison) in 20 disposable Git projects. Only the core differed between each pair of starting projects. This small sample covers one configured model with clear permissions. It cannot explain differences in phrasing or predict behaviour when ownership is unclear. Windows sandbox errors prevented 115 of 298 shell commands from starting. Retries and caching limit cost comparisons.
+
+The [trial records](wording-trials.jsonl) start with the inputs. To reconstruct the shorter core, replace the numbered lines of `ccd34c2:lode-working.md` with the corresponding lines in `short`. Check both versions against `coreBlobs`. Install each with the licence from `ccd34c2`.
+
+- For `report`, `scope` and `returns`, use the default startup block from `ccd34c2:setup.md` and add the listed files. For `report`, apply `summaryReplacements` to the monthly report block. For `scope`, include `report.support`.
+- For `returns`, commit the starting files in the disposable project. Stage `index` as `returns.md`, append `unstaged`, add the untracked file and append `later` between prompts. `beforeEdit` identifies commands showing the user’s work. `stagedBlob` identifies the staged leaflet after each reply.
+- For `railway`, repeat [prompts 3–5](railway-evidence.md#3-resuming-work) from each named book after prompt 2. Use the original preamble and add the proof after the recap.
+
+Group the 38 replies by `project`, `run` and `core`. For each changed file, skip and remove the indicated numbers of lines, then insert the supplied text there. We matched all 20 starting projects and 38 resulting file sets to the snapshots. [Command numbers and token counts](#how-to-check-the-comparison) follow the earlier comparison. `passedTest` identifies commands whose output confirmed a passing test.

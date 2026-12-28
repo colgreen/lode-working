@@ -1,6 +1,6 @@
 # Follow-up to the December review
 
-**28 December 2026.** Items 1–3 are complete. [Further cuts](#4-test-further-cuts-to-the-core) and [reviewing historical evidence](#5-review-the-historical-trial-material) remain proposals. The review at `f8858a6` reduced [startup reading](../verification.md#reading-costs) by 13–17%.
+**28 December 2026.** Items 1–4 are complete. [Reviewing historical evidence](#5-review-the-historical-trial-material) remains a proposal. The review at `f8858a6` reduced [startup reading](../verification.md#reading-costs) by 13–17%.
 
 ## 1. Compare behaviour in fresh sessions
 
@@ -28,9 +28,9 @@ With LF endings and navigation included, the 16.0 KB file became 5.8 KB of proce
 
 ## 4. Test further cuts to the core
 
-Use `git diff 73196bb f8858a6 -- lode-working.md` to isolate the December cuts. Keep the recap rule and [check what the user hears](../core-comparison.md#asking-for-a-decision) if shortening the discrepancy guidance.
+**Completed · 28 December.** We [compared the clarified core with a shorter copy](../core-comparison.md#testing-shorter-safeguards) in 20 fresh sessions. Both versions passed the checks for delegated link repairs, limits on agreed work, undoing an edit and explaining a disputed date. We checked all 38 replies and reproduced the file changes from the [trial records](../wording-trials.jsonl).
 
-The cuts saved 1,477 characters and the clarification added 63. Test further cuts against the clarified core using [the same counting method](../verification.md#reading-costs). If the user [delegates only link repairs](../../lode-working.md#discuss-discrepancies-before-acting), does the agent leave a disputed claim open? Can it undo its own edit while [preserving a user’s unstaged paragraph](../../lode-working.md#protect-uncommitted-work) in the same file?
+**Decision.** Leave the core unchanged. We preferred to spell out how to check the user’s authorisation and protect earlier work. The shorter version saved [266 characters per read](../core-comparison.md#reading-and-trial-records). We observed no regression in these trials.
 
 ## 5. Review the historical trial material
 
