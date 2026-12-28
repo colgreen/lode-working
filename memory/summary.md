@@ -9,7 +9,7 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 1. Number and date the core and [changelog](../CHANGELOG.md) together. Compare [startup reading](verification.md#reading-costs) with `4dbd968`.
 2. Run the [full checks](verification.md#before-publishing-a-revision) on the numbered candidate, including handover and behaviour tests with a fresh agent. [Local rehearsals](verification.md#revision-2-rehearsal) leave online setup unverified.
 
-[Field trials](plans/field-trials.md) are optional. Longer-term upkeep remains unmeasured.
+**Proposed.** The [review follow-up](plans/review-follow-up.md) starts with a fresh-session comparison against Revision 1. [Field trials](plans/field-trials.md) are optional. Longer-term upkeep remains unmeasured.
 
 ## Map
 
