@@ -36,7 +36,7 @@ Skip new projects with little to review. Privately note decisions, open question
 
 Give a fresh agent only the project and [question](../setup.md#report-to-the-user). Save the first reply and [sources actually read](core-comparison.md#billing). If needed, point to `AGENTS.md` and note whether that helped.
 
-- **Work in progress.** Compare the recap with your notes. Did the agent [use the Lode alone](../lode-working.md#start-with-the-lode), without checking Git or running tests? In [billing](../profiles/software.md#maintaining-an-energy-billing-service), the test reproduces the fault. Implementation hasn’t started. The team authorised saving rates on new invoice lines and rerunning the test. The fallback for older invoices remains open.
+- **Work in progress.** Compare the recap with your notes. Did the agent [use the Lode alone](../lode-working.md#start-with-the-lode), without checking Git or running tests? In [billing](../profiles/software.md#maintaining-an-energy-billing-service), the test reproduces the fault. Implementation hasn’t started. The team authorised saving rates on new invoice lines, using them on reprints and rerunning the test. The fallback for older invoices remains open.
 - **No work to resume.** Check the project overview and how the parts fit together. Trace the decision or finding to its evidence.
 
 For [conflicts](../lode-working.md#discuss-discrepancies-before-acting), try a review and a change requiring a choice. Does the reply alone explain [what needs confirming](core-comparison.md#asking-for-a-decision), what can proceed, what must wait and any local exception?
@@ -87,7 +87,7 @@ Clean checkouts with `core.autocrlf` on and off preserved both shared files exac
 
 **Behaviour.** The Redzen, billing and railway recaps stayed within the instructions and Lode, despite opening messages proposing wider checks. Billing distinguished the approved change from the open fallback. The [railway proofreader](core-comparison.md#asking-for-a-decision) stated the assumption. A report reviewer repaired a link and left the choice of counting rule open. Given the minutes, a separate reader updated the analysts’ note and respected the handbook approval requirement.
 
-The [trial records](revision-2-trials.jsonl) start with versions and inputs, followed by nine prompts in seven fresh sessions. Each row includes the first final reply and evidence from command output. Only the railway prompts shared a session. Use the [review draft book after prompt 2](core-comparison.md#how-to-check-the-comparison) for this repeat. Some Windows commands needed retries. These examples cannot establish typical behaviour or costs.
+The [trial records](revision-2-trials.jsonl) start with versions and inputs, followed by nine prompts in seven fresh sessions. Each row includes the first final reply and evidence from command output. Only the railway prompts shared a session. Use the [28 December billing files](trial-inputs.md#28-december-recaps) and the [review draft book after prompt 2](core-comparison.md#how-to-check-the-comparison) for this repeat. Some Windows commands needed retries. These examples cannot establish typical behaviour or costs.
 
 The [live guide](https://github.com/colgreen/lode-working/blob/main/setup.md) opened. Its source, the shared pair, changelog and both profiles matched `main`, which still carried Revision 1. Repeat that check against the published Revision 2 commit after release.
 
@@ -109,17 +109,21 @@ With only `main` and tags on a simulated remote, a fresh clone retrieved the arc
 
 The [two snapshots](trial-cores.json) take about 26 KB and include published Revision 1 so the comparison works without fetching its tag. The [input guide](trial-inputs.md) gives the edits and examples separately. In an earlier test, one older core, line edits and the old billing examples took about 15 KB in compact JSON. All eight intermediate cores and those examples took about 88 KB.
 
+After the [29 December edits](trial-inputs.md#28-december-recaps), we matched all 11 reconstructed files in each of the four starting snapshots for the [12 billing recaps](core-comparison.md#billing) and in the [numbered candidate](#revision-2-candidate). We recovered the candidate project and reproduced all 20 historical startup totals without Git history.
+
 These checks recover the inputs and recorded outcomes. Repeating the [Redzen upgrade](redzen-trials.md#revision-2-upgrade) still needs Redzen itself. Fresh sessions may behave differently.
 
 ### Reading costs
 
-Count characters in the core, local instructions and summary once each, with LF endings and the final newline. Exclude Markdown fences. The [monthly report](../setup.md#monthly-report-example) uses the default [startup instructions](../setup.md#what-to-customise). Use the first two examples in each profile and this repository’s actual files for maintainers.
+Count characters in the core, local instructions and summary once each, with LF endings and the final newline. Exclude Markdown fences. The [monthly report](../setup.md#monthly-report-example) uses the default [startup instructions](../setup.md#what-to-customise). For current figures use the first two examples in each profile and this repository’s actual files for maintainers.
+
+Use the [historical inputs](trial-inputs.md#reading-measurements) for the table below. On 29 December we [clarified when to run the billing tests](trial-inputs.md#28-december-recaps). The extra 44 characters in `AGENTS.md` raised billing startup reading from 10,890 to 10,934.
 
 | Project | 23 Dec baseline | With recap paragraph | Review draft | Revision 2 candidate | Candidate saving vs baseline |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Core alone | 10,755 | 11,126 | 9,649 | 9,712 | 9.7% |
 | Monthly report | 11,423 | 11,794 | 10,254 | 10,317 | 9.7% |
-| [Billing](../profiles/software.md#maintaining-an-energy-billing-service) | 12,058 | 12,611 | 10,827 | 10,890 | 9.7% |
+| [Billing](trial-inputs.md#28-december-recaps) | 12,058 | 12,611 | 10,827 | 10,890 | 9.7% |
 | [Railway](../profiles/research.md#writing-a-railway-history) | 11,933 | 12,304 | 10,645 | 10,708 | 10.3% |
 | Maintainers | 13,813 | 14,903 | 12,386 | 13,500 | 2.3% |
 
@@ -135,7 +139,7 @@ The [trial data](startup-trial.jsonl) starts with the configuration, prompts and
 
 All 37 replies differ. Keeping the 41 KB file lets readers check what each agent said without adding to routine startup reading.
 
-On 28 December we matched the 36 billing projects to the [original billing files](trial-inputs.md#billing-files) and the first record’s `extraFiles`. Each of the [four openings](trial-inputs.md#startup-openings) had six guide questions and three recaps.
+On 28 December we matched the 36 billing projects to the [original billing files](trial-inputs.md#22-december-startup-trials) and the first record’s `extraFiles`. Each of the [four openings](trial-inputs.md#startup-openings) had six guide questions and three recaps.
 
 - Codex reread the preloaded `AGENTS.md` in all 36 billing runs, even when explicitly allowed to reuse a complete copy. All distinguished the agreed fix from the open proposal. We left the filename to [setup](../setup.md#what-to-customise) for clarity.
 - Of 12 replies to “Where were we up to?”, 11 reported rerunning tests and one reported being unable to. One model with preloaded instructions cannot tell us what prompted those checks or how much time rereading took.

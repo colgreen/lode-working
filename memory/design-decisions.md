@@ -35,6 +35,18 @@ The [shop importer dialogue](../README.md#how-it-works-in-practice) starts with 
 
 The owner weighs the cost of maintaining the feature twice against the deadline. The updated entry preserves the objective of one importer, why both versions needed dates and which shop still uses version 1. The [newcomer exercise](plans/field-trials.md#first-time-adoption) tests whether readers can reconsider that choice when the evidence changes.
 
+### Why two software examples?
+
+Colin expects software to be the most common use of Lode Working. We open the [profile](../profiles/software.md) with “What would break if we changed this?” A maintainer can ask that even when no work is planned. We separate [what to record](../profiles/software.md#what-to-record-and-check) from [how to check a change](../profiles/software.md#making-a-change).
+
+In [Redzen](redzen-trials.md#fresh-session-comparison), a reader could explain why flushing the Base64 encoder leaves a partial group unfinished. A later write can still complete it. The tests read only after disposal. If the team decides to guarantee this behaviour, record when to check it in the project’s `AGENTS.md`. [Setup](../setup.md#what-to-customise) leaves the profile here.
+
+The [suggested rule](../profiles/software.md#what-to-record-and-check) checks both disposal and a further write. A simulated encoder that discarded the buffered byte when writing resumed passed the flush and disposal checks. Writing `an` after flushing `M` exposed the fault. The output stayed empty when we expected `TWFu`.
+
+The [billing example](../profiles/software.md#maintaining-an-energy-billing-service) explains the £30 reprint before introducing the files in the order a session reads them. The local rules allow guide updates once tests pass, the summary shows how to reproduce the fault and the plan limits the fix to new invoices. Returning to the resident’s older bill shows [what passing tests leave open](core-comparison.md#what-the-test-proves).
+
+On 29 December 2026 we closed the plan in a copy. All 11 links worked, but a later reader couldn’t tell whether the fix covered the resident’s bill. We repeated the check with the revised note. The summary now records that the bill predates the fix and the service stored the charge without the rate.
+
 ### Uses beyond software and research
 
 On 29 December 2026 Colin suggested encouraging wider use of Lode Working. One way to help readers recognise their own projects is to show the questions a Lode could answer when they return to the work.
@@ -163,7 +175,7 @@ A clean checkout must work without [scratch files](../setup.md#scratch-space). W
 
 A test can show what happens while leaving open what should happen. Preserve both accounts and [pause only dependent work](../lode-working.md#discuss-discrepancies-before-acting) unless the user has decided or explicitly delegated the choice.
 
-Agreeing on a remedy and authorising work are separate decisions. The [billing team](../profiles/software.md#maintaining-an-energy-billing-service) authorised saving rates on new invoice lines. A fallback for older invoices remains open.
+Agreeing on a remedy and authorising work are separate decisions. The [billing team](../profiles/software.md#maintaining-an-energy-billing-service) authorised saving rates on new invoice lines and using those rates on reprints. A fallback for older invoices remains open.
 
 A link to an “agreed fix” can still work after the proposal changes. Record [what was authorised and its limits](../lode-working.md#leave-the-next-session-a-starting-point) or link to the [approved revision](../profiles/research.md#what-to-record-and-check). Recheck temporary delegations when resuming.
 

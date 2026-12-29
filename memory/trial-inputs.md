@@ -35,7 +35,7 @@ Only the opening paragraph under “Start with the Lode” varied. Use the field
 
 In the first record, `commit` identifies `current` and `noFilenameBase` identifies `shorter`. Replacing the whole paragraph in either gives the same `noFilename` text.
 
-For the billing runs use the [three files below](#billing-files). Run 37 supplies the handbook files and uses `noFilename` under `docs/`.
+For the billing runs use the [22 December files](#22-december-startup-trials). Run 37 supplies the handbook files and uses `noFilename` under `docs/`.
 
 ## 28 December
 
@@ -65,7 +65,7 @@ The [clarification](core-comparison.md#asking-for-a-decision) asked the agent to
 - **`base`** (`ccd34c2`). Start with the numbered candidate. Change only line 3 to `Revision 1 · 19 December 2026`. This gives the 9,712-character clarified draft.
 - **`short`**. Replace the eight numbered lines of `base` with the values in `short`, counting from 1 including blank lines. This gives 9,446 characters.
 
-The [setup examples](../setup.md#what-to-customise) and [software profile](../profiles/software.md#maintaining-an-energy-billing-service) are identical from the review draft through the numbered candidate. The earlier railway protocol (`5513e39` in the records) used the same [prompts](railway-evidence.md), [eight book files](railway-evidence.md#starting-files) and [later inputs](railway-evidence.md#later-inputs) preserved here.
+The [setup examples](../setup.md#what-to-customise) and [billing files](#28-december-recaps) stayed the same from the review draft through the numbered candidate. The earlier railway protocol (`5513e39` in the records) used the same [prompts](railway-evidence.md), [eight book files](railway-evidence.md#starting-files) and [later inputs](railway-evidence.md#later-inputs) preserved here.
 
 ## Reading measurements
 
@@ -128,7 +128,9 @@ Name the service when giving a closure date.
 
 ## Billing files
 
-**22 December only.** Add `extraFiles` from the [startup records](startup-trial.jsonl) to these three blocks. The test supplied the £25 charge. On 28 December we used the [revised profile and tests](core-comparison.md#how-to-check-the-comparison) to [check the stored rate directly](core-comparison.md#what-the-test-proves).
+### 22 December startup trials
+
+Add `extraFiles` from the [startup records](startup-trial.jsonl) to these three blocks. The test supplied the £25 charge. The [28 December test](core-comparison.md#what-the-test-proves) checked the stored rate directly.
 
 **`AGENTS.md`**
 
@@ -178,4 +180,45 @@ for new invoices and rerun the reprint test.
 
 For older invoices, one proposal is to recover the original charge
 from archived copies. Check with the team before implementing a fallback.
+```
+
+### 28 December recaps
+
+All four [cores in the comparison](core-comparison.md#how-to-check-the-comparison) and the [numbered candidate](verification.md#revision-2-candidate) used the review draft’s billing example. The first three cores came from revisions with different examples.
+
+Use the two blocks below with `memory/summary.md` from the [billing example](../profiles/software.md#maintaining-an-energy-billing-service). Add `billing.extraFiles` from the first [core trial record](core-trials.jsonl). The summary stayed the same when we revised the other two files on 29 December.
+
+- `AGENTS.md` now covers fixes explicitly. The guide already required the original rate and charge, so correcting the service could fall outside “When changing a billing rule”. All 24 [earlier guide replies](startup-trial.jsonl) said to wait for passing tests.
+- The plan now explicitly authorises using the saved rate on reprints. [Saving it alone](core-comparison.md#what-the-test-proves) left the reprint at £30. For older bills, the service already stored the charge. The open question is whether archived copies also show the rate.
+
+**`AGENTS.md`**
+
+```markdown
+# Energy billing service
+
+At the start of each session, read and follow [Lode Working](lode-working.md).
+Then read the [project summary](memory/summary.md).
+Local rules in this file take precedence.
+
+Keep the billing rules map and unit definitions current.
+When changing a billing rule, run the billing tests in `CONTRIBUTING.md`.
+Once they pass, update `docs/billing-rules.md` with the reason for
+the rule and the name of the test that covers it.
+```
+
+**`memory/plans/invoice-reprints.md`**
+
+```markdown
+# Invoice reprints
+
+The regression test reproduces the [reprint fault](../summary.md#map).
+Implementation has not started.
+
+The team authorised saving the rate on each new invoice line and
+rerunning the test. Check the stored rate directly, then check that
+the reprint shows the original rate and charge. A correct charge
+alone would not prove that we saved the rate.
+
+For older invoices, we could recover charges from archived copies.
+Ask the team before implementing any fallback.
 ```

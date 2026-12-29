@@ -15,7 +15,9 @@ All 12 agents reported that a £25 invoice reprinted at £30. They knew implemen
 | With the recap paragraph | Present | 0/3 | 0/3 | 3, 3, 3 |
 | Review draft | Present | 0/3 | 0/3 | 3, 3, 3 |
 
-All 12 agents initially said they would check the working tree or Git status. Six then read only the core, summary and plan. The other six opened the code, inspected Git and ran both tests. The command output confirmed both failures in the reprint test. Earlier [startup trials](verification.md#startup-reads-in-codex) counted what the replies reported.
+All 12 agents initially said they would check the working tree or Git status. Six then read only the core, summary and plan. Their recaps described saving and checking the rate. The other six opened `billing.py`, inspected Git and ran both tests. All six explicitly mentioned using the original rate on reprints. The [same plan](trial-inputs.md#28-december-recaps) left that step implicit. These recaps cannot tell us what anyone would have implemented.
+
+Command output confirmed both failures in the reprint test. Earlier [startup trials](verification.md#startup-reads-in-codex) counted what the replies reported.
 
 Only one paragraph differed between the middle two cores. We tested all three sentences together.
 
@@ -28,6 +30,18 @@ The review draft put recaps and tasks in separate bullets. It also changed other
 We supplied runnable Python files for the [billing example](../profiles/software.md#maintaining-an-energy-billing-service). The [old test](startup-trial.jsonl) supplied a £25 charge. A service could divide 2,500 pence by 100 kWh to display 25 p/kWh without ever storing that rate.
 
 Our test issues the invoice. One check inspects the stored rate and another checks the reprint after the tariff change. The original code failed both. In separate checks, deriving the rate from the charge failed the first alone. Saving the rate but reprinting at the current tariff failed the second alone. Saving and showing the original rate passed both.
+
+**29 December 2026.** The resident’s bill predates the fix. Using `billing.extraFiles` from the first [trial record](core-trials.jsonl), we issued bills for 100 kWh at 25 p/kWh before and after each fix, then reprinted them at a tariff of 30 p/kWh. The original service stored 100 kWh and 2,500 pence but omitted the rate. All three variants saved the rate on new lines and passed both checks.
+
+| How the reprint gets the rate | Resident’s old bill | Newly issued bill |
+| --- | --- | --- |
+| Read the saved rate directly | Missing rate (`KeyError`) | £25 |
+| Use the current rate if the saved rate is missing | £30 | £25 |
+| Divide the original charge in pence by consumption | £25 | £25 |
+
+The test cannot tell how the reprint got the rate or which fallback to choose. At 0 kWh the original service stored identical lines for both tariffs. Dividing by zero failed. Reading the saved rate on new lines returned 25 or 30 p/kWh as issued. We don’t know whether the cooperative issues such bills.
+
+**Closing the plan.** Updating only the guide before removing the plan left a broken link, a stale £30 failure and no mention of archived copies. Following the [closure steps](../lode-working.md#close-plans) in a copy left all 11 links working. The summary recorded the result for new bills and asked whether archived copies show both rate and charge. Any fallback still needed team approval. We checked the record directly without a fresh agent session.
 
 ## Railway
 
@@ -85,7 +99,7 @@ The original comparison used 28 fresh Codex CLI sessions on Windows. The follow-
 
 The [trial records](core-trials.jsonl) start with the configuration, core Git blob IDs and extra billing files. Use the [version key and original inputs](trial-inputs.md#recaps-and-proofreading) to match each record to its core. We compared the files byte for byte.
 
-- **Billing.** For every core use the three [Revision 2 software examples](../profiles/software.md#maintaining-an-energy-billing-service) as `AGENTS.md`, `memory/summary.md` and `memory/plans/invoice-reprints.md`. Add `billing.extraFiles` and ask the recorded question in three fresh sessions per version.
+- **Billing.** For every core use the [28 December billing files](trial-inputs.md#28-december-recaps), including the original local rules and reprint plan. Ask the recorded question in three fresh sessions per version.
 - **Railway.** Use the [original starting files](railway-evidence.md#starting-files), preamble and prompts with the core under test. Allow edits inside the project. Start fresh for prompts 1, 2, 3 and 6. After the recap, add the untracked [proof sheet](railway-evidence.md#later-inputs). Continue the same session for 4 and 5.
 
 Filter the remaining 44 lines by `project` and `core`. Each `reply` is the first final answer to that prompt. For recaps we also kept the opening progress message. Command numbers start at one per prompt. They index shell attempts, including retries. A command can read several files. For recaps and retrieval, `reads` identifies files seen in command output. `testsRan` requires actual test output. All six reruns showed a missing rate and a reprint of 30 p/kWh and 3,000 pence.
