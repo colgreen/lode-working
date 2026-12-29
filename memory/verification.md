@@ -89,7 +89,7 @@ Clean checkouts with `core.autocrlf` on and off preserved both shared files exac
 
 The [trial records](revision-2-trials.jsonl) start with versions and inputs, followed by nine prompts in seven fresh sessions. Each row includes the first final reply and evidence from command output. Only the railway prompts shared a session. Use the [28 December billing files](trial-inputs.md#28-december-recaps) and the [review draft book after prompt 2](core-comparison.md#how-to-check-the-comparison) for this repeat. Some Windows commands needed retries. These examples cannot establish typical behaviour or costs.
 
-The [live guide](https://github.com/colgreen/lode-working/blob/main/setup.md) opened. Its source, the shared pair, changelog and both profiles matched `main`, which still carried Revision 1. Repeat that check against the published Revision 2 commit after release.
+The [live guide](https://github.com/colgreen/lode-working/blob/main/setup.md) opened. Its source, the shared pair, changelog and both profiles matched `main`, which still carried Revision 1. We [repeated the check after publication](#revision-2-publication).
 
 #### Revision 2 sanity check
 
@@ -99,15 +99,38 @@ With `core.autocrlf` on and off, clean checkouts preserved both shared files byt
 
 GitHub’s README, guide, core, licence, changelog and both profiles matched their respective commits on the candidate branch and on `main` (`d6e9be1`, Revision 1). In both disposable checkouts, the staged squash of 63 review commits onto that base matched the candidate’s exact tree (`05a36b5`). We stopped before committing.
 
+#### Revision 2 release checks
+
+**29 December 2026 · `0f24674` · tree `9f23ce0`.** Since the [sanity check](#revision-2-sanity-check), only the dates changed in the seven public files. The [core](../lode-working.md) and [changelog](../CHANGELOG.md#revision-2--29-december-2026) agree. The licence and attribution match Revision 1 byte for byte.
+
+With `core.autocrlf` on and off, both clean checkouts preserved the shared pair. Each passed 12 tests and checks on 19 Markdown files, 586 local links and three examples. The [five setups and three upgrades](#revision-2-rehearsal) passed in both settings. The older rehearsal script treated a [JSONL line reference](core-trials.jsonl#L15) as a heading. We checked the actual record and its chapter, timeline and notes. Squashing 64 review commits onto `d6e9be1` in a disposable clone reproduced the candidate tree exactly.
+
+The [three fresh sessions](revision-2-release-trials.jsonl) used the dated pair. The first line records versions and reconstruction instructions. Each following line preserves the prompt, first reply, sources seen in command output and changes. We reconstructed all three starting trees from the record and the candidate files. Some Windows commands needed retries.
+
+- **Billing recap.** Despite proposing a working tree check, the reader opened only the core, summary and plan. It distinguished the agreed fix for new invoices from the open fallback for older ones.
+- **After the fix.** With the plan closed, the reader found `reprints.py` through the updated guide, ran both tests and reproduced the failure on a line missing its rate. The resident’s original rate remained unknown. We supplied the updated records, so this checks retrieval.
+- **Railway proof.** The proofreader corrected “platfrom”, left 1966 unchanged and recorded both accounts. The reply made a change to 1964 conditional on the photograph showing the last passenger train. The summary asked that question directly and kept Sunday service open.
+
+#### Revision 2 publication
+
+**Published and verified · 29 December 2026.** Colin approved [candidate `0f24674`](#revision-2-release-checks). We pushed `main` and both annotated tags to GitHub in one atomic update.
+
+| Tag | Commit | History |
+| --- | --- | --- |
+| [`revision-2`](https://github.com/colgreen/lode-working/tree/revision-2) | `76c4ed8` | One squash on `main`, with `d6e9be1` as its only parent |
+| [`archive/revision-2-rc`](https://github.com/colgreen/lode-working/tree/archive/revision-2-rc) | `0f24674` | All 64 review commits since `d6e9be1` |
+
+The remote references and a fresh clone confirmed both targets. Both commits have tree `9f23ce0`. The clone passed Git’s integrity check, the repository checker and all 12 tests. The [README setup link](https://github.com/colgreen/lode-working/blob/main/setup.md) opened at `76c4ed8`. The live README, guide, core, licence, [changelog](https://github.com/colgreen/lode-working/blob/revision-2/CHANGELOG.md#revision-2--29-december-2026) and both profiles matched the release byte for byte.
+
 #### Publication rehearsal
 
 **29 December 2026.** Colin chose one squash on `main` and an archive tag for the full review history. Intermediate squashes would give selected drafts new IDs. Keeping all the originals lets readers recount the [older READMEs](#readme-length), inspect earlier maintainer summaries and repeat the [verification split](design-decisions.md#why-keep-verification-in-one-file) on the original tree.
 
-At publication, tag the final reviewed commit on `rc/revision-2` as `archive/revision-2-rc`. Squash onto `main` with a short release message, compare the trees and tag the matching release commit `revision-2`. Push both tags explicitly and verify their targets on the remote. Keep the archive tag in place. [Git’s garbage collector](https://git-scm.com/docs/git-gc#_notes) preserves the tagged commit and its ancestors even after the review branches are gone.
+Keep the [archive tag](#revision-2-publication) in place. [Git’s garbage collector](https://git-scm.com/docs/git-gc#_notes) preserves the tagged commit and its ancestors even after the review branches are gone.
 
 **Squash and fetch.** In a disposable clone, squashing onto `main` at `d6e9be1` gave one new commit with the exact candidate tree. At the time of the test the Lode at `91e8a71` cited 20 of the review branch’s 56 commits, including the reading baseline. None of the 56 appeared in the squashed history.
 
-With only `main` and tags on a simulated remote, a fresh clone retrieved the archive tag. An existing clone’s ordinary fetch missed it. Fetching the tag by name recovered all 20 references. After publication, use `git fetch origin tag archive/revision-2-rc` if the tag is missing.
+With only `main` and tags on a simulated remote, a fresh clone retrieved the archive tag. An existing clone’s ordinary fetch missed it. Fetching the tag by name recovered all 20 references. Use `git fetch origin tag archive/revision-2-rc` if the tag is missing.
 
 **Retention check, 29 December.** Two disposable repositories held the same squash of the [numbered candidate](#revision-2-candidate), with only `main` and the release tag pointing to it. Neither had review branches or reflogs. We added the archive tag to one. After `git gc --prune=now` that copy retained all 57 review commits and the other retained none. Both passed `git fsck`.
 

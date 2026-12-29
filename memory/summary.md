@@ -4,9 +4,9 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 
 ## Plans
 
-**[Revision 2 · 29 December 2026](../CHANGELOG.md#revision-2--29-december-2026).** Colin approved the date and [publication plan](plans/revision-2-publication.md). To verify publication, check that `revision-2` points to the single squash on `main` and the [archive tag](verification.md#publication-rehearsal) points to the reviewed commit with the same tree.
+**[Revision 2 · 29 December 2026](../CHANGELOG.md#revision-2--29-december-2026) is published.** The [release tag](https://github.com/colgreen/lode-working/tree/revision-2) points to `76c4ed8` on `main`. We [verified both tags and the live guide](verification.md#revision-2-publication).
 
-**Before publication**, resume on `rc/revision-2` in `review-20261220`. Run the [release checks](verification.md#before-publishing-a-revision) on the dated candidate and present the results for Colin’s approval before tagging or publishing. The [earlier checks](verification.md#revision-2-sanity-check) predate the change of date.
+We recorded the [final checks](verification.md#revision-2-release-checks) and [three fresh sessions](revision-2-release-trials.jsonl) separately so the release matches the approved candidate `0f24674` exactly.
 
 **Redzen.** The [trial worktree](redzen-trials.md#revision-2-upgrade) has an uncommitted core update. Permanent adoption and review of the five [stale README references](redzen-trials.md#stale-descriptions-of-the-readme) are separate decisions.
 
@@ -24,6 +24,7 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 - [Verification](verification.md#routine-checks) covers [checker trials](verification.md#repository-checker-trials), [upgrade links](verification.md#links-across-core-revisions) and [trial adoptions](verification.md#trial-adoptions) in cartpole-physics, piook and Redzen. We [kept the evidence with the procedures](design-decisions.md#why-keep-verification-in-one-file).
 - The [startup trials](verification.md#startup-reads-in-codex), [Redzen trials](redzen-trials.md) and [railway comparison](railway-comparison.md) show what fresh sessions recovered and where they went wrong.
 - The archived [28 December 2026 review of core behaviour and verification](plans/archive/2026-12-28-core-behaviour-and-verification-review.md) connects five decisions across several drafts.
+- The closed [Revision 2 publication plan](plans/archive/2026-12-29-revision-2-publication.md) connects the dated candidate, the archive and the release.
 
 ## Terminology
 
