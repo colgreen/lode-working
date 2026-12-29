@@ -19,6 +19,8 @@ Lead with shared knowledge. A mature library may have no roadmap but still need 
 
 The optimisation example shows why [recording a finding](../lode-working.md#revise-entries-as-you-learn) matters even if the code stays the same. Knowing which datasets benefit tells us when to reconsider.
 
+Explain the mining analogy where we credit Lode Coding so readers can understand the name without leaving the [README](../README.md).
+
 The [four first-person examples](../README.md#would-lode-working-help-your-project) help readers recognise their own difficulties. The last illustrates why documenting a decision can be insufficient. Explain how the agent finds it, who keeps it current and what the owner reviews.
 
 Use “AI agent” at entry points, then “agent”. Leave procedures to [setup](../setup.md) and the core, and [reading estimates](verification.md#reading-costs) to maintainers.

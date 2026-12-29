@@ -6,7 +6,7 @@ Lode Working helps you build and maintain project knowledge with an AI agent. As
 
 A Lode can explain how a system works, how its parts interact and what evidence supports a decision. Even a change you rule out can be worth recording. Suppose an optimisation cuts processing time for large datasets but increases it for the small ones most customers use. Recording why you kept the original code tells the next person when to reconsider.
 
-Lode Working builds on FJ Zeit’s [Lode Coding](https://fjzeit.github.io/lode) and extends it beyond [software development](profiles/software.md). In [research and writing](profiles/research.md), you can trace a conclusion back to the sources that support it.
+FJ Zeit’s [Lode Coding](https://fjzeit.github.io/lode) likens accumulated project knowledge to a *lode*, a vein of ore. Lode Working extends the method beyond [software development](profiles/software.md). In [research and writing](profiles/research.md), you can trace conclusions to their sources.
 
 ## Would Lode Working help your project?
 

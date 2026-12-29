@@ -6,7 +6,7 @@
 
 ### Routine checks
 
-Choose the checks that apply. Report results and gaps.
+Choose the checks that apply. You can skip the repository checker for small edits. Report results and gaps.
 
 - From the root with Git and Python 3.10+, install [dependencies](../tools/requirements.txt) once with `python -m pip install -r tools/requirements.txt`.
 - Run [`python -B tools/check_repository.py`](../tools/check_repository.py) for local links, headings, startup lines and example paths. After checker changes, run [`python -B -m unittest discover -s tools`](../tools/test_check_repository.py).
@@ -159,7 +159,9 @@ The [README review](design-decisions.md#how-the-readme-introduces-lode-working) 
 | **Total** | **977** | **876** | **746** |
 | Words before the shop importer dialogue | 403 | 373 | 274 |
 
-Split the Markdown source at whitespace. Count each item containing a letter or digit, including headings and the setup request. For the last row, stop before the first `**You**`. Recounting the [two older texts](trial-inputs.md#reading-measurements) needs their original snapshots.
+On 29 December 2026, explaining the name added four words to the introduction, bringing the [README](../README.md) to 750 words.
+
+Split the Markdown source at whitespace. Count each item containing a letter or digit, including headings and the setup request. For the last row, stop before the first `**You**`. To reproduce the table, use the [two review snapshots](trial-inputs.md#reading-measurements) and the [numbered candidate](#revision-2-candidate).
 
 We checked both entry points (the introduction and the [setup shortcut](../README.md#getting-started)) against the guide and core, then ran the [routine checks](#routine-checks). The [first-time adoption exercise](plans/field-trials.md#first-time-adoption) remains a separate, optional field trial.
 
