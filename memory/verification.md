@@ -117,7 +117,7 @@ These checks recover the inputs and recorded outcomes. Repeating the [Redzen upg
 
 Count characters in the core, local instructions and summary once each, with LF endings and the final newline. Exclude Markdown fences. The [monthly report](../setup.md#monthly-report-example) uses the default [startup instructions](../setup.md#what-to-customise). For current figures use the first two examples in each profile and this repository’s actual files for maintainers.
 
-Use the [historical inputs](trial-inputs.md#reading-measurements) for the table below. On 29 December we [clarified when to run the billing tests](trial-inputs.md#28-december-recaps). The extra 44 characters in `AGENTS.md` raised billing startup reading from 10,890 to 10,934.
+Use the [historical inputs](trial-inputs.md#reading-measurements) for the table below. On 29 December we [clarified when to run the billing tests](trial-inputs.md#28-december-recaps), adding 44 characters at startup (10,890 to 10,934). The [revised railway example](railway-comparison.md#checking-the-research-profile--29-december-2026) added 132 (10,708 to 10,840). Its local rules now total 574 characters and the summary 554. The chapter notes are read separately.
 
 | Project | 23 Dec baseline | With recap paragraph | Review draft | Revision 2 candidate | Candidate saving vs baseline |
 | --- | ---: | ---: | ---: | ---: | ---: |

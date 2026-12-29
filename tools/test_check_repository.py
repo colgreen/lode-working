@@ -127,6 +127,7 @@ class ExampleTests(unittest.TestCase):
             ("setup.md", "../reports/demand.sql", "../reports/missing.sql"),
             ("profiles/software.md", "../summary.md#map", "../summary.md#old-map"),
             ("profiles/research.md", "../notes/east-mill.md", "../reports/demand.sql"),
+            ("profiles/research.md", "../sources/diary.md", "../diary.md"),
         ]
         for path, original, broken in changes:
             self.files[path] = self.files[path].replace(original, broken)

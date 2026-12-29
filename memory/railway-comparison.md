@@ -64,3 +64,19 @@ The finished summaries and two town notes totalled 353 words for Revision 1 and 
 Local rules already required a map by town, sources for dates and checks on affected passages. We explicitly left Sunday service open but hadn’t anticipated the caption dispute.
 
 To assess longer-term value, track repeated explanations, stale decisions, corrections and upkeep in ordinary work. The [newcomer exercise](plans/field-trials.md#first-time-adoption) asks whether an owner can challenge the agent. The [documentation comparison](plans/field-trials.md#comparison-with-ordinary-documentation) asks what adoption adds.
+
+## Checking the research profile · 29 December 2026
+
+The [railway example](../profiles/research.md#writing-a-railway-history) now distinguishes details to omit from new prose, such as [wagons being unloaded](railway-evidence.md#extracts-from-the-book), from claims to flag for the author, such as the [disputed caption](railway-evidence.md#4-proofreading).
+
+Like the [original summary](trial-inputs.md#railway-files), the example said the East Mill notes cited both sources. The [starting files](railway-evidence.md#starting-files) include Notice 27, but the notes only cite the diary. The revised summary links to the notice as the next source to check. The completed notes explain what each source establishes.
+
+We paired the example summary with the [review draft’s chapter, timeline and notes](core-trials.jsonl#L15) after the [first East Mill task](railway-evidence.md#1-east-mill). All 14 links worked before and after we updated the summary. Only the updated summary told returning readers what Notice 27 withdrew.
+
+We simulated a pause during [proofreading](railway-evidence.md#4-proofreading). The unchanged caption gave no hint that the photograph still needed identifying. In our copy, the summary linked to that question in the East Mill notes. After we recorded the [author’s decision](railway-evidence.md#5-author-decision) and updated the caption, only the [Sunday service question](railway-evidence.md#2-low-bridge) remained open in the summary.
+
+We reconstructed the [Revision 2 trial book](revision-2-trials.jsonl) after the [author’s decision](railway-evidence.md#5-author-decision), using the [earlier local rules](trial-inputs.md#railway-files). Moving the whole Map section to `memory/map.md` and linking it from the summary preserved the author’s identification of the train and the reason for both years in the caption. All 22 local links worked.
+
+Replacing just that map with the [two town links](railway-evidence.md#later-inputs) left all 17 links working. The chapter notes still supported both dates, but the book lost the author’s identification and reasoning.
+
+We repeated the check with the revised profile’s local rules and completed East Mill notes. With the [Low Bridge summary and short map](railway-evidence.md#later-inputs), all 18 links worked. The notes preserved the author’s decision and led to the diary, notice and caption. We checked the files without running a new writing trial.

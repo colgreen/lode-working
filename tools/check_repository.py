@@ -105,8 +105,9 @@ EXAMPLES = (
     ("profiles/software.md", "maintaining-an-energy-billing-service",
      (RULES, SUMMARY, "memory/plans/invoice-reprints.md"),
      {"docs/billing-rules.md", "tests/test_billing.py", "tests/test_invoices.py"}),
-    ("profiles/research.md", "writing-a-railway-history", (RULES, SUMMARY),
-     {"notes/east-mill.md"}),
+    ("profiles/research.md", "writing-a-railway-history",
+     (RULES, SUMMARY, "notes/east-mill.md"),
+     {"sources/diary.md", "sources/notice.md", "plates.md"}),
 )
 
 
