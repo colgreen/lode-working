@@ -35,6 +35,16 @@ The [shop importer dialogue](../README.md#how-it-works-in-practice) starts with 
 
 The owner weighs the cost of maintaining the feature twice against the deadline. The updated entry preserves the objective of one importer, why both versions needed dates and which shop still uses version 1. The [newcomer exercise](plans/field-trials.md#first-time-adoption) tests whether readers can reconsider that choice when the evidence changes.
 
+### Uses beyond software and research
+
+On 29 December 2026 Colin suggested encouraging wider use of Lode Working. One way to help readers recognise their own projects is to show the questions a Lode could answer when they return to the work.
+
+- **Event planning.** The hall confirmed Saturday’s booking. Who asked about Friday access to set up, and did the hall answer that part of the request?
+- **Creative work.** Is the contradiction between the witnesses’ stories a clue the author wants to keep?
+- **Personal records.** How did we measure the sleeves of the shirt that fitted?
+
+When planning Revision 3, consider whether short examples would suffice. A [profile](../setup.md#what-to-customise) could help with recurring checks. For instance, a coordination profile could show how to track which parts of a request each party has confirmed. No new profile has been agreed.
+
 ## Shared instructions and revisions
 
 ### Why use the working copy here?

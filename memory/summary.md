@@ -13,6 +13,8 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 
 [Field trials](plans/field-trials.md) are optional. Longer-term upkeep remains unmeasured.
 
+**For discussion when planning Revision 3.** [Encourage wider use](design-decisions.md#uses-beyond-software-and-research) in event planning, creative work and personal record-keeping.
+
 ## Map
 
 - [Design decisions](design-decisions.md) explain [why one core](design-decisions.md#why-one-core), when to pause and what to preserve.
