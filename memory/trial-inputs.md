@@ -9,7 +9,7 @@ The [railway comparison](railway-comparison.md), [startup trials](verification.m
 These are historical inputs. For a new installation use the [setup guide](../setup.md).
 
 - [trial-cores.json](trial-cores.json) contains three arrays of lines. `revision-1` is the published core. `current` is the starting text for the 22 December startup experiment. Write each line, including empty lines, followed by LF. Use UTF-8 without a byte order mark throughout.
-- Use `candidate-2026-12-28` for the numbered candidate and to recover the review draft and its successors. The [working core](../lode-working.md) has the same heading but includes [later refinements](lode-coding-comparison.md#keeping-entries-current). All these trials used the same [licence](../LICENSE). Save the pair as `lode-working.md` and `lode-working.LICENSE` in each test project.
+- Use `candidate-2026-12-28` for the 28 December candidate and to recover the review draft and its successors. The [29 December core](../lode-working.md) includes [four later refinements](lode-coding-comparison.md#keeping-entries-current). Changing the date alone cannot recover the earlier text. All these trials used the same [licence](../LICENSE). Save the pair as `lode-working.md` and `lode-working.LICENSE` in each test project.
 - The first line of each JSONL file describes the inputs. Where it gives a Git blob ID, compare it with the output of `git hash-object --no-filters lode-working.md` on the LF copy. This checks the file contents without needing Git history.
 
 ## 22 December
@@ -83,7 +83,7 @@ The 22 December railway trial used 492 characters of local rules and a 682-chara
 
 To check the earlier estimate for [moving three sections out of the core](verification.md#reading-costs), remove only the “Where it matters” paragraph and following blank line from `current`. This gives the 10,678-character text reviewed on 22 December. Count “Close plans”, “Review the Lode periodically” and “Handovers”, including headings and trailing blank lines.
 
-For a fresh count of the [earlier READMEs](verification.md#readme-length), use the source before the README review (`6ff83eb`) and at its close (`e664a6c`). After publication the [archive tag](verification.md#publication-rehearsal) will give access to both. The [review draft](#recaps-and-proofreading) and numbered candidate have the same README.
+For a fresh count of the [earlier READMEs](verification.md#readme-length), use the source before the README review (`6ff83eb`) and at its close (`e664a6c`). [Fetch the archive tag](verification.md#publication-rehearsal) if your clone lacks those commits. The [review draft](#recaps-and-proofreading) and numbered candidate have the same README.
 
 ## Railway files
 

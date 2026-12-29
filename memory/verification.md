@@ -81,7 +81,7 @@ These were file checks. On 23 December we also tested both Git settings against 
 
 ### Revision 2 candidate
 
-**28 December 2026 · `0f9668a`.** Only the revision line changed in the core since the [clarified draft](trial-inputs.md#clarified-draft-and-shorter-safeguards). It matches the [changelog](../CHANGELOG.md#revision-2--28-december-2026). The licence and attribution match Revision 1 byte for byte.
+**28 December 2026 · `0f9668a`.** Only the revision line changed in the core since the [clarified draft](trial-inputs.md#clarified-draft-and-shorter-safeguards). The heading matched the changelog at the time. The [29 December entry](../CHANGELOG.md#revision-2--29-december-2026) also covers the later refinements. The licence and attribution match Revision 1 byte for byte.
 
 Clean checkouts with `core.autocrlf` on and off preserved both shared files exactly. Each passed the checker, its 12 tests and the [rehearsal](#revision-2-rehearsal) above, including all five setups and three upgrades. In [Redzen](redzen-trials.md#revision-2-upgrade) the manual and independent upgrades produced identical files.
 
@@ -91,9 +91,17 @@ The [trial records](revision-2-trials.jsonl) start with versions and inputs, fol
 
 The [live guide](https://github.com/colgreen/lode-working/blob/main/setup.md) opened. Its source, the shared pair, changelog and both profiles matched `main`, which still carried Revision 1. Repeat that check against the published Revision 2 commit after release.
 
+#### Revision 2 sanity check
+
+**29 December 2026 · `9579edb` on `rc/revision-2`.** The [four refinements](lode-coding-comparison.md#keeping-entries-current) are in this commit. The core and changelog still said 28 December. Colin chose the publication date, 29 December, for the [core](../lode-working.md) and [changelog](../CHANGELOG.md#revision-2--29-december-2026) to distinguish them from the earlier trial. The licence and attribution matched Revision 1. The core shrank from 12,632 to 10,085 characters. The [fresh sessions](#revision-2-candidate) tested the earlier text at `0f9668a`.
+
+With `core.autocrlf` on and off, clean checkouts preserved both shared files byte for byte. The checker, 12 tests, [five setups and three upgrades](#revision-2-rehearsal) passed in each setting. We caught and repaired all three retired heading links in each upgrade. Local rules, licences, records and plans survived.
+
+GitHub’s README, guide, core, licence, changelog and both profiles matched their respective commits on the candidate branch and on `main` (`d6e9be1`, Revision 1). In both disposable checkouts, the staged squash of 63 review commits onto that base matched the candidate’s exact tree (`05a36b5`). We stopped before committing.
+
 #### Publication rehearsal
 
-**29 December 2026 — archive agreed, publication awaiting Colin’s approval.** Colin chose one squash on `main` and an archive tag for the full review history. Intermediate squashes would give selected drafts new IDs. Keeping all the originals lets readers recount the [older READMEs](#readme-length), inspect earlier maintainer summaries and repeat the [verification split](design-decisions.md#why-keep-verification-in-one-file) on the original tree.
+**29 December 2026.** Colin chose one squash on `main` and an archive tag for the full review history. Intermediate squashes would give selected drafts new IDs. Keeping all the originals lets readers recount the [older READMEs](#readme-length), inspect earlier maintainer summaries and repeat the [verification split](design-decisions.md#why-keep-verification-in-one-file) on the original tree.
 
 At publication, tag the final reviewed commit on `rc/revision-2` as `archive/revision-2-rc`. Squash onto `main` with a short release message, compare the trees and tag the matching release commit `revision-2`. Push both tags explicitly and verify their targets on the remote. Keep the archive tag in place. [Git’s garbage collector](https://git-scm.com/docs/git-gc#_notes) preserves the tagged commit and its ancestors even after the review branches are gone.
 
@@ -115,7 +123,7 @@ These checks recover the inputs and recorded outcomes. Repeating the [Redzen upg
 
 #### Checking the refinements
 
-**29 December 2026.** The [refined core](lode-coding-comparison.md#keeping-entries-current) and the [28 December candidate](#revision-2-candidate) share a revision heading. We preserved the earlier text as `candidate-2026-12-28` in [trial-cores.json](trial-cores.json). All 12 cores reconstructed without the working core or Git history matched the originals. The 20 historical startup totals and ten [safeguard counts](core-comparison.md#reading-and-trial-records) still match.
+**29 December 2026.** At this check the [refined core](lode-coding-comparison.md#keeping-entries-current) and the [28 December candidate](#revision-2-candidate) still shared a revision heading. We preserved the earlier text as `candidate-2026-12-28` in [trial-cores.json](trial-cores.json). All 12 cores reconstructed without the working core or Git history matched the originals. The 20 historical startup totals and ten [safeguard counts](core-comparison.md#reading-and-trial-records) still match.
 
 Clean Git exports of the [10,085-character core](#reading-costs) with `core.autocrlf` on and off preserved the shared pair byte for byte. Each passed the repository checker, its 12 tests and file checks for [five setups and three upgrades](#revision-2-rehearsal). The [fresh sessions](#revision-2-candidate) used the earlier core.
 

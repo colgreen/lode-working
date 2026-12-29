@@ -4,12 +4,11 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 
 ## Plans
 
-**Next — Colin’s review of [Revision 2](../CHANGELOG.md#revision-2--28-december-2026).** The [four refinements to Lode upkeep](lode-coding-comparison.md#keeping-entries-current) on `refinements-20261229-03` passed the [file and example checks](verification.md#checking-the-refinements). The [fresh sessions](verification.md#revision-2-candidate) used the earlier 28 December candidate.
+**[Revision 2 · 29 December 2026](../CHANGELOG.md#revision-2--29-december-2026).** Colin approved the date and [publication plan](plans/revision-2-publication.md). To verify publication, check that `revision-2` points to the single squash on `main` and the [archive tag](verification.md#publication-rehearsal) points to the reviewed commit with the same tree.
 
-**Release work resumes in `review-20261220` on `rc/revision-2`.** Include the reviewed refinements and [recheck the final candidate](verification.md#before-publishing-a-revision).
+**Before publication**, resume on `rc/revision-2` in `review-20261220`. Run the [release checks](verification.md#before-publishing-a-revision) on the dated candidate and present the results for Colin’s approval before tagging or publishing. The [earlier checks](verification.md#revision-2-sanity-check) predate the change of date.
 
-- **Wait for Colin’s approval before tagging or publishing.** At release, [archive the final candidate](verification.md#publication-rehearsal) as `archive/revision-2-rc`, squash once onto `main`, compare trees and [tag the squash](verification.md#publishing-a-revision) as `revision-2`. Verify both remote tags and check the live guide.
-- **Redzen.** The [trial worktree](redzen-trials.md#revision-2-upgrade) has an uncommitted core update. Permanent adoption and review of the five [stale README references](redzen-trials.md#stale-descriptions-of-the-readme) are separate decisions.
+**Redzen.** The [trial worktree](redzen-trials.md#revision-2-upgrade) has an uncommitted core update. Permanent adoption and review of the five [stale README references](redzen-trials.md#stale-descriptions-of-the-readme) are separate decisions.
 
 [Field trials](plans/field-trials.md) are optional. Longer-term upkeep remains unmeasured.
 

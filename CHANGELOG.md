@@ -2,7 +2,7 @@
 
 Each numbered revision pairs the [shared instructions](lode-working.md) with their [licence](LICENSE). Projects choose [when to update](setup.md#updating-the-core).
 
-## Revision 2 · 28 December 2026
+## Revision 2 · 29 December 2026
 
 - A recap uses the Lode alone. When you give the agent a task, it checks for relevant changes.
 - After each substantive change, the agent updates the Lode before moving on. Entries describe what’s true now and explain when to reuse a practice.
