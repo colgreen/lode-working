@@ -2,7 +2,33 @@
 
 **19 December 2026.** We adopted trial 02 because it recorded a data-loss risk and left the remedy open. We added trial 01’s worked Base64 example. Fresh readers traced findings to the code in both trials. Neither trial measured the benefit over the README alone.
 
-[Setups](#setup-conditions) · [Fresh sessions](#fresh-session-comparison) · [Adoption](#what-redzen-adopted) · [Package README](#the-readme-in-the-nuget-package) · [First answers](#first-answers)
+[Revision 2 upgrade](#revision-2-upgrade) · [Setups](#setup-conditions) · [Fresh sessions](#fresh-session-comparison) · [Adoption](#what-redzen-adopted) · [Package README](#the-readme-in-the-nuget-package) · [First answers](#first-answers)
+
+## Revision 2 upgrade
+
+**28 December 2026 · Trial only.** In the separate `lode-working-revision-2-trial` worktree we tested the [Revision 2 candidate](verification.md#revision-2-candidate) on Redzen `edd7e19`. Following the [upgrade guide](../setup.md#updating-the-core), we checked that both installed files matched Revision 1 exactly. Redzen’s startup wording already gave local rules precedence. We kept it.
+
+We copied the pair together. Only `lode-working.md` changed. The licence, source, tests, README, local rules and all 11 project records including the two proposals were byte-identical. Startup reading fell from 17,042 to 14,122 characters (17.1%). All 230 local Markdown links resolved before and after, including 56 heading links. None used a [retired core heading](verification.md#links-across-core-revisions).
+
+We gave three [fresh sessions](revision-2-trials.jsonl) separate tasks in disposable copies with no earlier Redzen history.
+
+- **Upgrade.** Starting with Revision 1, the agent checked the old pair against the guide repository’s tag and independently produced the same 183 files as the manual upgrade. Both trials left just the core unstaged and uncommitted.
+- **Overview.** With Revision 2, the reader traced the stream fuzzer to its sampler, explained why `SortUnstable` sorts before shuffling ties and located the [file truncation risk](#fresh-session-comparison) in the constructor. We checked the cited code. The build and test counts in the reply came from the earlier baseline.
+- **Recap.** Another reader used only the core and project records. It recognised both plans as proposals and distinguished permission to overwrite from what must survive failure. It described the 19 December setup. Only this repository records the trial.
+
+### Stale descriptions of the README
+
+Five notes still describe the README at [local adoption](#what-redzen-adopted). Between adoption and the upgrade trial only the README changed. Its project map heading survived the rewrite.
+
+| Redzen entry under `memory/` | Earlier description | README at the upgrade trial |
+| --- | --- | --- |
+| `map.md` | Omits buffers and discrete distributions | Covers both, including a weighted example |
+| `io.md` | Names `NonClosingStreamWrapper` | Names `NonClosingStream` |
+| `sorting.md` | Lists generic sort classes | Uses `TimSort.Sort` and `IntroSort.Sort` |
+| `collections-and-structures.md` | Describes a double-only buffer | Lists `CircularBufferWithStats<T>` |
+| `random-and-sampling.md` | Swaps the Xoshiro256+ and ++ descriptions | Omits those two variants |
+
+The discrepancies predate the upgrade. We left the entries intact. A separate Redzen review could date the historical claims while preserving observations that still hold. For example, the buffer’s class comment still says double precision and both generator headers still point to the star-star source. A link can resolve long after the text it supported has changed.
 
 ## Setup conditions
 
@@ -12,13 +38,15 @@ Both worktrees started at Redzen `160b0ece6664ad4d44cb3c8e74e9688927489d65` with
 
 | Check | First setup | Second setup |
 | --- | --- | --- |
-| Lode Working | `cc90ec1` | `b5329e1` |
+| Lode Working before Revision 1 | `cc90ec1` | `b5329e1` |
+| Guidance on conflicting accounts | Discuss before resolving them | Record both, flag urgent risks and continue independent work |
+| Guidance on proposals | Offer to draft a plan | During setup, leave proposals for later and stop after reporting |
 | Redzen branch | `lode-working-trial` | `lode-working-trial-02` |
 | Changes | 12 files staged, uncommitted | 17 files committed locally as `9af31cc`, clean worktree |
 | Lode outside plans | 6 files, about 2,600 words | 9 files, about 4,800 words |
 | Internal links checked | 175, all resolved | 230, all resolved |
 
-Both installed pairs matched their sources byte for byte. Source code and `LICENSE.txt` were unchanged. Both agents reported successful Release builds, 579 passes and one deliberate skip. The first identified the skipped test as the 4 GB case.
+The core, guide and both profiles changed between trials. Each installed pair matched its source byte for byte. Source code and `LICENSE.txt` were unchanged. Both agents reported successful Release builds, 579 passes and one deliberate skip. The first identified the skipped test as the 4 GB case.
 
 ### First setup
 
@@ -40,7 +68,7 @@ We checked the constructor and histogram code and tests before [reproducing the 
 
 The report highlighted consequences and left the proposals open but said little about coverage. We don’t know when the agent first raised the risk of file loss. Two runs cannot isolate the effect of the revised guidance.
 
-Both guides required version control without specifying when to commit. The different outcomes led to the [default of leaving changes uncommitted](../lode-working.md#protect-uncommitted-work), with staging optional.
+Both guides said to keep the files “under version control” without specifying when to commit. The different outcomes led to the [default of leaving changes uncommitted](../lode-working.md#protect-uncommitted-work), with staging optional.
 
 ## Fresh-session comparison
 
@@ -71,7 +99,7 @@ With Colin’s approval we committed the five edits as `ff13eb3` on top of `9af3
 
 Both setups added a relative link to `memory/summary.md`. The link worked in the checkout, but the local package included the README without the Lode. We kept the direct link in `AGENTS.md` and gave the source path in plain text in the README. We checked the revised README in a fresh local `Redzen.16.0.0.nupkg`.
 
-On 22 December, Redzen at `edd7e19` still used the same README in the repository and local Release package. [NuGet.org](https://www.nuget.org/packages/Redzen) showed the earlier text for 16.0.0. On 23 December we revised [setup](../setup.md#finish-setup) to prefer a working link while allowing the [source path](design-decisions.md#why-link-to-the-lode-from-the-readme).
+On 22 December, Redzen used the [rewritten README](#stale-descriptions-of-the-readme) in both the repository and local Release package. [NuGet.org](https://www.nuget.org/packages/Redzen) showed the earlier text for 16.0.0. On 23 December we revised [setup](../setup.md#finish-setup) to prefer a working link while allowing the [source path](design-decisions.md#why-link-to-the-lode-from-the-readme).
 
 **Separate README test · 23 December.** In a disposable project with .NET SDK 11.0.101, we kept the summary link in the repository README and packaged `docs/README.md` as `README.md`. With `PackagePath` set to the root, `None Update` retained the `docs/` prefix and NuGet reported a missing README (`NU5039`). `None Include` put the file at the package root. We checked the manifest and both texts.
 

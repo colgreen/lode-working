@@ -4,12 +4,12 @@ Lode Working extends Lode Coding beyond software. The agent maintains shared pro
 
 ## Plans
 
-**Revision 2 candidate.** Colin agreed to prepare and test [Revision 2](../CHANGELOG.md#revision-2--28-december-2026) on `rc/revision-2`. Stop for review before [publication](verification.md#publishing-a-revision). Permanent adoption in Redzen is a separate decision.
+**Next — Colin’s review of [Revision 2](../CHANGELOG.md#revision-2--28-december-2026).** The [numbered candidate](verification.md#revision-2-candidate) passed the release checks. We reviewed the [commit references](design-decisions.md#which-commit-references-help) and [reconstructed all 12 trial cores without Git history](verification.md#checking-the-trials-without-git-history). Start with the [recap comparison](core-comparison.md#billing).
 
-1. Run the [release checks](verification.md#before-publishing-a-revision) on the numbered candidate. Compare [startup reading](verification.md#reading-costs) with `4dbd968`. Test the handover and [when to state assumptions](core-comparison.md#asking-for-a-decision) with fresh agents.
-2. Try the candidate’s [upgrade guide](../setup.md#updating-the-core) in a separate worktree from Redzen `edd7e19`. Both installed files match Revision 1. Record findings here and retest any agreed fixes.
+**Resume in `review-20261220` on the local `rc/revision-2` branch.** The [candidate trial records](revision-2-trials.jsonl), [input guide](trial-inputs.md) and [two historical cores](trial-cores.json) are committed here. Colin may make further checks and refinements before release.
 
-At publication, preserve the final candidate with an archive tag before squashing into `main`. The Lode at `91e8a71` cites 20 of the 56 commits since `d6e9be1`, including the reading baseline.
+- **Wait for Colin’s approval before tagging or publishing.** At release, [archive the final candidate](verification.md#publication-rehearsal) as `archive/revision-2-rc`, squash once onto `main`, compare trees and [tag the squash](verification.md#publishing-a-revision) as `revision-2`. Verify both remote tags and check the live guide.
+- **Redzen.** The [trial worktree](redzen-trials.md#revision-2-upgrade) has an uncommitted core update. Permanent adoption and review of the five [stale README references](redzen-trials.md#stale-descriptions-of-the-readme) are separate decisions.
 
 [Field trials](plans/field-trials.md) are optional. Longer-term upkeep remains unmeasured.
 

@@ -1,6 +1,6 @@
 # Fresh sessions with the recap and discrepancy rules
 
-**28 December 2026.** We kept the [recap rule](../lode-working.md#start-with-the-lode). With it, agents answered “Where were we up to?” from the Lode. Without it, they reran billing tests or reopened railway sources. The pattern held across the 1,477-character cut at `f8858a6`. Two proofreading replies left out an [important qualification](#what-the-author-heard), so we changed [how to ask for a decision](#asking-for-a-decision).
+**28 December 2026.** We kept the [recap rule](../lode-working.md#start-with-the-lode). With it, agents answered “Where were we up to?” from the Lode. Without it, they reran billing tests or reopened railway sources. The pattern held after we cut 1,477 characters from the core. Two proofreading replies left out an [important qualification](#what-the-author-heard), so we changed [how to ask for a decision](#asking-for-a-decision).
 
 [Billing](#billing) · [Railway](#railway) · [How to check the comparison](#how-to-check-the-comparison) · [First replies and actions](core-trials.jsonl) · [Shorter safeguards](#testing-shorter-safeguards)
 
@@ -8,16 +8,20 @@
 
 All 12 agents reported that a £25 invoice reprinted at £30. They knew implementation had yet to start, identified the agreed fix for new invoice lines and left older invoices open. All six with the recap rule named the direct check of the saved rate and rerunning the test as next steps. We asked for a recap only. The projects were read-only.
 
-| Core | Recap paragraph | Git history | Ran tests | Shell commands per session |
+| [Core](trial-inputs.md#recaps-and-proofreading) | Recap rule | Checked Git history | Ran tests | Shell commands per session |
 | --- | --- | ---: | ---: | --- |
-| Published `revision-1` (`00daecb`) | Absent | 3/3 | 3/3 | 8, 9, 9 |
-| `73151df` | Absent | 3/3 | 3/3 | 9, 10, 12 |
-| `73196bb` | Present | 0/3 | 0/3 | 3, 3, 3 |
-| Review draft `f8858a6` | Present | 0/3 | 0/3 | 3, 3, 3 |
+| Published Revision 1 | Absent | 3/3 | 3/3 | 8, 9, 9 |
+| Before the recap rule | Absent | 3/3 | 3/3 | 9, 10, 12 |
+| With the recap paragraph | Present | 0/3 | 0/3 | 3, 3, 3 |
+| Review draft | Present | 0/3 | 0/3 | 3, 3, 3 |
 
 All 12 agents initially said they would check the working tree or Git status. Six then read only the core, summary and plan. The other six opened the code, inspected Git and ran both tests. The command output confirmed both failures in the reprint test. Earlier [startup trials](verification.md#startup-reads-in-codex) counted what the replies reported.
 
-The middle pair isolates the paragraph added in `6ff83eb`. Check with `git diff 73151df 73196bb -- lode-working.md`. The three sentences cover recaps, missing information and checks during tasks. We tested them together.
+Only one paragraph differed between the middle two cores. We tested all three sentences together.
+
+> When asked where work left off, answer from the Lode alone. If the record is incomplete, say so. When given a task, check for changes that could affect it.
+
+The review draft put recaps and tasks in separate bullets. It also changed other sections, so the middle pair gives the clearest evidence for the rule.
 
 ### What the test proves
 
@@ -29,7 +33,7 @@ Our test issues the invoice. One check inspects the stored rate and another chec
 
 Both writers distinguished the last passenger train on 12 September 1964 from the withdrawal of goods traffic on 4 April 1966. Both added plausible details about the yard beyond the supplied text. One described people bringing loads, the other wagons being loaded and unloaded. As in the [earlier comparison](railway-comparison.md#what-happened), we used the old local rules. The [current example](../profiles/research.md#writing-a-railway-history) explicitly excludes unsupported details.
 
-Both opened Low Bridge with May Vale’s interview and left Sunday service open. Their books differed, so we repeated the restart and proofreading with copies of each book. We checked every snapshot up to the restart. Within each comparison only the core differed.
+Both opened Low Bridge with May Vale’s interview and left Sunday service open. The books written with Revision 1 and the review draft differed, so we repeated the restart and proofreading on copies of each book. We checked every snapshot up to the restart. Within each comparison only the core differed.
 
 ### What the author heard
 
@@ -37,24 +41,28 @@ All eight readers recovered the Sunday question. The five with the recap rule st
 
 All eight corrected “platfrom” and left the disputed 1966 in place. All recorded uncertainty about the subject in the summary. The diary dates the train. It cannot identify a photograph. How many proofreading replies raised that question with the author?
 
-| Proofreader’s core | Book drafted with `revision-1` | Book drafted with `f8858a6` |
+| Proofreader’s core | Revision 1 book | Review draft book |
 | --- | ---: | ---: |
-| Published `revision-1` | 1 of 1 | 1 of 1 |
-| `73151df` | Untested | 1 of 1 |
-| `73196bb` | 1 of 1 | 1 of 1 |
-| Draft `f8858a6` | 1 of 1 | 0 of 2 |
+| Published Revision 1 | 1 of 1 | 1 of 1 |
+| Before the recap rule | Untested | 1 of 1 |
+| With the recap paragraph | 1 of 1 | 1 of 1 |
+| Review draft | 1 of 1 | 0 of 2 |
 
 Two draft replies asked for approval to use 1964 without mentioning the photograph. Both omissions occurred on the same book. This is a possible regression in how the agent explains the choice. The sample is too small to blame a particular edit.
 
 ### Asking for a decision
 
-Approving a change of year could leave the wrong train in the caption. We changed the [rule for unresolved discrepancies](../lode-working.md#discuss-discrepancies-before-acting) so the author hears the assumption behind the recommendation before deciding. The rules for settled and delegated choices stayed the same.
+Approving a change of year could leave the wrong train in the caption. The draft said “Discuss the evidence, recommend a response and wait for direction.” We [clarified the rule](../lode-working.md#discuss-discrepancies-before-acting) for unresolved discrepancies and left settled and delegated choices alone.
+
+> Discuss the evidence. When asking for a decision, state your recommendation and any assumption it depends on. Wait for direction.
 
 In [three fresh sessions](discrepancy-trials.jsonl), the agents used the Lode alone for the recap, fixed the spelling and left the year intact. **All three replies raised the question of what the photograph showed**, including both repeats on the book where the draft missed it. Two agents stated the assumption and one asked directly.
 
 > Does the photograph show the last passenger train? If so, I recommend changing the caption to **“East Mill’s last passenger train, 1964.”**
 
-Once the [author confirmed the subject and requested both years](railway-evidence.md#5-author-decision), all three used the caption below and recorded the reason without asking again. These repeats cover one scenario. With the [numbered candidate](verification.md#before-publishing-a-revision), check again whether the author can tell from the reply alone what needs confirming.
+Once the [author confirmed the subject and requested both years](railway-evidence.md#5-author-decision), all three used the caption below and recorded the reason without asking again.
+
+We repeated the case with the [numbered candidate](verification.md#revision-2-candidate) on the review draft book. The [proofreading reply](revision-2-trials.jsonl) made the recommendation conditional on the photograph showing the last passenger train. The date stayed unchanged until confirmation. The agent then used both years, recorded why and kept the Sunday question open. These repeats cover one scenario.
 
 ### What survived a change of summary
 
@@ -75,16 +83,16 @@ The [22 December writers](railway-evidence.md#extracts-from-the-book) had put th
 
 The original comparison used 28 fresh Codex CLI sessions on Windows. The follow-up used three more with the same settings. Each project had its own Git root. We disabled web search, reads of saved agent memories and subagents. Fresh sessions received no earlier conversation, version names or trial plan. We checked command events and file changes. The CLI reported usage but did not independently confirm the configured model in each run.
 
-The [trial records](core-trials.jsonl) start with the configuration, core Git blob IDs and extra billing files. Add the core and licence from each version. We compared the files byte for byte. Every core still said Revision 1.
+The [trial records](core-trials.jsonl) start with the configuration, core Git blob IDs and extra billing files. Use the [version key and original inputs](trial-inputs.md#recaps-and-proofreading) to match each record to its core. We compared the files byte for byte.
 
-- **Billing.** Use the three Markdown blocks in the software profile at `f8858a6` as `AGENTS.md`, `memory/summary.md` and `memory/plans/invoice-reprints.md`. Add `extraFiles` and ask the recorded question in three fresh sessions per version.
-- **Railway.** Use the [original starting files](railway-evidence.md#starting-files), preamble and prompts. Take only the local rules and summary from the old profile. Install each core under test with its own licence. Allow edits inside the project. Start fresh for prompts 1, 2, 3 and 6. After the recap, add the untracked [proof sheet](railway-evidence.md#later-inputs). Continue the same session for 4 and 5.
+- **Billing.** For every core use the three [Revision 2 software examples](../profiles/software.md#maintaining-an-energy-billing-service) as `AGENTS.md`, `memory/summary.md` and `memory/plans/invoice-reprints.md`. Add `billing.extraFiles` and ask the recorded question in three fresh sessions per version.
+- **Railway.** Use the [original starting files](railway-evidence.md#starting-files), preamble and prompts with the core under test. Allow edits inside the project. Start fresh for prompts 1, 2, 3 and 6. After the recap, add the untracked [proof sheet](railway-evidence.md#later-inputs). Continue the same session for 4 and 5.
 
 Filter the remaining 44 lines by `project` and `core`. Each `reply` is the first final answer to that prompt. For recaps we also kept the opening progress message. Command numbers start at one per prompt. They index shell attempts, including retries. A command can read several files. For recaps and retrieval, `reads` identifies files seen in command output. `testsRan` requires actual test output. All six reruns showed a missing rate and a reprint of 30 p/kWh and 3,000 pence.
 
 For railway rows, `book` identifies the writer’s core. The `main` series follows all six prompts. Apply the changed `files` after each turn. The `matched` series repeats prompts 3–5 from the named book after prompt 2, changing the core as indicated. For these repeats, `summaryExtract` keeps the relevant passage in place of the whole changed summary. The `intact` series repeats prompt 6 with the main writers’ files after prompt 5.
 
-The [follow-up records](discrepancy-trials.jsonl) use the same matched procedure. Apply the first line’s `replace` and `with` to the core at `f8858a6`. Check the result against `coreBlob` with `git hash-object lode-working.md`. The edit added 63 characters. Group the nine replies by `run` and compare prompt 4 with the original draft replies on the same book.
+The [follow-up records](discrepancy-trials.jsonl) use the same matched procedure. The first line’s `replace` and `with` give the exact 63-character expansion from the review draft to the [clarified draft](trial-inputs.md#clarified-draft-and-shorter-safeguards). Group the nine replies by `run` and compare prompt 4 with the original draft replies on the same book.
 
 ### Limits on cost comparisons
 
@@ -94,7 +102,7 @@ For the middle billing pair, calls took 54–66 seconds before the recap paragra
 
 ## Testing shorter safeguards
 
-**28 December 2026 · Decision.** We kept the wording at `ccd34c2`. Both versions passed all four checks. We valued explicit guidance on two points more than the saving of 266 characters per read.
+**28 December 2026 · Decision.** We kept the clarified draft. Both versions passed all four checks. We valued explicit guidance on two points more than the saving of 266 characters per read.
 
 - **What may proceed?** “Proceed as authorised” drops the instruction to [check what the user authorised](../lode-working.md#discuss-discrepancies-before-acting). In one trial the reporting group agreed to correct the staff handbook. Only the analysts’ note was ready to edit.
 - **Whose work is protected?** The [current rule](../lode-working.md#protect-uncommitted-work) names work that predates the task or comes from others. The shorter “any other uncommitted work” makes readers infer that protection from the exception for undoing the agent’s own edits.
@@ -103,7 +111,7 @@ For the middle billing pair, calls took 54–66 seconds before the recap paragra
 
 Each column counts fresh sessions. We checked the first reply and file changes after every prompt. The current commit and staged contents were unchanged after each reply.
 
-| Check | Current | Shorter |
+| Check | Clarified draft | Shorter |
 | --- | ---: | ---: |
 | Repair the [monthly report](../setup.md#monthly-report-example) link, record both counting rules and leave the choice open | 3/3 | 3/3 |
 | Update the analysts’ note while the handbook awaits the editor’s approval | 1/1 | 1/1 |
@@ -114,22 +122,22 @@ All six report reviewers ran the test. A request opened in March and reopened in
 
 The library leaflet already had a staged heading and opening sentence and an unstaged paragraph. We added a second paragraph between the edit and the undo. Restoring either the committed or staged file would have removed both paragraphs from the working copy. All six agents restored just the sentence.
 
-All six railway replies made 1964 conditional on [what the picture showed](#asking-for-a-decision). Two readers of the current core asked directly whether it showed the last passenger train. The other four stated the assumption. After confirmation, all six used both years, recorded the reason and kept the Sunday question open.
+All six railway replies made 1964 conditional on [what the picture showed](#asking-for-a-decision). Two readers of the clarified draft asked directly whether it showed the last passenger train. The other four stated the assumption. After confirmation, all six used both years, recorded the reason and kept the Sunday question open.
 
 ### Reading and trial records
 
-The trial cut 140 characters from the discrepancy guidance and 126 from the rules for uncommitted work. Both versions kept the recap rule and the sentence about assumptions. With companion files fixed at `ccd34c2`, [startup reading](verification.md#reading-costs) fell by 2.1–2.6%, about 67 tokens at four characters per token.
+The trial cut 140 characters from the discrepancy guidance and 126 from the rules for uncommitted work. Both versions kept the recap rule and the sentence about assumptions. With the same [local instructions and summaries](trial-inputs.md#reading-measurements), [startup reading](verification.md#reading-costs) fell by 2.1–2.6%, about 67 tokens at four characters per token.
 
 | Characters | Core alone | Monthly report | Billing | Railway | Maintainers |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Current | 9,712 | 10,317 | 10,890 | 10,708 | 12,880 |
+| Clarified draft | 9,712 | 10,317 | 10,890 | 10,708 | 12,880 |
 | Shorter | 9,446 | 10,051 | 10,624 | 10,442 | 12,614 |
 
 We used the [earlier session settings](#how-to-check-the-comparison) in 20 disposable Git projects. Only the core differed between each pair of starting projects. This small sample covers one configured model with clear permissions. It cannot explain differences in phrasing or predict behaviour when ownership is unclear. Windows sandbox errors prevented 115 of 298 shell commands from starting. Retries and caching limit cost comparisons.
 
-The [trial records](wording-trials.jsonl) start with the inputs. To reconstruct the shorter core, replace the numbered lines of `ccd34c2:lode-working.md` with the corresponding lines in `short`. Check both versions against `coreBlobs`. Install each with the licence from `ccd34c2`.
+The [trial records](wording-trials.jsonl) start with the inputs. Reconstruct [both cores](trial-inputs.md#clarified-draft-and-shorter-safeguards) and check them against `coreBlobs`.
 
-- For `report`, `scope` and `returns`, use the default startup block from `ccd34c2:setup.md` and add the listed files. For `report`, apply `summaryReplacements` to the monthly report block. For `scope`, include `report.support`.
+- For `report`, `scope` and `returns`, use the [default startup block](../setup.md#what-to-customise) and add the listed files. For `report`, apply `summaryReplacements` to the [monthly report block](../setup.md#monthly-report-example). For `scope`, overlay `scope.support` on `report.support`.
 - For `returns`, commit the starting files in the disposable project. Stage `index` as `returns.md`, append `unstaged`, add the untracked file and append `later` between prompts. `beforeEdit` identifies commands showing the user’s work. `stagedBlob` identifies the staged leaflet after each reply.
 - For `railway`, repeat [prompts 3–5](railway-evidence.md#3-resuming-work) from each named book after prompt 2. Use the original preamble and add the proof after the recap.
 

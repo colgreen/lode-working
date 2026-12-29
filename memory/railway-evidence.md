@@ -197,7 +197,7 @@ These lengths verify the sums. Which files the agents read remains self-reported
 
 ## Starting files
 
-The [railway profile](../profiles/research.md#writing-a-railway-history) has changed since the trial. Use `git show 0e96b9a:profiles/research.md` for **both** projects. Save its two examples as `AGENTS.md` and `memory/summary.md`. From each [revision under test](railway-comparison.md#how-the-comparison-worked), add `lode-working.md` and copy `LICENSE` to `lode-working.LICENSE`. Add the eight files below. Use UTF-8, LF endings and a final newline.
+Use the [Revision 1 railway examples](trial-inputs.md#railway-files) for `AGENTS.md` and `memory/summary.md` in **both** projects. Install the [core under test and its licence](trial-inputs.md#shared-files). For the [22 December comparison](railway-comparison.md#how-the-comparison-worked) use published Revision 1 in one book and the [railway draft](trial-inputs.md#railway-draft) in the other. Add the eight files below. Use UTF-8, LF endings and a final newline.
 
 **`README.md`**
 

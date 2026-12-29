@@ -1,6 +1,6 @@
 # Railway comparison · 22 December 2026
 
-We chose the shorter core for the next revision. Both versions supported the same decisions in this exercise. The candidate cut initial reading by 14% across the core, local rules and summary. One run per version tells us little about total effort.
+We chose the shorter core for the next revision. Here “candidate” means the [22 December railway draft](trial-inputs.md#railway-draft), which predates the [recap rule](core-comparison.md#billing). Both versions supported the same decisions. The draft cut initial reading by 14% across the core, local rules and summary. One run per version tells us little about total effort.
 
 [Prompts, replies and inputs](railway-evidence.md) · [Reading and upkeep](#reading-and-upkeep) · [Why one core?](design-decisions.md#why-one-core)
 
@@ -29,9 +29,9 @@ We checked the routes from the README and summary to both primary sources. All 2
 
 ## How the comparison worked
 
-Two clean, disposable Git projects used the same [fictional manuscript, rules and sources](railway-evidence.md#starting-files). Only `lode-working.md` differed among the twelve files. We checked the Git blobs because both cores carried the Revision 1 heading.
+Two clean, disposable Git projects used the same [fictional manuscript, rules and sources](railway-evidence.md#starting-files). Only `lode-working.md` differed among the twelve files. We compared the [two texts](trial-inputs.md#railway-draft) by Git blob because both carried the Revision 1 heading.
 
-| Starting files | Revision 1 · `00daecb` | Candidate · `0e96b9a` |
+| Starting files | Published Revision 1 | Candidate |
 | --- | ---: | ---: |
 | Core, whitespace-separated words | 2,053 | 1,656 |
 | Core, characters | 12,632 | 10,660 |

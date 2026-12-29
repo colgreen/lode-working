@@ -20,7 +20,7 @@ Record the first answer before prompting. Can the reader explain why the team ke
 
 ## Redzen design discussion
 
-**Run only if Colin chooses to explore splitting [Redzen](https://github.com/colgreen/Redzen).** [Local adoption](../redzen-trials.md#what-redzen-adopted) was at `ff13eb3`. Record Redzen’s revision when the discussion starts. Keep project knowledge in Redzen and the assessment here.
+**Run only if Colin chooses to explore splitting [Redzen](https://github.com/colgreen/Redzen).** Redzen [adopted Revision 1 locally](../redzen-trials.md#what-redzen-adopted). The [Revision 2 upgrade](../redzen-trials.md#revision-2-upgrade) was a trial. Record Redzen’s revision when the discussion starts. Keep project knowledge in Redzen and the assessment here.
 
 Give the agent the project and this question without the trial notes.
 

@@ -1,6 +1,6 @@
 # Review of core behaviour and verification
 
-**Closed · 28 December 2026.** All five follow-ups are complete. From `73196bb` to `f8858a6`, [startup reading](../../verification.md#reading-costs) fell by 13–17%. We compared the shorter draft with Revision 1 in fresh sessions and tested further cuts. [Revision 2 release checks](../../verification.md#before-publishing-a-revision) are separate.
+**Closed · 28 December 2026.** All five follow-ups are complete. The review draft cut [startup reading](../../verification.md#reading-costs) by 13–17% from the version with the new recap paragraph. We compared the shorter draft with Revision 1 in fresh sessions and tested further cuts. [Revision 2 release checks](../../verification.md#before-publishing-a-revision) are separate.
 
 ## 1. Compare behaviour in fresh sessions
 
@@ -22,4 +22,4 @@ The draft and a shorter version both passed the [behaviour checks](../../core-co
 
 We trimmed repeated commentary in the [railway comparison](../../railway-comparison.md) and [Redzen trials](../../redzen-trials.md). We kept the [startup records](../../verification.md#startup-reads-in-codex), reproduced [all eight railway estimates](../../railway-evidence.md#rechecking-the-reading-estimates) and traced the caption decision to [the author’s words](../../railway-evidence.md#5-author-decision). The [first Redzen replies](../../redzen-trials.md#first-answers) agreed with the [independent checks](../../redzen-trials.md#fresh-session-comparison).
 
-The review worktree held local copies of the railway projects in `tmp/railway/ash` (Revision 1) and `tmp/railway/elm` (`0e96b9a`), with the older billing runs in `tmp/cooperative-20261222/01` through `36`.
+The [December trial inputs](../../trial-inputs.md) preserve the starting texts. At review, local copies were in `tmp/railway/ash` (Revision 1), `tmp/railway/elm` (railway draft) and `tmp/cooperative-20261222/01` through `36` (billing).

@@ -105,6 +105,12 @@ Colin hesitated to ask colleagues to adopt Lode Coding’s `lode/` name. [`memor
 
 Git lets people review the work and its rationale together and recover earlier versions. Decisions should still make sense without Git history. Markdown works with ordinary text tools. [Link to other formats](../lode-working.md#explain-the-topic) when useful, such as CSV for filtering a large table.
 
+### Which commit references help?
+
+Name the version and explain what mattered. The [recap comparison](core-comparison.md#billing) turns on three sentences. Quoting them lets a reader judge the result directly. A revision number alone would hide the change because both drafts still said Revision 1.
+
+Keep exact identifiers where they select [trial records](trial-inputs.md#recaps-and-proofreading), locate an external project or let someone repeat a measurement. Preserve the original records, including their version keys. The [December inputs](trial-inputs.md) supply the older wording and examples. For full historical checkouts, [fetch the archive tag](verification.md#publication-rehearsal) after publication.
+
 ### Why a repository checker?
 
 [Upgrades broke links](verification.md#links-across-core-revisions) outside `AGENTS.md`. The [checker](verification.md#routine-checks) scans tracked and visible untracked Markdown offline. It skips symlinks and external URLs. Review unusual anchors and link meaning by hand.
@@ -127,9 +133,9 @@ Our summary once led straight to the next trial while the reason for [one core](
 
 ### Why keep verification in one file?
 
-The 22 December review proposed a split (`303fcff`, finding 15). Moving evidence would leave the same history to maintain. We cut 20.6 KB to 9.9 KB, keeping all 17 sections linked from elsewhere (`4689f2e`).
+The 22 December review proposed a split so maintainers could read the procedures alone. Moving the evidence would leave the same history to maintain. We cut 20.6 KB to 9.9 KB, keeping all 17 sections linked from elsewhere.
 
-We reconsidered on 28 December (`d58cbc0`, `73196bb`). At `f8858a6`, five files linked to evidence headings 18 times. In a disposable copy of `df3ed17`, moving the [evidence](verification.md#evidence) to `memory/verification-evidence.md` broke 25 links from six other files and seven within the original. The [checker](verification.md#routine-checks) caught all 32 and passed after repair.
+On 28 December the [review draft](trial-inputs.md#recaps-and-proofreading) had 18 links to evidence headings from five files. We tried a split after adding the [checker](verification.md#routine-checks). In a disposable copy of that snapshot (`df3ed17`), moving the [evidence](verification.md#evidence) to `memory/verification-evidence.md` broke 25 links from six other files and seven between the two halves. The checker caught all 32 and passed after repair.
 
 With LF endings and navigation, the 16.0 KB file became 5.8 KB of procedures and 10.6 KB of evidence. Reading only the procedures saved 10.2 KB. We didn’t measure reading time.
 
