@@ -1,67 +1,115 @@
 # Software projects
 
-Use this profile when the deliverable is software that someone will maintain. At the start of a change, identify the behaviour the user needs, the part of the system that owns it, and how to tell whether it works.
+“What would break if we changed this?” A useful Lode explains who relies on the behaviour, why it matters and how to check it. This focus on behaviour, contracts and design decisions comes from FJ Zeit’s [Lode Coding](https://fjzeit.github.io/lode).
 
-Keep source and tests in the layout used by the project's language or framework. Check the project summary and any relevant plan for the scope of the agreed change. Record the rationale for design choices affecting several components where maintainers already look for architectural decisions.
+Use this profile during [setup](../setup.md#what-to-customise) to agree local rules with the user. The profile stays in the Lode Working repository.
 
-- Read the relevant implementation, tests, and local build instructions. Keep useful verification commands in the project's existing developer guide or `AGENTS.md`.
-- Capture knowledge a maintainer could miss by reading the code alone. Examples include why an interface accepts a particular unit, which caller relies on an edge case, and why a simpler-looking design was rejected.
-- If the code, tests, requirements or Lode entries disagree, record what the software does, what the tests cover and what the records say callers can expect. Explain the consequences to the user. Continue documenting the project. [Pause and discuss the discrepancy](../lode-working.md#discuss-discrepancies-before-acting) before making a change that depends on the intended behaviour.
-- After an agreed change, run the relevant check and update the affected entries. Point to the owning code and test by name or relative path. Explain what changed and what remains unverified.
+## What to record and check
 
-The emphasis on present behaviour, contracts, and engineering rationale comes from fjzeit’s Lode Coding method. [Lode Coding](https://fjzeit.github.io/lode)
+**In `AGENTS.md`**, say when to run each check and where to find the commands. Specify which records the agent may update and under what conditions.
+
+**In the Lode**, start with behaviour a user or another component relies on. Trace it from the caller through the code and tests. Link to the evidence and add what maintainers would otherwise have to rediscover.
+
+- Which callers depend on an edge case the tests miss?
+- What do components expect from each other? If one uses pounds and the other pence, which one handles the conversion?
+- Why did the team rule out a simpler design?
+
+When a decision spans components, explain it where maintainers look for design guidance. If the team’s design notes already cover it, link to them.
+
+> **Example — What can a caller read after a flush?** Write one byte to our Base64 encoder and flush. The output stays empty. A later write can still complete the three-byte group. Disposing of the encoder finishes a partial group. Our test reads only after disposal.
+
+If the team agrees to preserve this behaviour, it could add a rule to `AGENTS.md`.
+
+> When changing the encoder, run both checks. Start each with a fresh encoder.
+>
+> - Write `M` and flush. Expect no output. Dispose of the encoder and expect `TQ==`.
+> - Write `M`, flush, then write `an`. Expect `TWFu` before disposal.
+
+## Making a change
+
+Check the summary and any plan for the agreed scope and expected behaviour. Read the relevant code, its callers and the tests. Look for gaps. For example, do the tests cover data written by earlier versions?
+
+When sources disagree, record what the code does, what the tests check and what callers were promised. Explain the consequences. [Pause dependent work](../lode-working.md#discuss-discrepancies-before-acting) unless the user has decided or explicitly delegated the choice.
+
+Follow local build instructions and run the checks. Before moving on, [update the affected entries](../lode-working.md#revise-entries-as-you-learn). Explain how the software works now and why. Say what you verified and what remains uncertain.
+
+When responsibility moves between components, check that the map and topic entries still lead to the right code. A link to the old file may still work.
 
 ## Maintaining an energy billing service
 
-A housing cooperative maintains a service that issues energy bills to residents. Its maintainers might put these standing instructions in `AGENTS.md`.
+A resident asks their housing cooperative for a copy of a £25 energy bill. The service recalculates the charge at the new tariff, so the reprint shows £30.
+
+**When may the agent update the billing guide?** See the local rule in `AGENTS.md`.
 
 ```markdown
 # Energy billing service
 
 At the start of each session, read and follow [Lode Working](lode-working.md).
-Then read the [project summary](memory/summary.md) for context and any work in progress.
-Project-specific rules in this file take precedence.
+Then read the [project summary](memory/summary.md).
+Local rules in this file take precedence.
 
-Keep the map of billing rules and the definitions of units up to date.
-When changing a billing rule, run the billing tests listed in `CONTRIBUTING.md`.
-Once the tests pass, update `docs/billing-rules.md` with the reason for
+Keep the billing rules map and unit definitions current.
+When changing a billing rule or fixing how the service applies it,
+run the billing tests listed in `CONTRIBUTING.md`.
+Once they pass, update `docs/billing-rules.md` with the reason for
 the rule and the name of the test that covers it.
 ```
 
-The team has agreed how to handle new invoices and is still considering older ones. The summary in `memory/summary.md` points to the work in progress.
+**How can we reproduce the fault?** `memory/summary.md` links to the failing test and the agreed work.
 
 ```markdown
-The service bills residents for their energy use. Our current focus is
-[invoice reprints](plans/invoice-reprints.md). Work on new invoices is
-underway. Reprints of older invoices are still under discussion.
+The service bills residents for energy. To show how we calculated
+the original charge on [reprints](plans/invoice-reprints.md), we
+agreed to save the tariff rate on each new invoice line. Reprints of
+older invoices are still under discussion.
 
 ## Map
 
-- The [billing guide](../docs/billing-rules.md) explains the rules for
-  issuing and reprinting invoices.
+- The [billing guide](../docs/billing-rules.md) explains how we issue
+  and reprint invoices.
 - [Calculation tests](../tests/test_billing.py) check charges, including
-  the £25 charge for 100 kWh at 25 p/kWh.
+  £25 for 100 kWh at 25 p/kWh.
+- The [reprint test](../tests/test_invoices.py) issues that invoice,
+  raises the tariff to 30 p/kWh and reprints it. The reprint shows £30.
+  We expect the original 25 p/kWh and £25.
 
 ## Terminology
 
-Rate (p/kWh) means pence per kilowatt-hour. Operators enter rates in
-these units to match the supplier's offer sheet.
+Rates use pence per kilowatt-hour (p/kWh) to match the supplier’s offer sheet.
 ```
 
-The plan in `memory/plans/invoice-reprints.md` gives the next session enough context to continue.
+**What can we implement now?** `memory/plans/invoice-reprints.md` separates the authorised fix from the open question about older invoices.
 
 ```markdown
 # Invoice reprints
 
-Reprints must show the original charge after a tariff change.
+The regression test reproduces the [reprint fault](../summary.md#map).
+Implementation has not started.
 
-We agreed to save the rate on each new invoice line when we issue it
-and use that rate for reprints. The [regression test](../../tests/test_invoices.py)
-now reproduces the fault. After a rise from 25 to 30 p/kWh, reprinting
-an invoice for 100 kWh shows £30 instead of the original £25.
+The team authorised us to save the rate on each new invoice line,
+use it when reprinting those invoices and rerun the test.
 
-Next, implement the agreed change for new invoices and rerun the test.
+Check the stored rate directly, then check that the reprint shows
+the original rate and charge. A correct charge alone would not prove
+that we saved the rate.
 
-For older invoices, one proposal is to recover the original charge
-from archived copies. Check with the team before implementing a fallback.
+Older invoices record the charge but omit the rate.
+Do archived copies show both?
+Ask the team before implementing any fallback.
 ```
+
+**Why save the rate and check it separately?** Once the billing tests pass, the agent checks how `reprint` gets the rate and adds this explanation to `docs/billing-rules.md`.
+
+> Residents need to see which rate we used to calculate their bill. We can’t always recover it from the charge. If we issue a bill for 0 kWh, both 25 and 30 p/kWh give £0. In `billing.py`, `issue_invoice` saves the rate on each new line and `reprint` reads it.
+>
+> Check stored values separately when the output could be correct without them. Dividing £25 by 100 kWh would give 25 p/kWh even if we never saved the rate. That’s why `test_reprint_after_rate_change` checks both the stored rate and what the resident sees. The test alone can’t prove that `reprint` used the stored rate.
+
+**What changes in the summary?** Update the map to say the test now confirms that the line stores 25 p/kWh and the reprint shows that rate and £25.
+
+When [closing the plan](../lode-working.md#close-plans), replace its link with a link to the billing guide. Explain in the summary why the resident’s request is still open.
+
+> The resident’s £25 bill predates the fix. The service stored the charge but no rate. Do archived copies show both? Any fallback still needs the team’s approval.
+
+**Can we now send the resident a corrected copy?** In a later session, the agent draws on the updated summary.
+
+> We don’t know yet. The test issues a new invoice. The resident’s bill predates the fix. We need to check whether archived copies show the original rate and charge. The team hasn’t approved a fallback.

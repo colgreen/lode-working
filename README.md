@@ -1,64 +1,83 @@
 # Lode Working
 
-Lode Working is a way to build and maintain project knowledge with an AI assistant. As you work, the assistant records what you learn, why you make important decisions and where to check the evidence.
+Lode Working helps you build and maintain project knowledge with an AI agent. As you work, the agent consults and updates a shared record called the **Lode**. It lives in your Git repository, usually as Markdown files. You, your colleagues and other agents can use it without the original conversation.
 
-This body of knowledge is the **Lode**. It lives in files alongside your work, usually in Markdown. You can read, edit and share it independently of the assistant. It also gives the assistant a persistent memory across sessions.
+**[Getting started](#getting-started)** · [Read the AI agent’s instructions](lode-working.md)
 
-Suppose you want to drop support for an old file format. The code shows how the importer works. Finding out why you kept it might mean searching months of conversations. A short entry in the Lode can save that search.
+A Lode can explain how a system works, how its parts interact and what evidence supports a decision. Even a change you rule out can be worth recording. Suppose an optimisation cuts processing time for large datasets but increases it for the small ones most customers use. Recording why you kept the original code tells the next person when to reconsider.
 
-> North Street was the last shop still sending version 1 files. We agreed to keep the old importer until we’d successfully imported a version 2 file from that shop. See the shop migration checklist.
-
-The checklist now says “File received”. An assistant reading the Lode in a fresh session can point out what’s still missing and check the import log with you before you remove the code.
-
-Lode Working builds on [Lode Coding](https://fjzeit.github.io/lode) for software development and extends the practice to other kinds of work. An author can trace a disputed claim back to its source and find the passages that depend on it. On a building project, someone checking a doorway on site can find the drawing that moved it and the record of who approved the change.
+FJ Zeit’s [Lode Coding](https://fjzeit.github.io/lode) likens accumulated project knowledge to a *lode*, a vein of ore. Lode Working extends the method beyond [software development](profiles/software.md). In [research and writing](profiles/research.md), you can trace conclusions to their sources.
 
 ## Would Lode Working help your project?
 
-**Pick a decision you might have to revisit.** Could a colleague or a new assistant find out why you made it, check the evidence and tell whether the reasons still apply? Could you do the same a year from now?
+Do any of these sound familiar?
 
-Lode Working can help if you keep explaining the same background or repeating investigations when you return to a project. On a new project you can capture decisions while the reasons are fresh. On an established project with little documentation, the first useful result may be a coherent account of how the pieces fit together. Even a small project can yield knowledge worth keeping after the work ends.
+- “I explained all this in the last session.”
+- “We’ve looked into this before. What did we find?”
+- “I remember what we decided. I can’t remember why.”
+- “My agent keeps suggesting an option we ruled out in the design notes.”
 
-**Already have a knowledge base?** Consider what the method would add. When decisions are well documented and the only difficulty is finding them, a short guide to the existing records may be enough. If you adopt Lode Working, you can build on what you have. For example, the assistant could maintain your existing handover page as the project summary and link to the original records.
+Your agent starts each session with a short project summary and follows links to the details it needs. As work proceeds, it checks whether earlier findings still apply and updates the Lode. You review important changes, question interpretations and correct misunderstandings.
 
-**Keeping a Lode useful takes time.** The assistant updates entries as you work without waiting for you to ask. You review important changes, question interpretations and help decide what’s still worth keeping. For a one-off task where you only need the result, that effort may outweigh the benefit.
+If you can already find and use what you’ve learnt, Lode Working may add little. For a one-off task, setup may take more time than it saves.
 
 ## How it works in practice
 
-You have the final say. The assistant should challenge your direction when it has grounds for concern and explain the evidence while you can still act on it. This helps you retain **cognitive ownership** of the work. You can explain it, question its assumptions and take responsibility for the result.
+**You** — “Please add support for delivery dates when importing files from shops.”
 
-At the start of each session, the assistant reads the project’s instructions and **summary**. The summary explains what the project is for, where it stands and how to resume any open work. A **map** points to entries by subject. **Terminology** explains how the project uses particular words. A small project can keep all three in `memory/summary.md` and [split them out](setup.md#from-one-file-to-several) as it grows.
+The agent finds this entry in the Lode.
 
-If two records disagree, or the work differs from what the Lode describes, the assistant records the discrepancy and explains why it matters. It can keep gathering evidence. Before making a change that depends on choosing between accounts, it [pauses to discuss the decision with you](lode-working.md#discuss-discrepancies-before-acting). You can delegate specific decisions and still expect to know what changed and why.
+> We’re moving all shops to version 2 of the file format to avoid maintaining two importers. North Street is the last shop using version 1.
 
-A [plan](lode-working.md#let-plans-evolve) gives you a place to explore ideas together, distinguish proposals from agreed work and pick up where you left off. The assistant records lasting findings in the wider Lode as you go. When you ask for a [handover](lode-working.md#leave-the-next-session-a-starting-point), the assistant checks that someone can resume from the summary and any relevant plan.
+**AI agent** — “I’d add delivery dates to version 2 only, given the plan to retire version 1. I checked the import logs and North Street still uses version 1. Will they need delivery dates before they switch?”
 
-From time to time, either of you can suggest a separate [review of the Lode](lode-working.md#review-the-lode-periodically) to cover neglected subjects. For example, if the assistant finds the same rule in several places, it can suggest reviewing the related entries together.
+**You** — “They’ve postponed the switch by six months. We need delivery dates next month. Support both versions for now, even though we’ll have to maintain the feature twice.”
 
-## Start a project
+The agent updates both importers and the Lode.
 
-To have an assistant do the setup, give it a checkout or a link to the revision of this repository you want to use. Name the target directory and ask it to follow the [setup guide](setup.md). It needs access to the guide, the two shared files and any relevant profiles.
+> Both versions of the import format accept delivery dates. North Street, the last shop on version 1, needs them before it switches to version 2. We plan to retire version 1 after the switch so we maintain just one importer.
 
-If your project spans several repositories or draws on knowledge maintained elsewhere, tell the assistant where to find those resources and which it may consult or modify.
+You have the final say. The aim is to retain enough understanding to question assumptions, explain your decisions and take responsibility for the result. We call this **cognitive ownership**.
 
-For a new project, start with a short summary. For an existing project, the assistant [builds the initial Lode](setup.md#build-the-initial-lode) by exploring the work, explaining how its parts fit together and connecting findings to evidence. You can do this even if you have no further work planned.
+## Getting started
 
-[Setup ends](setup.md#finish-setup) with a brief report highlighting any serious risks. Significant findings may also warrant a proposed plan. You decide whether and when to take anything further.
+Start your AI agent in your project folder, which can be empty. It needs to read the guide and linked files, edit local files and use Git.
 
-The assistant [leaves changes uncommitted for review](lode-working.md#protect-uncommitted-work), including during setup, unless you ask it to commit or explicitly delegate that responsibility.
+Give your agent this request.
 
-Each project keeps an unchanged copy of [the core instructions](lode-working.md) and their [licence](LICENSE). The project’s own `AGENTS.md` links to the local core and the summary. Put project-specific rules and any explicit delegation there. Local rules take precedence.
+```text
+Please set up Lode Working in this directory using the guide at
+https://github.com/colgreen/lode-working/blob/main/setup.md
+```
 
-The revision number at the top of `lode-working.md` identifies the pair you have. Use the [changelog](CHANGELOG.md) to decide whether and when to [update your project](setup.md#updating-the-core).
+For offline setup, replace the URL with the path to [setup.md](setup.md) in a local copy of this repository.
 
-| If you're working on… | Optional guidance for writing local rules |
-| --- | --- |
-| Software that someone will maintain | [Software profile](profiles/software.md) |
-| Investigating a subject or using evidence in writing, planning or progress records | [Research profile](profiles/research.md) |
+### What to tell your agent
 
-## Maintaining Lode Working
+- **New project.** Describe your goals, constraints and decisions so far.
+- **Existing project.** Agree how much to investigate. Explain how you review changes and [which records the agent may maintain](setup.md#existing-project). The [initial investigation](setup.md#build-the-initial-lode) can reveal how the parts fit together and what’s still unclear.
 
-The [maintainer map](memory/summary.md#map) points to the reasoning behind the method, [how to publish a revision](memory/summary.md#publishing-a-revision) and the work still under discussion.
+### What to expect
 
-## License
+Your agent initialises Git if needed. By default, it creates or updates these files.
 
-The instructions in this repository are available under the [MIT license](LICENSE).
+- `memory/summary.md` explains the project’s purpose, current state and where to resume.
+- `lode-working.md` and `lode-working.LICENSE` contain the shared instructions and licence.
+- `AGENTS.md` records local rules and points the agent to the instructions and summary.
+- The README tells people where to find the summary and what it covers.
+
+The agent can reorganise the Lode and remove material that has served its purpose, including completed plans. It consults you before major changes to the structure. You can set exceptions during setup.
+
+Setup ends with a brief report that leads with any serious risks. You decide what to pursue. Changes stay uncommitted for review by default.
+
+If your agent doesn’t load `AGENTS.md` automatically, point it there at the start of each session.
+
+[Setup guide](setup.md) · [Local rules and profiles](setup.md#what-to-customise) · [Updating Lode Working](setup.md#updating-the-core)
+
+## About this repository
+
+[This project’s Lode](memory/summary.md) covers [design decisions](memory/design-decisions.md), [practical trials](memory/verification.md#trial-adoptions) and work in progress.
+
+## Licence
+
+Lode Working is available under the [MIT License](LICENSE).
