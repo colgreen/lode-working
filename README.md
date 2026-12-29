@@ -35,7 +35,7 @@ The agent finds this entry in the Lode.
 
 The agent updates both importers and the Lode.
 
-> North Street, the last shop on version 1, needed delivery dates before it could switch to version 2. We added support to both versions. We still plan to retire version 1 when North Street switches so we only have one importer to maintain.
+> Both versions of the import format accept delivery dates. North Street, the last shop on version 1, needs them before it switches to version 2. We plan to retire version 1 after the switch so we maintain just one importer.
 
 You have the final say. The aim is to retain enough understanding to question assumptions, explain your decisions and take responsibility for the result. We call this **cognitive ownership**.
 

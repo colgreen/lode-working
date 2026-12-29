@@ -59,6 +59,7 @@ The user decides what sensitive information belongs in the Lode. Consider the pr
 A rule may take a few lines. For complex topics, link the parts from an overview and explain how they interact.
 
 - Explain what applies, where and why. Include constraints, important exceptions and relevant software contracts and invariants.
+- Record useful patterns and practices. Explain when to use them and why.
 - Link to sources. A link alone may suffice for a good explanation. Note uncertainties, how to resolve them and any leads worth pursuing.
 - Record objectives, decisions and reasons as soon as they’re settled. Distinguish plans from results. Preserve dated records and sources when chronology matters.
 
@@ -68,7 +69,9 @@ Use Markdown by default. If another format helps with understanding, upkeep or q
 
 ### Revise entries as you learn
 
-Update entries in place even when the next step stays the same. Recheck affected conclusions. [Preserve conflicting accounts](#discuss-discrepancies-before-acting) until resolved.
+After each substantive change, create or update the relevant entries before moving on. Describe what’s true now and what still needs checking. Avoid a running log of completed tasks.
+
+Revise entries in place as you learn, even when the next step stays the same. Recheck affected conclusions. [Preserve conflicting accounts](#discuss-discrepancies-before-acting) until resolved.
 
 Trim detail that no longer helps. Remove settled questions from active lists and keep the answers and reasoning with the topic.
 
@@ -124,7 +127,9 @@ Include rarely visited topics. Review large Lodes in sections. Check what still 
 
 Keep the current position and any agreed next step in the plan, or in the summary if there’s no plan. Include enough to resume after an interruption, such as blockers, hypotheses or rejected approaches.
 
-Where it matters, record what the user authorised, any limits and what still needs agreement. Before finishing, check that the summary leads to the right starting point. After major changes, follow the map back to earlier knowledge.
+Where it matters, record what the user authorised, any limits and what still needs agreement. Before finishing, check that the summary leads to the right starting point.
+
+After major changes, follow the map. Check that the Lode’s structure reflects how the project now fits together and that readers can still find earlier knowledge.
 
 ### Handovers
 

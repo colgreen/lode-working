@@ -8,8 +8,8 @@ The [railway comparison](railway-comparison.md), [startup trials](verification.m
 
 These are historical inputs. For a new installation use the [setup guide](../setup.md).
 
-- [trial-cores.json](trial-cores.json) contains two arrays of lines. `revision-1` is the published core. `current` is the starting text for the 22 December startup experiment. Write each line, including empty lines, followed by LF. Use UTF-8 without a byte order mark throughout.
-- The [Revision 2 core](../lode-working.md) dated 28 December 2026 supplies the text for the review draft and its successors. All these trials used the same [licence](../LICENSE). Save the pair as `lode-working.md` and `lode-working.LICENSE` in each test project.
+- [trial-cores.json](trial-cores.json) contains three arrays of lines. `revision-1` is the published core. `current` is the starting text for the 22 December startup experiment. Write each line, including empty lines, followed by LF. Use UTF-8 without a byte order mark throughout.
+- Use `candidate-2026-12-28` for the numbered candidate and to recover the review draft and its successors. The [working core](../lode-working.md) has the same heading but includes [later refinements](lode-coding-comparison.md#keeping-entries-current). All these trials used the same [licence](../LICENSE). Save the pair as `lode-working.md` and `lode-working.LICENSE` in each test project.
 - The first line of each JSONL file describes the inputs. Where it gives a Git blob ID, compare it with the output of `git hash-object --no-filters lode-working.md` on the LF copy. This checks the file contents without needing Git history.
 
 ## 22 December

@@ -31,7 +31,9 @@ Check the summary and any plan for the agreed scope and expected behaviour. Read
 
 When sources disagree, record what the code does, what the tests check and what callers were promised. Explain the consequences. [Pause dependent work](../lode-working.md#discuss-discrepancies-before-acting) unless the user has decided or explicitly delegated the choice.
 
-Follow local build instructions and run the checks. Update affected entries with what changed, why, what you verified and any gaps.
+Follow local build instructions and run the checks. Before moving on, [update the affected entries](../lode-working.md#revise-entries-as-you-learn). Explain how the software works now and why. Say what you verified and what remains uncertain.
+
+When responsibility moves between components, check that the map and topic entries still lead to the right code. A link to the old file may still work.
 
 ## Maintaining an energy billing service
 
@@ -100,7 +102,7 @@ Ask the team before implementing any fallback.
 
 > Residents need to see which rate we used to calculate their bill. We can’t always recover it from the charge. If we issue a bill for 0 kWh, both 25 and 30 p/kWh give £0. In `billing.py`, `issue_invoice` saves the rate on each new line and `reprint` reads it.
 >
-> Dividing £25 by 100 kWh would give 25 p/kWh even if we never saved the rate. That’s why `test_reprint_after_rate_change` checks both the stored rate and what the resident sees. The test alone can’t prove that `reprint` used the stored rate.
+> Check stored values separately when the output could be correct without them. Dividing £25 by 100 kWh would give 25 p/kWh even if we never saved the rate. That’s why `test_reprint_after_rate_change` checks both the stored rate and what the resident sees. The test alone can’t prove that `reprint` used the stored rate.
 
 **What changes in the summary?** Update the map to say the test now confirms that the line stores 25 p/kWh and the reprint shows that rate and £25.
 

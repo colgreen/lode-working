@@ -107,17 +107,29 @@ With only `main` and tags on a simulated remote, a fresh clone retrieved the arc
 
 **28 December 2026.** In a copy without Git history or scratch files, we used the [trial inputs](trial-inputs.md) to reconstruct 12 core texts and reproduce the [startup totals](#reading-costs) and [eight railway estimates](railway-evidence.md#rechecking-the-reading-estimates). We then compared the texts with the ten committed versions and two experimental variants from the trial projects. All matched. The original five JSONL files, including 137 replies, remain unchanged.
 
-The [two snapshots](trial-cores.json) take about 26 KB and include published Revision 1 so the comparison works without fetching its tag. The [input guide](trial-inputs.md) gives the edits and examples separately. In an earlier test, one older core, line edits and the old billing examples took about 15 KB in compact JSON. All eight intermediate cores and those examples took about 88 KB.
+The [snapshots](trial-cores.json) include published Revision 1 so the comparison works without fetching its tag. The [input guide](trial-inputs.md) gives the edits and examples separately. In an earlier test, one older core, line edits and the old billing examples took about 15 KB in compact JSON. All eight intermediate cores and those examples took about 88 KB.
 
 After the [29 December edits](trial-inputs.md#28-december-recaps), we matched all 11 reconstructed files in each of the four starting snapshots for the [12 billing recaps](core-comparison.md#billing) and in the [numbered candidate](#revision-2-candidate). We recovered the candidate project and reproduced all 20 historical startup totals without Git history.
 
 These checks recover the inputs and recorded outcomes. Repeating the [Redzen upgrade](redzen-trials.md#revision-2-upgrade) still needs Redzen itself. Fresh sessions may behave differently.
+
+#### Checking the refinements
+
+**29 December 2026.** The [refined core](lode-coding-comparison.md#keeping-entries-current) and the [28 December candidate](#revision-2-candidate) share a revision heading. We preserved the earlier text as `candidate-2026-12-28` in [trial-cores.json](trial-cores.json). All 12 cores reconstructed without the working core or Git history matched the originals. The 20 historical startup totals and ten [safeguard counts](core-comparison.md#reading-and-trial-records) still match.
+
+Clean Git exports of the [10,085-character core](#reading-costs) with `core.autocrlf` on and off preserved the shared pair byte for byte. Each passed the repository checker, its 12 tests and file checks for [five setups and three upgrades](#revision-2-rehearsal). The [fresh sessions](#revision-2-candidate) used the earlier core.
+
+In a copy of the [billing example](../profiles/software.md#maintaining-an-energy-billing-service) with the [trial code](core-comparison.md#what-the-test-proves), the corrected service passed both tests while the summary still reported a £30 reprint. Updating the entries before moving on left the result for new bills and the open question about the resident’s old bill visible after plan closure.
+
+We then moved `reprint` from `billing.py` to `reprints.py` and updated the test import. Both tests passed and all 11 links worked. The guide still placed both functions in `billing.py`. We split the guide into sections for issuing and reprinting invoices, linked each section to its module and added both sections to the map. All 14 links worked.
 
 ### Reading costs
 
 Count characters in the core, local instructions and summary once each, with LF endings and the final newline. Exclude Markdown fences. The [monthly report](../setup.md#monthly-report-example) uses the default [startup instructions](../setup.md#what-to-customise). For current figures use the first two examples in each profile and this repository’s actual files for maintainers.
 
 Use the [historical inputs](trial-inputs.md#reading-measurements) for the table below. On 29 December we [clarified when to run the billing tests](trial-inputs.md#28-december-recaps), adding 44 characters at startup (10,890 to 10,934). The [revised railway example](railway-comparison.md#checking-the-research-profile--29-december-2026) added 132 (10,708 to 10,840). Its local rules now total 574 characters and the summary 554. The chapter notes are read separately.
+
+The [29 December refinements](#checking-the-refinements) added 373 characters per core read. The core totals 10,085 characters, or 10,690 with the monthly report files, 11,307 with billing and 11,213 with railway.
 
 | Project | 23 Dec baseline | With recap paragraph | Review draft | Revision 2 candidate | Candidate saving vs baseline |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -163,7 +175,7 @@ The [README review](design-decisions.md#how-the-readme-introduces-lode-working) 
 | **Total** | **977** | **876** | **746** |
 | Words before the shop importer dialogue | 403 | 373 | 274 |
 
-On 29 December 2026, explaining the name added four words to the introduction, bringing the [README](../README.md) to 750 words.
+On 29 December 2026, explaining the name added four words to the introduction. Describing [which import formats accept delivery dates](../README.md#how-it-works-in-practice) cut three from the example, bringing the [README](../README.md) to 747 words.
 
 Split the Markdown source at whitespace. Count each item containing a letter or digit, including headings and the setup request. For the last row, stop before the first `**You**`. To reproduce the table, use the [two review snapshots](trial-inputs.md#reading-measurements) and the [numbered candidate](#revision-2-candidate).
 

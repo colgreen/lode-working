@@ -5,6 +5,8 @@ Each numbered revision pairs the [shared instructions](lode-working.md) with the
 ## Revision 2 · 28 December 2026
 
 - A recap uses the Lode alone. When you give the agent a task, it checks for relevant changes.
+- After each substantive change, the agent updates the Lode before moving on. Entries describe what’s true now and explain when to reuse a practice.
+- After major changes, the agent checks that the Lode’s structure still fits the project and that readers can find earlier knowledge.
 - When asking you to resolve a discrepancy, the agent spells out any assumption behind its recommendation.
 - The agent records what you authorised, any limits and what still needs agreement so the next session can resume safely.
 - The agent puts serious warnings where readers need them and raises concerns before recording sensitive information.
